@@ -1368,6 +1368,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2202,2027,Eastern Oregon,Mountaineers,Eastern Oregon Mountaineers,EOU,,,False,000000,,
 405,2027,Mission,Patriots,Mission Patriots,MIS,,,False,,,
 121894,2027,North Central (MN),Rams,North Central (MN) Rams,NCU,,,False,,,
+2299,2027,Jarvis Christian,Bulldogs,Jarvis Christian Bulldogs,JVCU,,,False,000000,,
 2042,2027,Augustana (IL),Vikings,Augustana (IL) Vikings,AUGC,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2042.png
 2685,2027,Wartburg,Knights,Wartburg Knights,WTBG,,,False,f5822b,000000,https://a.espncdn.com/i/teamlogos/ncaa/500/2685.png
 -1,2027,TBD,TBD,TBD,TBD,,,False,,,
@@ -1376,7 +1377,6 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 3173,2027,Pensacola Christian,PENSACOLA CHRISTIAN,Pensacola Christian PENSACOLA CHRISTIAN,PCC,,,False,,,
 134752,2027,Florida Polytechnic,Phoenix,Florida Polytechnic Phoenix,FLO,,,False,,,
 123410,2027,Kansas Christian,Falcons,Kansas Christian Falcons,KCC,,,False,,,
-2299,2027,Jarvis Christian,Bulldogs,Jarvis Christian Bulldogs,JVCU,,,False,000000,,
 108820,2027,Alfred State,Pioneers,Alfred State Pioneers,AFST,,,False,,,
 2519,2027,Rhodes,Lynx,Rhodes Lynx,RHDS,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2519.png
 108807,2027,William Peace,Pacers,William Peace Pacers,WPEA,,,False,,,
