@@ -1353,7 +1353,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 134948,2027,Georgia Southern-East Georgia,Golden Eagles,Georgia Southern-East Georgia Golden Eagles,GSEG,,,False,,,
 2932,2027,Point,Skyhawks,Point Skyhawks,PONT,,,False,000000,,
 173,2027,Hartwick,Hawks,Hartwick Hawks,HRTW,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/173.png
-596,2027,Peru State,PERU STATE,Peru State PERU STATE,PSC,,,False,,,
+596,2027,Peru State,Bobcats,Peru State Bobcats,PSC,,,False,,,
 50024,2027,Washington Adventist,Shock,Washington Adventist Shock,WAU,,,False,,,
 185,2027,Vassar,Brewers,Vassar Brewers,VC,,,False,,,
 2315,2027,Kutztown,Golden Bears,Kutztown Golden Bears,KUTZ,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2315.png
@@ -1377,7 +1377,6 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 134752,2027,Florida Polytechnic,Phoenix,Florida Polytechnic Phoenix,FLO,,,False,,,
 123410,2027,Kansas Christian,Falcons,Kansas Christian Falcons,KCC,,,False,,,
 108820,2027,Alfred State,Pioneers,Alfred State Pioneers,AFST,,,False,,,
--2,2027,TBD,TBD,TBD,TBD,,,False,,,
 2519,2027,Rhodes,Lynx,Rhodes Lynx,RHDS,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2519.png
 108807,2027,William Peace,Pacers,William Peace Pacers,WPEA,,,False,,,
 274,2027,Maine Maritime,Mariners,Maine Maritime Mariners,UMMA,,,False,000000,,
@@ -1389,9 +1388,11 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2615,2027,Saint Xavier,Cougars,Saint Xavier Cougars,STX,,,False,000000,,
 2866,2027,Evergreen State,Geoducks,Evergreen State Geoducks,ESC,,,False,000000,,
 111242,2027,Wheaton (MA),WHEATON (MA),Wheaton (MA) WHEATON (MA),WCMA,,,False,,,
+131614,2027,Bryant & Stratton-Syracuse,Bobcats,Bryant & Stratton-Syracuse Bobcats,B&SS,,,False,,,
 508,2027,Cornerstone,CORNERSTNE,Cornerstone CORNERSTNE,CRST,,,False,,,
 2053,2027,Barry,Buccaneers,Barry Buccaneers,BARR,,,False,,,
 2810,2027,Hardin Simmons,Cowboys,Hardin Simmons Cowboys,HSU,,,False,5b2d83,fec52f,https://a.espncdn.com/i/teamlogos/ncaa/500/2810.png
+2848,2027,Western Oregon,Wolves,Western Oregon Wolves,WORU,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2848.png
 2267,2027,Hawaiʻi Hilo,Vulcans,Hawaiʻi Hilo Vulcans,HAWH,,,False,,,
 495,2027,Bluefield,Ramblin' Rams,Bluefield Ramblin' Rams,BLU,,,False,000000,,
 131646,2027,Nelson American Indian,Warriors,Nelson American Indian Warriors,NAIC,,,False,,,
@@ -1431,6 +1432,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2660,2027,UMass Boston,Beacons,UMass Boston Beacons,MBOS,,,False,,,
 2730,2027,William Carey,Crusaders,William Carey Crusaders,WILC,,,False,000000,,
 3109,2027,Ozarks (AR),Eagles,Ozarks (AR) Eagles,UOFO,,,False,,,https://a.espncdn.com/guid/96bcf2e0-a1ac-37cb-a44f-4119b1c4044f/logos/default.png
+-2,2027,TBD,TBD,TBD,TBD,,,False,,,
 531,2027,Providence (MT),Argonauts,Providence (MT) Argonauts,PRMT,,,False,000000,,
 2281,2027,Huston Tillotson,Rams,Huston Tillotson Rams,HTU,,,False,000000,,
 2871,2027,Kean,Cougars,Kean Cougars,KEAN,,,False,092f56,ffffff,https://a.espncdn.com/i/teamlogos/ncaa/500/2871.png
@@ -1462,7 +1464,6 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2625,2027,Talladega,Tornadoes,Talladega Tornadoes,TLDG,,,False,,,https://a.espncdn.com/i/teamlogos/ncaa/500/2625.png
 7639,2027,Thomas,Night Hawks,Thomas Night Hawks,THMU,,,False,,,
 2399,2027,Minnesota Morris,Cougars,Minnesota Morris Cougars,MNMO,,,False,8d191b,e19c25,https://a.espncdn.com/i/teamlogos/ncaa/500/2399.png
-2848,2027,Western Oregon,Wolves,Western Oregon Wolves,WORU,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2848.png
 2075,2027,Bowie State,Bulldogs,Bowie State Bulldogs,BOWE,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2075.png
 108862,2027,Sarah Lawrence,Gryphons,Sarah Lawrence Gryphons,SLC,,,False,,,
 123350,2027,Park University Gilbert,Buccaneers,Park University Gilbert Buccaneers,PUGB,,,False,,,
