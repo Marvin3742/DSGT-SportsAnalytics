@@ -1372,7 +1372,6 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2042,2027,Augustana (IL),Vikings,Augustana (IL) Vikings,AUGC,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2042.png
 2685,2027,Wartburg,Knights,Wartburg Knights,WTBG,,,False,f5822b,000000,https://a.espncdn.com/i/teamlogos/ncaa/500/2685.png
 2304,2027,Johnson C. Smith,Golden Bulls,Johnson C. Smith Golden Bulls,JCSU,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2304.png
--1,2027,TBD,TBD,TBD,TBD,,,False,,,
 3173,2027,Pensacola Christian,PENSACOLA CHRISTIAN,Pensacola Christian PENSACOLA CHRISTIAN,PCC,,,False,,,
 134752,2027,Florida Polytechnic,Phoenix,Florida Polytechnic Phoenix,FLO,,,False,,,
 123410,2027,Kansas Christian,Falcons,Kansas Christian Falcons,KCC,,,False,,,
@@ -1432,6 +1431,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2660,2027,UMass Boston,Beacons,UMass Boston Beacons,MBOS,,,False,,,
 2730,2027,William Carey,Crusaders,William Carey Crusaders,WILC,,,False,000000,,
 3109,2027,Ozarks (AR),Eagles,Ozarks (AR) Eagles,UOFO,,,False,,,https://a.espncdn.com/guid/96bcf2e0-a1ac-37cb-a44f-4119b1c4044f/logos/default.png
+-1,2027,TBD,TBD,TBD,TBD,,,False,,,
 -2,2027,TBD,TBD,TBD,TBD,,,False,,,
 531,2027,Providence (MT),Argonauts,Providence (MT) Argonauts,PRMT,,,False,000000,,
 2281,2027,Huston Tillotson,Rams,Huston Tillotson Rams,HTU,,,False,000000,,
