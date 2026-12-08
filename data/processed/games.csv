@@ -8315,26 +8315,26 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401929037,2027,2026-27,Regular Season,2026-12-06,2026-12-06 17:00,Final,True,False,False,,2441,New Haven,2380,Medgar Evers,88,45,2441,0,Jeffery P. Hazell Athletics Center,West Haven,CT,374,True
 401917907,2027,2026-27,Regular Season,2026-12-06,2026-12-06 18:00,Final,True,False,False,,2698,West Georgia,124721,Life University,92,56,2698,0,The Coliseum,Carrollton,GA,237,True
 401925868,2027,2026-27,Regular Season,2026-12-06,2026-12-06 19:00,Final,True,False,False,,2623,Missouri State,202,Tulsa,50,75,202,0,Great Southern Bank Arena,Springfield,MO,2532,True
-401926204,2027,2026-27,Regular Season,2026-12-07,2026-12-07 18:00,In Progress,False,False,False,,2678,VMI,111180,Christendom,,,,,Cameron Hall,Lexington,VA,,False
-401912235,2027,2026-27,Regular Season,2026-12-07,2026-12-07 18:00,In Progress,False,False,False,,349,Army,122196,York (NY),,,,,Christl Arena,West Point,NY,,False
+401921882,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Final,True,False,True,,2294,Iowa,84,Indiana,71,91,84,0,Carver-Hawkeye Arena,Iowa City,IA,11344,True
+401918458,2027,2026-27,Regular Season,2026-12-07,2026-12-07 20:00,Final,True,False,False,,145,Ole Miss,2729,William & Mary,93,72,145,0,The Sandy and John Black Pavilion at Ole Miss,Oxford,MS,6349,True
 401926209,2027,2026-27,Regular Season,2026-12-07,2026-12-07 11:00,Final,True,False,False,,2717,Western Carolina,2896,Southern Virginia,87,45,2717,0,Ramsey Center,Cullowhee,NC,3294,True
-401921882,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Scheduled,False,False,True,,2294,Iowa,84,Indiana,,,,,Carver-Hawkeye Arena,Iowa City,IA,,False
-401921188,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Scheduled,False,False,False,,322,Lafayette,219,Pennsylvania,,,,,Kirby Sports Center,Easton,PA,,False
-401920986,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Scheduled,False,False,True,,2320,Lamar,2837,East Texas A&M,,,,,Montagne Center,Beaumont,TX,,False
-401920871,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Scheduled,False,False,False,,2550,Seton Hall,2885,NJIT,,,,,Prudential Center,Newark,NJ,,False
-401920821,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Scheduled,False,False,True,,2545,SE Louisiana,2277,Houston Christian,,,,,University Center,Hammond,LA,,False
-401920204,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Scheduled,False,False,False,,2670,VCU,2428,North Carolina Central,,,,,Siegel Center,Richmond,VA,,False
-401919832,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Scheduled,False,False,False,,2154,Coppin State,2385,Mercyhurst,,,,,Physical Education Complex,Baltimore,MD,,False
-401911384,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Scheduled,False,False,False,,2127,Charleston Southern,2684,Warren Wilson,,,,,Buccaneer Fieldhouse,Charleston,SC,,False
-401911205,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Scheduled,False,False,False,,2230,Fordham,161,Fairleigh Dickinson,,,,,Rose Hill Gym,Bronx,NY,,False
-401906796,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Scheduled,False,False,False,,344,Mississippi State,2010,Alabama A&M,,,,,Humphrey Coliseum,Starkville,MS,,False
-401926220,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:30,Scheduled,False,False,False,,2635,Tennessee Tech,111922,Welch,,,,,Hooper Eblen Center,Cookeville,TN,,False
-401925052,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:30,Scheduled,False,False,True,,2443,LSU New Orleans,357,Texas A&M-Corpus Christi,,,,,Lakefront Arena,New Orleans,LA,,False
-401924994,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:30,Scheduled,False,False,True,,2377,McNeese,2916,Incarnate Word,,,,,Townsley Law Arena,Lake Charles,LA,,False
-401917562,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:30,Scheduled,False,False,False,,2351,Loyola Marymount,526,Florida Gulf Coast,,,,,Gersten Pavilion,Los Angeles,CA,,False
-401918458,2027,2026-27,Regular Season,2026-12-07,2026-12-07 20:00,Scheduled,False,False,False,,145,Ole Miss,2729,William & Mary,,,,,The Sandy and John Black Pavilion at Ole Miss,Oxford,MS,,False
-401925882,2027,2026-27,Regular Season,2026-12-07,2026-12-07 21:00,Scheduled,False,False,False,,147,Montana State,110418,West Coast Baptist,,,,,Worthington Arena,Bozeman,MT,,False
-401906810,2027,2026-27,Regular Season,2026-12-07,2026-12-07 21:00,Scheduled,False,False,False,,201,Oklahoma,2011,Alabama State,,,,,Lloyd Noble Center,Norman,OK,,False
+401926204,2027,2026-27,Regular Season,2026-12-07,2026-12-07 18:00,Final,True,False,False,,2678,VMI,111180,Christendom,90,41,2678,0,Cameron Hall,Lexington,VA,645,True
+401912235,2027,2026-27,Regular Season,2026-12-07,2026-12-07 18:00,Final,True,False,False,,349,Army,122196,York (NY),88,36,349,0,Christl Arena,West Point,NY,646,True
+401921188,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Final,True,False,False,,322,Lafayette,219,Pennsylvania,75,82,219,0,Kirby Sports Center,Easton,PA,1567,True
+401920986,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Final,True,False,True,,2320,Lamar,2837,East Texas A&M,90,74,2320,0,Montagne Center,Beaumont,TX,1353,True
+401920871,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Final,True,False,False,,2550,Seton Hall,2885,NJIT,70,33,2550,0,Prudential Center,Newark,NJ,6156,True
+401920821,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Final,True,False,True,,2545,SE Louisiana,2277,Houston Christian,84,77,2545,0,University Center,Hammond,LA,803,True
+401920204,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Final,True,False,False,,2670,VCU,2428,North Carolina Central,93,63,2670,0,Siegel Center,Richmond,VA,6216,True
+401919832,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Final,True,False,False,,2154,Coppin State,2385,Mercyhurst,87,89,2385,3,Physical Education Complex,Baltimore,MD,322,True
+401911384,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Final,True,False,False,,2127,Charleston Southern,2684,Warren Wilson,112,76,2127,0,Buccaneer Fieldhouse,Charleston,SC,567,True
+401911205,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Final,True,False,False,,2230,Fordham,161,Fairleigh Dickinson,89,88,2230,0,Rose Hill Gym,Bronx,NY,1034,True
+401906796,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:00,Final,True,False,False,,344,Mississippi State,2010,Alabama A&M,89,57,344,0,Humphrey Coliseum,Starkville,MS,5516,True
+401926220,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:30,Final,True,False,False,,2635,Tennessee Tech,111922,Welch,120,65,2635,0,Hooper Eblen Center,Cookeville,TN,1328,True
+401925052,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:30,Final,True,False,True,,2443,LSU New Orleans,357,Texas A&M-Corpus Christi,77,86,357,0,Lakefront Arena,New Orleans,LA,633,True
+401924994,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:30,Final,True,False,True,,2377,McNeese,2916,Incarnate Word,70,64,2377,0,Townsley Law Arena,Lake Charles,LA,3386,True
+401917562,2027,2026-27,Regular Season,2026-12-07,2026-12-07 19:30,Final,True,False,False,,2351,Loyola Marymount,526,Florida Gulf Coast,73,69,2351,0,Gersten Pavilion,Los Angeles,CA,713,True
+401925882,2027,2026-27,Regular Season,2026-12-07,2026-12-07 21:00,Final,True,False,False,,147,Montana State,110418,West Coast Baptist,121,49,147,0,Worthington Arena,Bozeman,MT,2370,True
+401906810,2027,2026-27,Regular Season,2026-12-07,2026-12-07 21:00,Final,True,False,False,,201,Oklahoma,2011,Alabama State,86,45,201,0,Lloyd Noble Center,Norman,OK,4682,True
 401921090,2027,2026-27,Regular Season,2026-12-08,2026-12-08 18:00,Scheduled,False,False,False,,2378,UMBC,2083,Bucknell,,,,,Chesapeake Employers Insurance Arena,Baltimore,MD,,False
 401906764,2027,2026-27,Regular Season,2026-12-08,2026-12-08 18:30,Scheduled,False,True,False,Jimmy V Classic,248,Houston,333,Alabama,,,,,Madison Square Garden,New York,NY,,False
 401920684,2027,2026-27,Regular Season,2026-12-08,2026-12-08 18:30,Scheduled,False,False,False,,2599,St. John's,2681,Wagner,,,,,Carnesecca Arena,Queens,NY,,False
@@ -8445,7 +8445,7 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401917564,2027,2026-27,Regular Season,2026-12-09,2026-12-09 22:00,Scheduled,False,False,False,,2608,Saint Mary's,166,New Mexico State,,,,,University Credit Union Pavilion,Moraga,CA,,False
 401911461,2027,2026-27,Regular Season,2026-12-09,2026-12-09 22:00,Scheduled,False,False,False,,2440,Nevada,2351,Loyola Marymount,,,,,Lawlor Events Center,Reno,NV,,False
 401929006,2027,2026-27,Regular Season,2026-12-09,2026-12-09 23:59,Scheduled,False,False,False,,62,Hawai'i,2267,Hawaiʻi Hilo,,,,,Stan Sheriff Center,Honolulu,HI,,False
-401917565,2027,2026-27,Regular Season,2026-12-10,2026-12-10 14:00,Scheduled,False,False,False,,2501,Portland,2320,Lamar,,,,,Chiles Center,Portland,OR,,False
+401917565,2027,2026-27,Regular Season,2026-12-10,2026-12-10 16:00,Scheduled,False,False,False,,2501,Portland,2320,Lamar,,,,,Chiles Center,Portland,OR,,False
 401926205,2027,2026-27,Regular Season,2026-12-10,2026-12-10 18:00,Scheduled,False,False,False,,2678,VMI,495,Bluefield,,,,,Cameron Hall,Lexington,VA,,False
 401924269,2027,2026-27,Regular Season,2026-12-10,2026-12-10 19:00,Scheduled,False,False,False,,2287,Illinois State,299,Long Beach State,,,,,CEFCU Arena,Normal,IL,,False
 401921110,2027,2026-27,Regular Season,2026-12-10,2026-12-10 19:00,Scheduled,False,False,False,,91,Bellarmine,2589,Spalding,,,,,Knights Hall,Louisville,KY,,False
@@ -8487,6 +8487,7 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401909559,2027,2026-27,Regular Season,2026-12-12,2026-12-12 12:00,Scheduled,False,False,False,,103,Boston College,45,George Washington,,,,,Conte Forum,Chestnut Hill,MA,,False
 401909520,2027,2026-27,Regular Season,2026-12-12,2026-12-12 12:00,Scheduled,False,False,False,,46,Georgetown,153,North Carolina,,,,,Capital One Arena,Washington,DC,,False
 401920080,2027,2026-27,Regular Season,2026-12-12,2026-12-12 12:30,Scheduled,False,False,False,,2244,George Mason,295,Old Dominion,,,,,EagleBank Arena,Fairfax,VA,,False
+401928627,2027,2026-27,Regular Season,2026-12-12,2026-12-12 13:00,Scheduled,False,False,False,,2627,Tarleton State,2623,Missouri State,,,,,EECU Center,Stephenville,TX,,False
 401926213,2027,2026-27,Regular Season,2026-12-12,2026-12-12 13:00,Scheduled,False,False,False,,2747,Wofford,3229,Virginia Lynchburg,,,,,Jerry Richardson Indoor Stadium,Spartanburg,SC,,False
 401923309,2027,2026-27,Regular Season,2026-12-12,2026-12-12 13:00,Scheduled,False,False,False,,311,Maine,104,Boston University,,,,,Skip Chappelle Court in Memorial Gymnasium,Orono,ME,,False
 401921091,2027,2026-27,Regular Season,2026-12-12,2026-12-12 13:00,Scheduled,False,False,False,,2681,Wagner,2378,UMBC,,,,,Spiro Sports Center,Staten Island,NY,,False
@@ -8543,7 +8544,6 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401921014,2027,2026-27,Regular Season,2026-12-12,2026-12-12 16:30,Scheduled,False,False,False,,2546,Southeast Missouri State,140,Kansas City,,,,,Show Me Center,Cape Girardeau,MO,,False
 401920891,2027,2026-27,Regular Season,2026-12-12,2026-12-12 16:30,Scheduled,False,False,False,Garden State Hardwood Classic,164,Rutgers,2550,Seton Hall,,,,,Jersey Mike’s Arena,Piscataway,NJ,,False
 401918079,2027,2026-27,Regular Season,2026-12-12,2026-12-12 16:30,Scheduled,False,False,False,,2628,TCU,228,Clemson,,,,,Schollmaier Arena,Fort Worth,TX,,False
-401928627,2027,2026-27,Regular Season,2026-12-12,2026-12-12 17:00,Scheduled,False,False,False,,2627,Tarleton State,2623,Missouri State,,,,,EECU Center,Stephenville,TX,,False
 401926109,2027,2026-27,Regular Season,2026-12-12,2026-12-12 17:00,Scheduled,False,False,False,,55,Jacksonville State,2193,East Tennessee State,,,,,Pete Mathews Coliseum,Jacksonville,AL,,False
 401925919,2027,2026-27,Regular Season,2026-12-12,2026-12-12 17:00,Scheduled,False,False,False,,2502,Portland State,415,George Fox,,,,,Viking Pavilion,Portland,OR,,False
 401921035,2027,2026-27,Regular Season,2026-12-12,2026-12-12 17:00,Scheduled,False,False,False,,290,Georgia Southern,350,UNC Wilmington,,,,,Jack and Ruth Ann Hill Convocation Center,Statesboro,GA,,False
@@ -8725,13 +8725,13 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401911948,2027,2026-27,Regular Season,2026-12-16,2026-12-16 20:00,Scheduled,False,False,True,,2032,Arkansas State,6,South Alabama,,,,,First National Bank Arena,Jonesboro,AR,,False
 401921069,2027,2026-27,Regular Season,2026-12-16,2026-12-16 20:30,Scheduled,False,False,False,,326,Texas State,2539,San Francisco,,,,,Strahan Arena at the University Events Center,San Marcos,TX,,False
 401916310,2027,2026-27,Regular Season,2026-12-16,2026-12-16 20:30,Scheduled,False,False,False,,135,Minnesota,2640,Texas Southern,,,,,The Barn by Blue Cross and Blue Shield of Minnesota,Minneapolis,MN,,False
+401911950,2027,2026-27,Regular Season,2026-12-16,2026-12-16 20:30,Scheduled,False,False,True,,2653,Troy,2348,Louisiana Tech,,,,,Trojan Arena,Troy,AL,,False
 401906873,2027,2026-27,Regular Season,2026-12-16,2026-12-16 21:00,Scheduled,False,False,False,,251,Texas,235,Memphis,,,,,Moody Center,Austin,TX,,False
 401918953,2027,2026-27,Regular Season,2026-12-16,2026-12-16 21:00,Scheduled,False,False,False,,97,Louisville,112358,Long Island University,,,,,KFC Yum! Center,Louisville,KY,,False
 401930159,2027,2026-27,Regular Season,2026-12-16,2026-12-16 21:00,Scheduled,False,False,False,,2638,UTEP,3081,UT Permian Basin,,,,,Don Haskins Center,El Paso,TX,,False
 401926232,2027,2026-27,Regular Season,2026-12-16,2026-12-16 21:00,Scheduled,False,False,False,,2172,Denver,2862,Colorado Christian,,,,,Hamilton Gymnasium,Denver,CO,,False
 401920437,2027,2026-27,Regular Season,2026-12-16,2026-12-16 21:00,Scheduled,False,False,False,,68,Boise State,3084,Utah Valley,,,,,ExtraMile Arena,Boise,ID,,False
 401917576,2027,2026-27,Regular Season,2026-12-16,2026-12-16 21:00,Scheduled,False,False,False,,254,Utah,2501,Portland,,,,,Jon M. Huntsman Center,Salt Lake City,UT,,False
-401911950,2027,2026-27,Regular Season,2026-12-16,2026-12-16 21:15,Scheduled,False,False,True,,2653,Troy,2348,Louisiana Tech,,,,,Trojan Arena,Troy,AL,,False
 401926075,2027,2026-27,Regular Season,2026-12-16,2026-12-16 22:30,Scheduled,False,False,False,,2483,Oregon,2582,Southern,,,,,Matthew Knight Arena,Eugene,OR,,False
 401921179,2027,2026-27,Regular Season,2026-12-17,2026-12-17 14:00,Scheduled,False,False,False,,85,IU Indianapolis,546,Judson,,,,,James T. Morris Arena,Indianapolis,IN,,False
 401922513,2027,2026-27,Regular Season,2026-12-17,2026-12-17 18:00,Scheduled,False,False,True,,93,Murray State,2287,Illinois State,,,,,CFSB Center,Murray,KY,,False
@@ -12395,3 +12395,78 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401922017,2027,2026-27,Regular Season,2027-03-07,2027-03-07 15:00,Scheduled,False,False,True,,213,Penn State,164,Rutgers,,,,,Bryce Jordan Center,University Park,PA,,False
 401927746,2027,2026-27,Regular Season,2027-03-07,2027-03-07 16:00,Scheduled,False,False,True,,249,North Texas,242,Rice,,,,,The Super Pit,Denton,TX,,False
 401922015,2027,2026-27,Regular Season,2027-03-07,2027-03-07 19:00,Scheduled,False,False,True,,158,Nebraska,135,Minnesota,,,,,Pinnacle Bank Arena,Lincoln,NE,,False
+401940167,2027,2026-27,Postseason,2027-03-16,2027-03-16 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940166,2027,2026-27,Postseason,2027-03-16,2027-03-16 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940165,2027,2026-27,Postseason,2027-03-16,2027-03-16 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940164,2027,2026-27,Postseason,2027-03-16,2027-03-16 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940163,2027,2026-27,Postseason,2027-03-16,2027-03-16 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940162,2027,2026-27,Postseason,2027-03-16,2027-03-16 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940173,2027,2026-27,Postseason,2027-03-17,2027-03-17 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940172,2027,2026-27,Postseason,2027-03-17,2027-03-17 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940171,2027,2026-27,Postseason,2027-03-17,2027-03-17 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940170,2027,2026-27,Postseason,2027-03-17,2027-03-17 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940169,2027,2026-27,Postseason,2027-03-17,2027-03-17 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940168,2027,2026-27,Postseason,2027-03-17,2027-03-17 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Opening Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940249,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940248,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940247,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940246,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940244,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940242,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940240,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940228,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940214,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940212,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940210,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940208,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940205,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940203,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940201,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940199,2027,2026-27,Postseason,2027-03-18,2027-03-18 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940260,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940258,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940256,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940255,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940253,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940252,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940251,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940230,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940225,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940224,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940222,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940221,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940220,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940219,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940218,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940217,2027,2026-27,Postseason,2027-03-19,2027-03-19 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 1st Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940273,2027,2026-27,Postseason,2027-03-20,2027-03-20 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940271,2027,2026-27,Postseason,2027-03-20,2027-03-20 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940270,2027,2026-27,Postseason,2027-03-20,2027-03-20 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940269,2027,2026-27,Postseason,2027-03-20,2027-03-20 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940268,2027,2026-27,Postseason,2027-03-20,2027-03-20 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940266,2027,2026-27,Postseason,2027-03-20,2027-03-20 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940264,2027,2026-27,Postseason,2027-03-20,2027-03-20 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940263,2027,2026-27,Postseason,2027-03-20,2027-03-20 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940287,2027,2026-27,Postseason,2027-03-21,2027-03-21 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940286,2027,2026-27,Postseason,2027-03-21,2027-03-21 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940284,2027,2026-27,Postseason,2027-03-21,2027-03-21 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940282,2027,2026-27,Postseason,2027-03-21,2027-03-21 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940280,2027,2026-27,Postseason,2027-03-21,2027-03-21 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940279,2027,2026-27,Postseason,2027-03-21,2027-03-21 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940277,2027,2026-27,Postseason,2027-03-21,2027-03-21 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940276,2027,2026-27,Postseason,2027-03-21,2027-03-21 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - 2nd Round,-1,TBD,-2,TBD,,,,,,,,,False
+401940300,2027,2026-27,Postseason,2027-03-25,2027-03-25 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Sweet 16,-1,TBD,-2,TBD,,,,,,,,,False
+401940299,2027,2026-27,Postseason,2027-03-25,2027-03-25 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Sweet 16,-1,TBD,-2,TBD,,,,,,,,,False
+401940298,2027,2026-27,Postseason,2027-03-25,2027-03-25 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Sweet 16,-1,TBD,-2,TBD,,,,,,,,,False
+401940297,2027,2026-27,Postseason,2027-03-25,2027-03-25 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Sweet 16,-1,TBD,-2,TBD,,,,,,,,,False
+401940311,2027,2026-27,Postseason,2027-03-26,2027-03-26 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Sweet 16,-1,TBD,-2,TBD,,,,,,,,,False
+401940310,2027,2026-27,Postseason,2027-03-26,2027-03-26 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Sweet 16,-1,TBD,-2,TBD,,,,,,,,,False
+401940309,2027,2026-27,Postseason,2027-03-26,2027-03-26 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Sweet 16,-1,TBD,-2,TBD,,,,,,,,,False
+401940302,2027,2026-27,Postseason,2027-03-26,2027-03-26 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Sweet 16,-1,TBD,-2,TBD,,,,,,,,,False
+401940313,2027,2026-27,Postseason,2027-03-27,2027-03-27 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Elite 8,-1,TBD,-2,TBD,,,,,,,,,False
+401940312,2027,2026-27,Postseason,2027-03-27,2027-03-27 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Elite 8,-1,TBD,-2,TBD,,,,,,,,,False
+401940315,2027,2026-27,Postseason,2027-03-28,2027-03-28 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Elite 8,-1,TBD,-2,TBD,,,,,,,,,False
+401940314,2027,2026-27,Postseason,2027-03-28,2027-03-28 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Elite 8,-1,TBD,-2,TBD,,,,,,,,,False
+401940317,2027,2026-27,Postseason,2027-04-03,2027-04-03 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Final Four,-1,TBD,-2,TBD,,,,,Ford Field,Detroit,MI,,False
+401940316,2027,2026-27,Postseason,2027-04-03,2027-04-03 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - Final Four,-1,TBD,-2,TBD,,,,,Ford Field,Detroit,MI,,False
+401940318,2027,2026-27,Postseason,2027-04-05,2027-04-05 00:00,Scheduled,False,True,False,NCAA Men's Basketball Championship - National Championship,-1,TBD,-2,TBD,,,,,Ford Field,Detroit,MI,,False
