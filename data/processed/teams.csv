@@ -774,7 +774,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2511,2027,Queens University,Royals,Queens University Royals,QUC,46,Atlantic Sun,True,192C66,857040,https://a.espncdn.com/i/teamlogos/ncaa/500/2511.png
 2737,2027,Winthrop,Eagles,Winthrop Eagles,WIN,6,Big South,True,9e0b0e,fdb41e,https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png
 2382,2027,Mercer,Bears,Mercer Bears,MER,24,SoCon,True,ff7f29,080808,https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png
-2890,2027,Reinhardt,Eagles,Reinhardt Eagles,RHDT,,,False,000000,,
+2890,2027,Reinhardt,Eagles,Reinhardt Eagles,RHDT,,,False,000000,,https://a.espncdn.com/guid/68619089-939f-1b03-dae7-fcb04d8bcadc/logos/default.png
 85,2027,IU Indianapolis,Jaguars,IU Indianapolis Jaguars,IUIN,45,Horizon,True,A81F30,d59f0f,https://a.espncdn.com/i/teamlogos/ncaa/500/85.png
 126972,2027,Miami (OH) Middletown,ThunderHawks,Miami (OH) Middletown ThunderHawks,MMID,,,False,,,
 2393,2027,Middle Tennessee,Blue Raiders,Middle Tennessee Blue Raiders,MTSU,11,CUSA,True,036eb7,ffffff,https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png
@@ -818,7 +818,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 242,2027,Rice,Owls,Rice Owls,RICE,62,American,True,00205b,c1c6c8,https://a.espncdn.com/i/teamlogos/ncaa/500/242.png
 2937,2027,Dallas Christian,Crusaders,Dallas Christian Crusaders,DCC,,,False,,,
 2198,2027,Eastern Kentucky,Colonels,Eastern Kentucky Colonels,EKU,30,UAC,True,660819,f0f0f0,https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png
-3077,2027,Kentucky Christian,Knights,Kentucky Christian Knights,KCU,,,False,000000,,
+3077,2027,Kentucky Christian,Knights,Kentucky Christian Knights,KCU,,,False,000000,,https://a.espncdn.com/guid/c11de85b-b595-36d5-adcd-7aa1d6b349ab/logos/default.png
 2415,2027,Morgan State,Bears,Morgan State Bears,MORG,16,MEAC,True,014786,f47937,https://a.espncdn.com/i/teamlogos/ncaa/500/2415.png
 2129,2027,Cheyney (PA),Wolves,Cheyney (PA) Wolves,CHEY,,,False,000000,,
 2229,2027,Florida International,Panthers,Florida International Panthers,FIU,11,CUSA,True,091f3f,c3993f,https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png
@@ -962,7 +962,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2449,2027,North Dakota State,Bison,North Dakota State Bison,NDSU,49,Summit,True,01402A,ffffff,https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png
 2772,2027,Crookston (MN),Golden Eagles,Crookston (MN) Golden Eagles,MNCR,,,False,000000,,
 2627,2027,Tarleton State,Texans,Tarleton State Texans,TAR,30,UAC,True,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png
-2096,2027,Cameron,Aggies,Cameron Aggies,CAMR,,,False,000000,,
+2096,2027,Cameron,Aggies,Cameron Aggies,CAMR,,,False,000000,,https://a.espncdn.com/guid/82202073-0002-a3ba-570a-f0e2b941a1bc/logos/default.png
 250,2027,UT Arlington,Mavericks,UT Arlington Mavericks,UTA,30,UAC,True,004b7c,f58024,https://a.espncdn.com/i/teamlogos/ncaa/500/250.png
 126794,2027,UNT Dallas,Trailblazers,UNT Dallas Trailblazers,UNTD,,,False,,,https://a.espncdn.com/guid/86d8d68f-ce55-3657-ab1e-609168a7e097/logos/default.png
 2674,2027,Valparaiso,Beacons,Valparaiso Beacons,VAL,18,MVC,True,794500,,https://a.espncdn.com/i/teamlogos/ncaa/500/2674.png
@@ -1206,7 +1206,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2400,2027,Mississippi Valley State,Delta Devils,Mississippi Valley State Delta Devils,MVSU,26,SWAC,True,005328,cf2d34,https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png
 3065,2027,Briar Cliff,Chargers,Briar Cliff Chargers,BRCF,,,False,,,
 124946,2027,Lincoln (CA),Oaklanders,Lincoln (CA) Oaklanders,LNCA,,,False,,,
-170,2027,City College NY,Beavers,City College NY Beavers,CCNY,,,False,,,
+170,2027,City College NY,Beavers,City College NY Beavers,CCNY,,,False,,,https://a.espncdn.com/guid/d2f63636-f5b2-85de-14ad-823d0736d859/logos/default.png
 134851,2027,Andrew,Fighting Tigers,Andrew Fighting Tigers,ANDR,,,False,,,
 109700,2027,Boyce,Bulldogs,Boyce Bulldogs,BOYC,,,False,,,
 100,2027,Loyola New Orleans,Wolfpack,Loyola New Orleans Wolfpack,LNO,,,False,000000,,
@@ -1313,7 +1313,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 422,2027,Neumann,Knights,Neumann Knights,NEU,,,False,,,
 2944,2027,Penn State Behrend,Lions,Penn State Behrend Lions,PSBH,,,False,,,
 126954,2027,Clinton,Golden Bears,Clinton Golden Bears,CTON,,,False,,,
-130183,2027,Justice,Lions,Justice Lions,JUS,,,False,,,
+130183,2027,Justice,Lions,Justice Lions,JUS,,,False,,,https://a.espncdn.com/guid/593f7eb2-a40e-34c5-9f07-a4e8d4da61b7/logos/default.png
 2903,2027,Southwestern Adventist,Knights,Southwestern Adventist Knights,SWA,,,False,,,https://a.espncdn.com/i/teamlogos/ncaa/500/2903.png
 123306,2027,Lancaster Bible,Chargers,Lancaster Bible Chargers,LBC,,,False,,,
 484,2027,Alice Lloyd,Eagles,Alice Lloyd Eagles,AL,,,False,,,
