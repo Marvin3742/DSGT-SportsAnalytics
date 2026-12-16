@@ -17271,8 +17271,6 @@ game_id,season,season_type,game_date,completed,team_id,team,opponent_id,opponent
 401921737,2027,Regular Season,2026-12-14,True,9,Arizona State,204,Oregon State,Away,False,L,81,83,-2,0,,,,,30,72,8,26,13,16,15,24,39,16,4,1,9,1,18,0,0,7,10,36,4,0.417,0.308,0.812,8,3,0,0,72.3,72.3,112.1,114.9,-2.8,0.472,0.125,0.385,0.222,0.508,0.111,0.25,0.383,0.361,0.533
 401921730,2027,Regular Season,2026-12-14,True,24,Stanford,2458,Northern Colorado,Home,False,W,92,80,12,0,,,,,34,60,6,19,18,24,10,21,31,13,8,6,6,0,16,0,0,15,4,50,22,0.567,0.316,0.75,8,4,0,0,67.5,67.5,136.3,118.6,17.8,0.617,0.089,0.357,0.4,0.588,0.178,0.323,0.316,0.317,0.382
 401921730,2027,Regular Season,2026-12-14,True,2458,Northern Colorado,24,Stanford,Away,False,L,80,92,-12,0,,,,,28,57,11,23,13,18,10,18,28,12,3,0,12,0,19,0,0,7,5,32,1,0.491,0.478,0.722,6,6,2,0,67.5,67.5,118.6,136.3,-17.8,0.588,0.178,0.323,0.316,0.617,0.089,0.357,0.4,0.404,0.429
-401917574,2027,Regular Season,2026-12-15,False,2547,Seattle U,2046,Austin Peay,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401917574,2027,Regular Season,2026-12-15,False,2046,Austin Peay,2547,Seattle U,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401909570,2027,Regular Season,2026-12-15,True,150,Duke,2097,Campbell,Home,False,W,80,69,11,0,6,,,,28,61,10,32,14,18,14,33,47,17,5,7,15,0,12,0,0,10,18,30,16,0.459,0.312,0.778,9,2,0,0,70.2,70.2,114.0,98.3,15.7,0.541,0.214,0.424,0.295,0.477,0.114,0.195,0.121,0.525,0.607
 401909570,2027,Regular Season,2026-12-15,True,2097,Campbell,150,Duke,Away,False,L,69,80,-11,0,,6,,,27,66,9,32,6,8,8,19,27,14,10,5,8,0,17,1,0,10,7,28,0,0.409,0.281,0.75,5,7,0,0,70.2,70.2,98.3,114.0,-15.7,0.477,0.114,0.195,0.121,0.541,0.214,0.424,0.295,0.485,0.519
 401920689,2027,Regular Season,2026-12-15,True,41,UConn,2169,Delaware State,Home,False,W,97,54,43,0,16,,,,33,60,10,22,21,25,13,28,41,20,7,7,14,1,11,0,0,33,17,42,44,0.55,0.455,0.84,8,3,0,0,72.1,72.1,134.5,74.9,59.6,0.633,0.194,0.464,0.417,0.455,0.264,0.176,0.127,0.367,0.606
@@ -17361,18 +17359,18 @@ game_id,season,season_type,game_date,completed,team_id,team,opponent_id,opponent
 401909767,2027,Regular Season,2026-12-15,True,13,Cal Poly,38,Colorado,Away,False,L,79,99,-20,0,,,,,29,56,8,26,13,22,11,15,26,12,4,2,12,1,19,1,0,10,9,40,0,0.518,0.308,0.591,3,7,0,2,66.7,66.7,118.4,148.3,-30.0,0.589,0.18,0.355,0.393,0.689,0.15,0.483,0.311,0.464,0.414
 401909734,2027,Regular Season,2026-12-15,True,154,Wake Forest,2241,Gardner-Webb,Home,False,W,96,61,35,0,,,,,31,59,15,31,19,21,11,24,35,22,8,8,12,0,10,0,0,34,7,30,37,0.525,0.484,0.905,9,3,0,0,69.3,69.3,138.5,88.0,50.5,0.653,0.173,0.393,0.356,0.462,0.26,0.273,0.264,0.525,0.71
 401909734,2027,Regular Season,2026-12-15,True,2241,Gardner-Webb,154,Wake Forest,Away,False,L,61,96,-35,0,,,,,21,53,7,21,12,14,9,17,26,6,7,4,18,0,15,1,0,14,13,24,2,0.396,0.333,0.857,3,9,0,0,69.3,69.3,88.0,138.5,-50.5,0.462,0.26,0.273,0.264,0.653,0.173,0.393,0.356,0.396,0.286
-401928400,2027,Regular Season,2026-12-16,False,2029,Arkansas-Pine Bluff,3120,Ecclesia,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401928400,2027,Regular Season,2026-12-16,False,3120,Ecclesia,2029,Arkansas-Pine Bluff,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401926786,2027,Regular Season,2026-12-16,False,55,Jacksonville State,2890,Reinhardt,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401926786,2027,Regular Season,2026-12-16,False,2890,Reinhardt,55,Jacksonville State,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401921101,2027,Regular Season,2026-12-16,False,242,Rice,128256,College of Biblical Studies,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401921101,2027,Regular Season,2026-12-16,False,128256,College of Biblical Studies,242,Rice,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+401917574,2027,Regular Season,2026-12-15,True,2547,Seattle U,2046,Austin Peay,Home,False,W,81,61,20,0,,,,,27,57,10,25,17,25,11,16,27,11,11,7,11,0,18,0,0,30,11,28,23,0.474,0.4,0.68,9,3,0,0,68.4,68.4,118.5,89.2,29.3,0.561,0.161,0.333,0.439,0.4,0.337,0.529,0.54,0.439,0.407
+401917574,2027,Regular Season,2026-12-15,True,2046,Austin Peay,2547,Seattle U,Away,False,L,61,81,-20,0,,,,,19,50,2,7,21,27,18,22,40,4,8,0,23,0,22,0,0,11,0,24,4,0.38,0.286,0.778,4,7,0,0,68.4,68.4,89.2,118.5,-29.3,0.4,0.337,0.529,0.54,0.561,0.161,0.333,0.439,0.14,0.211
+401928400,2027,Regular Season,2026-12-16,True,2029,Arkansas-Pine Bluff,3120,Ecclesia,Home,False,W,128,70,58,0,,,,,52,92,11,23,13,24,28,33,61,37,18,2,10,0,20,0,0,26,13,76,63,0.565,0.478,0.542,1,12,0,0,85.4,85.4,149.8,81.9,67.9,0.625,0.117,0.596,0.261,0.465,0.258,0.108,0.386,0.25,0.712
+401928400,2027,Regular Season,2026-12-16,True,3120,Ecclesia,2029,Arkansas-Pine Bluff,Away,False,L,70,128,-58,0,,,,,23,57,7,20,17,22,4,19,23,12,9,0,22,0,16,0,0,13,11,26,1,0.404,0.35,0.773,0,5,0,0,85.4,85.4,81.9,149.8,-67.9,0.465,0.258,0.108,0.386,0.625,0.117,0.596,0.261,0.351,0.522
+401926786,2027,Regular Season,2026-12-16,True,55,Jacksonville State,2890,Reinhardt,Home,False,W,93,50,43,0,,,,,34,73,18,39,7,11,19,34,53,21,6,2,4,0,16,0,0,17,21,30,48,0.466,0.462,0.636,7,6,0,0,62.7,62.7,148.4,79.8,68.6,0.589,0.064,0.475,0.151,0.392,0.144,0.128,0.294,0.534,0.618
+401926786,2027,Regular Season,2026-12-16,True,2890,Reinhardt,55,Jacksonville State,Away,False,L,50,93,-43,0,,,,,17,51,6,17,10,15,5,21,26,11,3,1,9,2,10,0,0,4,6,12,2,0.333,0.353,0.667,0,2,0,0,62.7,62.7,79.8,148.4,-68.6,0.392,0.144,0.128,0.294,0.589,0.064,0.475,0.151,0.333,0.647
+401921101,2027,Regular Season,2026-12-16,True,242,Rice,128256,College of Biblical Studies,Home,False,W,74,64,10,0,,,,,28,68,9,38,9,16,20,32,52,19,8,6,15,1,18,0,0,11,20,36,17,0.412,0.237,0.562,9,3,0,0,70.6,70.6,104.9,90.7,14.2,0.478,0.213,0.444,0.235,0.402,0.128,0.22,0.328,0.559,0.679
+401921101,2027,Regular Season,2026-12-16,True,128256,College of Biblical Studies,242,Rice,Away,False,L,64,74,-10,0,,,,,23,61,3,11,15,20,9,25,34,11,11,2,9,0,16,0,0,17,8,26,2,0.377,0.273,0.75,0,6,0,0,70.6,70.6,90.7,104.9,-14.2,0.402,0.128,0.22,0.328,0.478,0.213,0.444,0.235,0.18,0.478
 401924708,2027,Regular Season,2026-12-16,False,171,Columbia,2450,Norfolk State,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401924708,2027,Regular Season,2026-12-16,False,2450,Norfolk State,171,Columbia,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401923450,2027,Regular Season,2026-12-16,False,2349,UMass Lowell,524,Fisher,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401923450,2027,Regular Season,2026-12-16,False,524,Fisher,2349,UMass Lowell,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401922256,2027,Regular Season,2026-12-16,False,2697,West Florida,2011,Alabama State,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401922256,2027,Regular Season,2026-12-16,False,2011,Alabama State,2697,West Florida,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401906788,2027,Regular Season,2026-12-16,False,61,Georgia,2698,West Georgia,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401906788,2027,Regular Season,2026-12-16,False,2698,West Georgia,61,Georgia,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401926136,2027,Regular Season,2026-12-16,False,164,Rutgers,2612,Saint Peter's,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -17397,6 +17395,8 @@ game_id,season,season_type,game_date,completed,team_id,team,opponent_id,opponent
 401926828,2027,Regular Season,2026-12-16,False,108806,Mid Atlantic Christian,2261,Hampton,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401926163,2027,Regular Season,2026-12-16,False,2643,The Citadel,2648,Toccoa Falls,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401926163,2027,Regular Season,2026-12-16,False,2648,Toccoa Falls,2643,The Citadel,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+401922256,2027,Regular Season,2026-12-16,False,2697,West Florida,2011,Alabama State,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+401922256,2027,Regular Season,2026-12-16,False,2011,Alabama State,2697,West Florida,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401922243,2027,Regular Season,2026-12-16,False,2750,Wright State,56,Stetson,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401922243,2027,Regular Season,2026-12-16,False,56,Stetson,2750,Wright State,Away,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401922236,2027,Regular Season,2026-12-16,False,2511,Queens University,2427,UNC Asheville,Home,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -21125,8 +21125,6 @@ game_id,season,season_type,game_date,completed,team_id,team,opponent_id,opponent
 401921943,2027,Regular Season,2027-01-26,False,130,Michigan,26,UCLA,Away,True,,,,,,,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401922823,2027,Regular Season,2027-01-26,False,12,Arizona,254,Utah,Home,True,,,,,,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401922823,2027,Regular Season,2027-01-26,False,254,Utah,12,Arizona,Away,True,,,,,,,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401911363,2027,Regular Season,2027-01-26,False,2253,Grand Canyon,2005,Air Force,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401911363,2027,Regular Season,2027-01-26,False,2005,Air Force,2253,Grand Canyon,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401911443,2027,Regular Season,2027-01-26,False,2440,Nevada,2638,UTEP,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401911443,2027,Regular Season,2027-01-26,False,2638,UTEP,2440,Nevada,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401911428,2027,Regular Season,2027-01-26,False,62,Hawai'i,167,New Mexico,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -21239,6 +21237,8 @@ game_id,season,season_type,game_date,completed,team_id,team,opponent_id,opponent
 401917628,2027,Regular Season,2027-01-27,False,2547,Seattle U,2351,Loyola Marymount,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401917626,2027,Regular Season,2027-01-27,False,2501,Portland,2541,Santa Clara,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401917626,2027,Regular Season,2027-01-27,False,2541,Santa Clara,2501,Portland,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+401911363,2027,Regular Season,2027-01-27,False,2253,Grand Canyon,2005,Air Force,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+401911363,2027,Regular Season,2027-01-27,False,2005,Air Force,2253,Grand Canyon,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401921945,2027,Regular Season,2027-01-27,False,2483,Oregon,164,Rutgers,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401921945,2027,Regular Season,2027-01-27,False,164,Rutgers,2483,Oregon,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401918160,2027,Regular Season,2027-01-27,False,24,Stanford,183,Syracuse,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -22061,8 +22061,6 @@ game_id,season,season_type,game_date,completed,team_id,team,opponent_id,opponent
 401921866,2027,Regular Season,2027-02-06,False,130,Michigan,275,Wisconsin,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401917641,2027,Regular Season,2027-02-06,False,2501,Portland,2351,Loyola Marymount,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401917641,2027,Regular Season,2027-02-06,False,2351,Loyola Marymount,2501,Portland,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401911365,2027,Regular Season,2027-02-06,False,2253,Grand Canyon,167,New Mexico,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401911365,2027,Regular Season,2027-02-06,False,167,New Mexico,2253,Grand Canyon,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401927400,2027,Regular Season,2027-02-06,False,183,Syracuse,164,Rutgers,Neutral,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401927400,2027,Regular Season,2027-02-06,False,164,Rutgers,183,Syracuse,Neutral,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401902382,2027,Regular Season,2027-02-06,False,57,Florida,251,Texas,Home,True,,,,,,7,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -22237,6 +22235,8 @@ game_id,season,season_type,game_date,completed,team_id,team,opponent_id,opponent
 401905653,2027,Regular Season,2027-02-06,False,2229,Florida International,2335,Liberty,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401927793,2027,Regular Season,2027-02-06,False,21,San Diego State,2250,Gonzaga,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401927793,2027,Regular Season,2027-02-06,False,2250,Gonzaga,21,San Diego State,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+401911365,2027,Regular Season,2027-02-06,False,2253,Grand Canyon,167,New Mexico,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+401911365,2027,Regular Season,2027-02-06,False,167,New Mexico,2253,Grand Canyon,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401927792,2027,Regular Season,2027-02-06,False,278,Fresno State,328,Utah State,Home,True,,,,,,,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401927792,2027,Regular Season,2027-02-06,False,328,Utah State,278,Fresno State,Away,True,,,,,,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401925025,2027,Regular Season,2027-02-06,False,2320,Lamar,2617,Stephen F. Austin,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -23387,8 +23387,6 @@ game_id,season,season_type,game_date,completed,team_id,team,opponent_id,opponent
 401917657,2027,Regular Season,2027-02-20,False,301,San Diego,2501,Portland,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401911489,2027,Regular Season,2027-02-20,False,23,San José State,2751,Wyoming,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401911489,2027,Regular Season,2027-02-20,False,2751,Wyoming,23,San José State,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401911408,2027,Regular Season,2027-02-20,False,2439,UNLV,2253,Grand Canyon,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-401911408,2027,Regular Season,2027-02-20,False,2253,Grand Canyon,2439,UNLV,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401911149,2027,Regular Season,2027-02-20,False,2006,Akron,2199,Eastern Michigan,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401911149,2027,Regular Season,2027-02-20,False,2199,Eastern Michigan,2006,Akron,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401902412,2027,Regular Season,2027-02-20,False,96,Kentucky,8,Arkansas,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -23617,6 +23615,8 @@ game_id,season,season_type,game_date,completed,team_id,team,opponent_id,opponent
 401913506,2027,Regular Season,2027-02-20,False,304,Idaho State,147,Montana State,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401913505,2027,Regular Season,2027-02-20,False,2464,Northern Arizona,331,Eastern Washington,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401913505,2027,Regular Season,2027-02-20,False,331,Eastern Washington,2464,Northern Arizona,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+401911408,2027,Regular Season,2027-02-20,False,2439,UNLV,2253,Grand Canyon,Home,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+401911408,2027,Regular Season,2027-02-20,False,2253,Grand Canyon,2439,UNLV,Away,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401902409,2027,Regular Season,2027-02-20,False,201,Oklahoma,251,Texas,Home,True,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401902409,2027,Regular Season,2027-02-20,False,251,Texas,201,Oklahoma,Away,True,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 401902411,2027,Regular Season,2027-02-20,False,57,Florida,61,Georgia,Home,True,,,,,,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
