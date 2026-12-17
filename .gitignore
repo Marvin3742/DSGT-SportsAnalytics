@@ -14,8 +14,8 @@ data/exports/
 # Environment / secrets
 .env
 
-# Power BI
-*.pbix.bak
+# Tableau lock files
+*.twbr
 
 # OS / editors
 .DS_Store

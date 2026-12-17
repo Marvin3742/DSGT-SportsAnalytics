@@ -2,7 +2,7 @@
 
 CSVs in `data/processed/`, covering every NCAA Division I men's basketball game for the 2025-26 and 2026-27 seasons. Source: ESPN.
 
-## Quick start for Power BI
+## Quick start for Tableau
 
 - Georgia Tech is `team_id = 59`. Filter `team_games` on it for GT's schedule, results, and team stats.
 - For season numbers and D1 rankings, use `team_seasons` and `player_seasons`. Their rates are computed from season totals, so they are correct as-is; don't average per-game percentages.
@@ -22,7 +22,7 @@ CSVs in `data/processed/`, covering every NCAA Division I men's basketball game 
 | `team_seasons` | `teams` | `team_id` + `season` |
 | `player_seasons` | `players` | `player_id` + `season` + `team_id` |
 
-Power BI relationships use one column, so for two-column keys create a combined key column, for example `team_season = team_id & "-" & season`.
+Tableau relationships can match on several fields, so for multi-column keys add each pair in the relationship dialog, for example `team_id` = `team_id` and `season` = `season`.
 
 ## teams.csv
 
