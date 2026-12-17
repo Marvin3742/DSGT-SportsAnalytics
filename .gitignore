@@ -21,3 +21,6 @@ data/exports/
 .DS_Store
 .vscode/
 .idea/
+
+# Model posterior draws (regenerate with the model notebooks)
+*.npy

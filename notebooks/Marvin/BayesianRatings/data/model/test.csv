@@ -1,0 +1,68 @@
+home_idx,away_idx,home_team_id,away_team_id,home_team,away_team,winner_team_id,round,region,home_seed,away_seed,home_win
+72,118,152,251,NC State,Texas,251.0,First Four,West,11,11,0
+23,245,47,2378,Howard,UMBC,47.0,First Four,Midwest,16,16,1
+304,90,2567,193,SMU,Miami (OH),193.0,First Four,Midwest,11,11,0
+233,283,2329,2504,Lehigh,Prairie View A&M,2504.0,First Four,South,16,16,0
+70,302,150,2561,Duke,Siena,150.0,1st Round,East,1,16,1
+62,23,130,47,Michigan,Howard,130.0,1st Round,Midwest,1,16,1
+115,36,248,70,Houston,Idaho,248.0,1st Round,South,2,15,1
+61,268,127,2449,Michigan State,North Dakota State,127.0,1st Round,East,3,14,1
+165,100,356,219,Illinois,Pennsylvania,356.0,1st Round,South,3,14,1
+219,160,2250,338,Gonzaga,Kennesaw State,2250.0,1st Round,West,3,14,1
+77,329,158,2653,Nebraska,Troy,158.0,1st Round,South,4,13,1
+3,33,8,62,Arkansas,Hawai'i,8.0,1st Round,West,4,13,1
+131,222,275,2272,Wisconsin,High Point,2272.0,1st Round,West,5,12,0
+111,244,238,2377,Vanderbilt,McNeese,238.0,1st Round,South,5,12,1
+49,30,97,58,Louisville,South Florida,97.0,1st Round,East,6,11,1
+73,331,153,2670,North Carolina,VCU,2670.0,1st Round,South,6,11,0
+119,118,252,251,BYU,Texas,251.0,1st Round,West,6,11,0
+312,114,2608,245,Saint Mary's,Texas A&M,245.0,1st Round,South,7,10,0
+91,318,194,2628,Ohio State,TCU,2628.0,1st Round,East,8,9,0
+32,64,61,139,Georgia,Saint Louis,139.0,1st Round,Midwest,8,9,0
+5,363,12,112358,Arizona,Long Island University,12.0,1st Round,West,1,16,1
+29,283,57,2504,Florida,Prairie View A&M,57.0,1st Round,South,1,16,1
+34,321,66,2634,Iowa State,Tennessee State,66.0,1st Round,Midwest,2,15,1
+286,287,2509,2511,Purdue,Queens University,2509.0,1st Round,West,2,15,1
+18,106,41,231,UConn,Furman,41.0,1st Round,East,2,15,1
+124,345,258,2750,Virginia,Wright State,258.0,1st Round,Midwest,3,14,1
+159,223,333,2275,Alabama,Hofstra,333.0,1st Round,Midwest,4,13,1
+228,354,2305,2856,Kansas,California Baptist,2305.0,1st Round,East,4,13,1
+326,171,2641,2006,Texas Tech,Akron,2641.0,1st Round,Midwest,5,12,1
+310,274,2599,2460,St. John's,Northern Iowa,2599.0,1st Round,East,5,12,1
+320,90,2633,193,Tennessee,Miami (OH),2633.0,1st Round,Midwest,6,11,1
+48,297,96,2541,Kentucky,Santa Clara,96.0,1st Round,Midwest,7,10,1
+12,191,26,2116,UCLA,UCF,26.0,1st Round,East,7,10,1
+249,66,2390,142,Miami,Missouri,2390.0,1st Round,West,7,10,1
+102,157,222,328,Villanova,Utah State,328.0,1st Round,West,8,9,0
+105,226,228,2294,Clemson,Iowa,2294.0,1st Round,South,8,9,0
+62,64,130,139,Michigan,Saint Louis,130.0,2nd Round,Midwest,1,9,1
+70,318,150,2628,Duke,TCU,150.0,2nd Round,East,1,9,1
+115,114,248,245,Houston,Texas A&M,248.0,2nd Round,South,2,10,1
+61,49,127,97,Michigan State,Louisville,127.0,2nd Round,East,3,6,1
+219,118,2250,251,Gonzaga,Texas,251.0,2nd Round,West,3,11,0
+165,331,356,2670,Illinois,VCU,356.0,2nd Round,South,3,11,1
+77,111,158,238,Nebraska,Vanderbilt,158.0,2nd Round,South,4,5,1
+3,222,8,2272,Arkansas,High Point,8.0,2nd Round,West,4,12,1
+29,226,57,2294,Florida,Iowa,2294.0,2nd Round,South,1,9,0
+5,157,12,328,Arizona,Utah State,12.0,2nd Round,West,1,9,1
+286,249,2509,2390,Purdue,Miami,2509.0,2nd Round,West,2,7,1
+34,48,66,96,Iowa State,Kentucky,66.0,2nd Round,Midwest,2,7,1
+18,12,41,26,UConn,UCLA,41.0,2nd Round,East,2,7,1
+124,320,258,2633,Virginia,Tennessee,2633.0,2nd Round,Midwest,3,6,0
+228,310,2305,2599,Kansas,St. John's,2599.0,2nd Round,East,4,5,0
+159,326,333,2641,Alabama,Texas Tech,333.0,2nd Round,Midwest,4,5,1
+5,3,12,8,Arizona,Arkansas,12.0,Sweet 16,West,1,4,1
+286,118,2509,251,Purdue,Texas,2509.0,Sweet 16,West,2,11,1
+115,165,248,356,Houston,Illinois,356.0,Sweet 16,South,2,3,0
+77,226,158,2294,Nebraska,Iowa,2294.0,Sweet 16,South,4,9,0
+70,310,150,2599,Duke,St. John's,150.0,Sweet 16,East,1,5,1
+62,159,130,333,Michigan,Alabama,130.0,Sweet 16,Midwest,1,4,1
+18,61,41,127,UConn,Michigan State,41.0,Sweet 16,East,2,3,1
+34,320,66,2633,Iowa State,Tennessee,2633.0,Sweet 16,Midwest,2,6,0
+5,286,12,2509,Arizona,Purdue,12.0,Elite 8,West,1,2,1
+165,226,356,2294,Illinois,Iowa,356.0,Elite 8,South,3,9,1
+62,320,130,2633,Michigan,Tennessee,130.0,Elite 8,Midwest,1,6,1
+70,18,150,41,Duke,UConn,41.0,Elite 8,East,1,2,0
+5,62,12,130,Arizona,Michigan,130.0,Final Four,,1,1,0
+18,165,41,356,UConn,Illinois,41.0,Final Four,,2,3,1
+62,18,130,41,Michigan,UConn,130.0,National Championship,,1,2,1
