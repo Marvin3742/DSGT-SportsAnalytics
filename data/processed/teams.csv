@@ -1138,7 +1138,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 166,2027,New Mexico State,Aggies,New Mexico State Aggies,NMSU,11,CUSA,True,7e141b,231f20,https://a.espncdn.com/i/teamlogos/ncaa/500/166.png
 2703,2027,Western New Mexico,Mustangs,Western New Mexico Mustangs,WNMU,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2703.png
 2751,2027,Wyoming,Cowboys,Wyoming Cowboys,WYO,44,Mountain West,True,492f24,ffc425,https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png
-2518,2027,Regis University,REGIS UNIVERSITY,Regis University REGIS UNIVERSITY,REGU,,,False,000000,,
+2518,2027,Regis University,Rangers,Regis University Rangers,REGU,,,False,000000,,
 300,2027,UC Irvine,Anteaters,UC Irvine Anteaters,UCI,9,Big West,True,002B5C,fec52e,https://a.espncdn.com/i/teamlogos/ncaa/500/300.png
 411,2027,Chapman,Panthers,Chapman Panthers,CHAP,,,False,ab1d38,000000,https://a.espncdn.com/i/teamlogos/ncaa/500/411.png
 2502,2027,Portland State,Vikings,Portland State Vikings,PRST,5,Big Sky,True,00311e,ebebeb,https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png
@@ -1428,11 +1428,9 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 131630,2027,Kuyper,Cougars,Kuyper Cougars,KUY,,,False,,,https://a.espncdn.com/guid/3a83b415-66c5-3e4c-8924-4355a19c22a7/logos/default.png
 2062,2027,Bethany (WV),Bison,Bethany (WV) Bison,BCWV,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2062.png
 2370,2027,UT Southern,Firehawks,UT Southern Firehawks,UTSO,,,False,,,
-2660,2027,UMass Boston,Beacons,UMass Boston Beacons,MBOS,,,False,,,https://a.espncdn.com/guid/c40d41f6-d637-35ff-ba6e-89d3d13ca864/logos/default.png
 2730,2027,William Carey,Crusaders,William Carey Crusaders,WILC,,,False,000000,,
+2660,2027,UMass Boston,Beacons,UMass Boston Beacons,MBOS,,,False,,,https://a.espncdn.com/guid/c40d41f6-d637-35ff-ba6e-89d3d13ca864/logos/default.png
 134253,2027,Ozarks (MO),Bobcats,Ozarks (MO) Bobcats,COFO,,,False,,,
--1,2027,TBD,TBD,TBD,TBD,,,False,,,
--2,2027,TBD,TBD,TBD,TBD,,,False,,,
 531,2027,Providence (MT),Argonauts,Providence (MT) Argonauts,PRMT,,,False,000000,,
 2281,2027,Huston Tillotson,Rams,Huston Tillotson Rams,HTU,,,False,000000,,https://a.espncdn.com/guid/68fd63da-561c-af1d-34fc-60817163ce26/logos/default.png
 2871,2027,Kean,Cougars,Kean Cougars,KEAN,,,False,092f56,ffffff,https://a.espncdn.com/i/teamlogos/ncaa/500/2871.png
@@ -1479,3 +1477,5 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 3121,2027,Ohio Christian,Trailblazers,Ohio Christian Trailblazers,OHCU,,,False,,,
 60,2027,Morehouse,Maroon Tigers,Morehouse Maroon Tigers,MRHO,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/60.png
 2177,2027,District of Columbia,Firebirds,District of Columbia Firebirds,UDC,,,False,,,
+-1,2027,TBD,TBD,TBD,TBD,,,False,,,
+-2,2027,TBD,TBD,TBD,TBD,,,False,,,
