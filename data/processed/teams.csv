@@ -1169,7 +1169,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2,2027,Auburn,Tigers,Auburn Tigers,AUB,23,SEC,True,002b5c,f26522,https://a.espncdn.com/i/teamlogos/ncaa/500/2.png
 2545,2027,SE Louisiana,Lions,SE Louisiana Lions,SELA,25,Southland,True,215732,ffc72c,https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png
 68,2027,Boise State,Broncos,Boise State Broncos,BOIS,21,Pac-12,True,0033a0,d64309,https://a.espncdn.com/i/teamlogos/ncaa/500/68.png
-134743,2027,Grace (CA),Talons,Grace (CA) Talons,GRCU,,,False,,,
+134743,2027,Grace (CA),Talons,Grace (CA) Talons,GRCU,,,False,,,https://a.espncdn.com/guid/4ba609ca-f684-36a5-b9f6-de5300f6e090/logos/default.png
 131858,2027,Salish Kootenai,Bison,Salish Kootenai Bison,SKC,,,False,,,
 2351,2027,Loyola Marymount,Lions,Loyola Marymount Lions,LMU,29,WCC,True,880029,00345b,https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png
 219,2027,Pennsylvania,Quakers,Pennsylvania Quakers,PENN,12,Ivy,True,082A74,a6163d,https://a.espncdn.com/i/teamlogos/ncaa/500/219.png
