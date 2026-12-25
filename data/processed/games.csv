@@ -9562,6 +9562,7 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401919226,2027,2026-27,Regular Season,2027-01-06,2027-01-06 19:00,Scheduled,False,False,True,,2750,Wright State,85,IU Indianapolis,,,,,Nutter Center,Dayton,OH,,False
 401918116,2027,2026-27,Regular Season,2027-01-06,2027-01-06 19:00,Scheduled,False,False,True,,87,Notre Dame,259,Virginia Tech,,,,,Purcell Pavilion,South Bend,IN,,False
 401918115,2027,2026-27,Regular Season,2027-01-06,2027-01-06 19:00,Scheduled,False,False,True,,152,NC State,221,Pittsburgh,,,,,Lenovo Center,Raleigh,NC,,False
+401911971,2027,2026-27,Regular Season,2027-01-06,2027-01-06 19:00,Scheduled,False,False,True,,2653,Troy,2247,Georgia State,,,,,Trojan Arena,Troy,AL,,False
 401911844,2027,2026-27,Regular Season,2027-01-06,2027-01-06 19:00,Scheduled,False,False,True,,2643,The Citadel,2747,Wofford,,,,,McAlister Field House,Charleston,SC,,False
 401905813,2027,2026-27,Regular Season,2027-01-06,2027-01-06 19:00,Scheduled,False,False,True,,2698,West Georgia,2453,North Alabama,,,,,The Coliseum,Carrollton,GA,,False
 401922781,2027,2026-27,Regular Season,2027-01-06,2027-01-06 20:00,Scheduled,False,False,True,,2641,Texas Tech,239,Baylor,,,,,United Supermarkets Arena,Lubbock,TX,,False
@@ -9589,7 +9590,6 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401921783,2027,2026-27,Regular Season,2027-01-06,2027-01-06 22:30,Scheduled,False,False,True,,2483,Oregon,84,Indiana,,,,,Matthew Knight Arena,Eugene,OR,,False
 401922783,2027,2026-27,Regular Season,2027-01-06,2027-01-06 22:30,Scheduled,False,False,True,,252,BYU,2132,Cincinnati,,,,,Marriott Center,Provo,UT,,False
 401922784,2027,2026-27,Regular Season,2027-01-06,2027-01-06 23:00,Scheduled,False,False,True,,254,Utah,2305,Kansas,,,,,Jon M. Huntsman Center,Salt Lake City,UT,,False
-401911971,2027,2026-27,Regular Season,2027-01-06,2027-01-06 19:00,Postponed,False,False,True,,2653,Troy,2247,Georgia State,,,,,Trojan Arena,Troy,AL,,False
 401913276,2027,2026-27,Regular Season,2027-01-07,2027-01-07 18:00,Scheduled,False,False,True,,160,New Hampshire,2378,UMBC,,,,,Lundholm Gymnasium,Durham,NH,,False
 401913275,2027,2026-27,Regular Season,2027-01-07,2027-01-07 18:00,Scheduled,False,False,True,,311,Maine,2885,NJIT,,,,,Skip Chappelle Court in Memorial Gymnasium,Orono,ME,,False
 401905227,2027,2026-27,Regular Season,2027-01-07,2027-01-07 18:00,Scheduled,False,False,True,,2182,Drexel,232,Charleston,,,,,Daskalakis Athletic Center,Philadelphia,PA,,False
