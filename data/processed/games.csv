@@ -9080,21 +9080,20 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401920863,2027,2026-27,Regular Season,2026-12-23,2026-12-23 19:00,Final,True,False,False,,276,Marshall,2706,WVU Tech,105,60,276,0,Cam Henderson Center,Huntington,WV,3850,True
 401911194,2027,2026-27,Regular Season,2026-12-23,2026-12-23 19:00,Final,True,False,False,,2168,Dayton,2545,SE Louisiana,71,54,2168,0,UD Arena,Dayton,OH,13407,True
 401921738,2027,2026-27,Regular Season,2026-12-23,2026-12-23 20:00,Final,True,False,False,,9,Arizona State,70,Idaho,72,60,9,0,Desert Financial Arena,Tempe,AZ,5315,True
-401925784,2027,2026-27,Regular Season,2026-12-27,2026-12-27 14:00,Scheduled,False,False,False,,2184,Duquesne,128438,Cleary University,,,,,UPMC Cooper Fieldhouse,Pittsburgh,PA,,False
-401911260,2027,2026-27,Regular Season,2026-12-27,2026-12-27 15:00,Scheduled,False,False,False,,139,Saint Louis,2880,Missouri Baptist,,,,,Chaifetz Arena,St. Louis,MO,,False
-401928799,2027,2026-27,Regular Season,2026-12-27,2026-12-27 15:30,Scheduled,False,False,False,,2534,Sam Houston,3158,Our Lady of the Lake,,,,,Bernard G. Johnson Coliseum,Huntsville,TX,,False
-401920083,2027,2026-27,Regular Season,2026-12-27,2026-12-27 16:00,Scheduled,False,False,False,,2244,George Mason,14632,McDaniel,,,,,EagleBank Arena,Fairfax,VA,,False
-401926823,2027,2026-27,Regular Season,2026-12-28,2026-12-28 12:00,Scheduled,False,False,False,,2182,Drexel,429,Cairn,,,,,Daskalakis Athletic Center,Philadelphia,PA,,False
-401919767,2027,2026-27,Regular Season,2026-12-28,2026-12-28 12:00,Scheduled,False,False,False,,161,Fairleigh Dickinson,2879,Manhattanville,,,,,Bogota Savings Bank Center,Hackensack,NJ,,False
-401923267,2027,2026-27,Regular Season,2026-12-28,2026-12-28 13:00,Scheduled,False,False,False,,2226,Florida Atlantic,606,St. Thomas (FL),,,,,Abessinio Court at Eleanor R. Baldwin Arena,Boca Raton,FL,,False
-401927356,2027,2026-27,Regular Season,2026-12-28,2026-12-28 14:00,Scheduled,False,False,False,,2428,North Carolina Central,3245,Truett McConnell,,,,,McDougald-McLendon Arena,Durham,NC,,False
-401922289,2027,2026-27,Regular Season,2026-12-28,2026-12-28 14:00,Scheduled,False,False,False,,2908,South Carolina Upstate,3229,Virginia Lynchburg,,,,,G.B. Hodge Center,Spartanburg,SC,,False
-401922216,2027,2026-27,Regular Season,2026-12-28,2026-12-28 14:00,Scheduled,False,False,False,,526,Florida Gulf Coast,53,Florida Tech,,,,,Alico Arena,Fort Myers,FL,,False
-401920884,2027,2026-27,Regular Season,2026-12-28,2026-12-28 14:00,Scheduled,False,False,False,,294,Jacksonville,123362,Fort Lauderdale,,,,,Swisher Gymnasium,Jacksonville,FL,,False
-401911269,2027,2026-27,Regular Season,2026-12-28,2026-12-28 14:00,Scheduled,False,False,False,,179,St. Bonaventure,128531,Roberts Wesleyan,,,,,Reilly Center,Saint Bonaventure,NY,,False
-401928393,2027,2026-27,Regular Season,2026-12-28,2026-12-28 15:00,Scheduled,False,False,False,,2755,Grambling,128256,College of Biblical Studies,,,,,Fredrick C. Hobdy Assembly Center,Grambling,LA,,False
-401928363,2027,2026-27,Regular Season,2026-12-28,2026-12-28 15:00,Scheduled,False,False,False,,2582,Southern,2573,Southern New Orleans,,,,,F.G. Clark Activity Center,Baton Rouge,LA,,False
-401925716,2027,2026-27,Regular Season,2026-12-28,2026-12-28 15:00,Scheduled,False,False,False,,2737,Winthrop,571,Morris,,,,,Winthrop Coliseum,Rock Hill,SC,,False
+401925784,2027,2026-27,Regular Season,2026-12-27,2026-12-27 14:00,Final,True,False,False,,2184,Duquesne,128438,Cleary University,100,77,2184,0,UPMC Cooper Fieldhouse,Pittsburgh,PA,1958,True
+401911260,2027,2026-27,Regular Season,2026-12-27,2026-12-27 15:00,Final,True,False,False,,139,Saint Louis,2880,Missouri Baptist,104,62,139,0,Chaifetz Arena,St. Louis,MO,6205,True
+401928799,2027,2026-27,Regular Season,2026-12-27,2026-12-27 15:30,Final,True,False,False,,2534,Sam Houston,3158,Our Lady of the Lake,94,70,2534,0,Bernard G. Johnson Coliseum,Huntsville,TX,703,True
+401920083,2027,2026-27,Regular Season,2026-12-27,2026-12-27 16:00,Final,True,False,False,,2244,George Mason,14632,McDaniel,93,33,2244,0,EagleBank Arena,Fairfax,VA,4046,True
+401927356,2027,2026-27,Regular Season,2026-12-28,2026-12-28 14:00,Final,True,False,False,,2428,North Carolina Central,3245,Truett McConnell,98,65,2428,0,McDougald-McLendon Arena,Durham,NC,492,True
+401922216,2027,2026-27,Regular Season,2026-12-28,2026-12-28 14:00,In Progress,False,False,False,,526,Florida Gulf Coast,53,Florida Tech,,,,,Alico Arena,Fort Myers,FL,,False
+401920884,2027,2026-27,Regular Season,2026-12-28,2026-12-28 14:00,In Progress,False,False,False,,294,Jacksonville,123362,Fort Lauderdale,,,,,Swisher Gymnasium,Jacksonville,FL,,False
+401911269,2027,2026-27,Regular Season,2026-12-28,2026-12-28 14:00,In Progress,False,False,False,,179,St. Bonaventure,128531,Roberts Wesleyan,,,,,Reilly Center,Saint Bonaventure,NY,,False
+401928393,2027,2026-27,Regular Season,2026-12-28,2026-12-28 15:00,In Progress,False,False,False,,2755,Grambling,128256,College of Biblical Studies,,,,,Fredrick C. Hobdy Assembly Center,Grambling,LA,,False
+401928363,2027,2026-27,Regular Season,2026-12-28,2026-12-28 15:00,In Progress,False,False,False,,2582,Southern,2573,Southern New Orleans,,,,,F.G. Clark Activity Center,Baton Rouge,LA,,False
+401925716,2027,2026-27,Regular Season,2026-12-28,2026-12-28 15:00,In Progress,False,False,False,,2737,Winthrop,571,Morris,,,,,Winthrop Coliseum,Rock Hill,SC,,False
+401926823,2027,2026-27,Regular Season,2026-12-28,2026-12-28 12:00,Final,True,False,False,,2182,Drexel,429,Cairn,121,48,2182,0,Daskalakis Athletic Center,Philadelphia,PA,817,True
+401919767,2027,2026-27,Regular Season,2026-12-28,2026-12-28 12:00,Final,True,False,False,,161,Fairleigh Dickinson,2879,Manhattanville,89,46,161,0,Bogota Savings Bank Center,Hackensack,NJ,250,True
+401923267,2027,2026-27,Regular Season,2026-12-28,2026-12-28 13:00,Final,True,False,False,,2226,Florida Atlantic,606,St. Thomas (FL),109,61,2226,0,Abessinio Court at Eleanor R. Baldwin Arena,Boca Raton,FL,2027,True
 401926866,2027,2026-27,Regular Season,2026-12-28,2026-12-28 17:00,Scheduled,False,False,False,,350,UNC Wilmington,130401,Columbia (SC),,,,,Trask Coliseum,Wilmington,NC,,False
 401922053,2027,2026-27,Regular Season,2026-12-28,2026-12-28 17:00,Scheduled,False,False,False,,2344,Longwood,2355,Lynchburg,,,,,Joan Perry Brock Center,Farmville,VA,,False
 401917590,2027,2026-27,Regular Season,2026-12-28,2026-12-28 17:00,Scheduled,False,False,False,,2501,Portland,2866,Evergreen State,,,,,Chiles Center,Portland,OR,,False
@@ -9120,6 +9119,7 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401922027,2027,2026-27,Regular Season,2026-12-28,2026-12-28 21:00,Scheduled,False,False,False,,304,Idaho State,3218,Northwest Indian,,,,,Reed Gym,Pocatello,ID,,False
 401911530,2027,2026-27,Regular Season,2026-12-28,2026-12-28 21:00,Scheduled,False,False,False,,302,UC Davis,594,Pacific Union,,,,,University Credit Union Center,Davis,CA,,False
 401924726,2027,2026-27,Regular Season,2026-12-28,2026-12-28 22:00,Scheduled,False,False,False,,264,Washington,172,Cornell,,,,,Alaska Airlines Arena,Seattle,WA,,False
+401922289,2027,2026-27,Regular Season,2026-12-28,2026-12-28 14:00,Postponed,False,False,False,,2908,South Carolina Upstate,3229,Virginia Lynchburg,,,,,G.B. Hodge Center,Spartanburg,SC,,False
 401918095,2027,2026-27,Regular Season,2026-12-29,2026-12-29 12:00,Scheduled,False,False,True,,228,Clemson,258,Virginia,,,,,Littlejohn Coliseum,Clemson,SC,,False
 401925102,2027,2026-27,Regular Season,2026-12-29,2026-12-29 14:00,Scheduled,False,False,False,,248,Houston,357,Texas A&M-Corpus Christi,,,,,Fertitta Center,Houston,TX,,False
 401923451,2027,2026-27,Regular Season,2026-12-29,2026-12-29 14:00,Scheduled,False,False,False,,2349,UMass Lowell,108842,Emerson,,,,,Kennedy Family Athletic Complex,Lowell,MA,,False
@@ -9159,7 +9159,6 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401920929,2027,2026-27,Regular Season,2026-12-29,2026-12-29 19:00,Scheduled,False,False,True,,116,Mount St. Mary's,2368,Marist,,,,,Knott Arena,Emmitsburg,MD,,False
 401920700,2027,2026-27,Regular Season,2026-12-29,2026-12-29 19:00,Scheduled,False,False,False,,261,Vermont,7933,Western New England,,,,,Patrick Gymnasium,Burlington,VT,,False
 401919792,2027,2026-27,Regular Season,2026-12-29,2026-12-29 19:00,Scheduled,False,False,False,,2330,Le Moyne,131649,SUNY ESF,,,,,Ted Grant Court,Syracuse,NY,,False
-401911067,2027,2026-27,Regular Season,2026-12-29,2026-12-29 19:00,Scheduled,False,False,True,,113,Massachusetts,2006,Akron,,,,,Mullins Center,Amherst,MA,,False
 401911066,2027,2026-27,Regular Season,2026-12-29,2026-12-29 19:00,Scheduled,False,False,False,,2050,Ball State,3107,East West,,,,,Worthen Arena,Muncie,IN,,False
 401909758,2027,2026-27,Regular Season,2026-12-29,2026-12-29 19:00,Scheduled,False,False,False,,239,Baylor,2400,Mississippi Valley State,,,,,Foster Pavilion,Waco,TX,,False
 401906790,2027,2026-27,Regular Season,2026-12-29,2026-12-29 19:00,Scheduled,False,False,False,,61,Georgia,2454,North Florida,,,,,Stegeman Coliseum,Athens,GA,,False
@@ -9218,13 +9217,13 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401911838,2027,2026-27,Regular Season,2026-12-30,2026-12-30 18:00,Scheduled,False,False,True,,2747,Wofford,2635,Tennessee Tech,,,,,Jerry Richardson Indoor Stadium,Spartanburg,SC,,False
 401911836,2027,2026-27,Regular Season,2026-12-30,2026-12-30 18:00,Scheduled,False,False,True,,2678,VMI,231,Furman,,,,,Cameron Hall,Lexington,VA,,False
 401911835,2027,2026-27,Regular Season,2026-12-30,2026-12-30 18:00,Scheduled,False,False,True,,2382,Mercer,2193,East Tennessee State,,,,,Hawkins Arena,Macon,GA,,False
+401911067,2027,2026-27,Regular Season,2026-12-30,2026-12-30 18:00,Scheduled,False,False,True,,113,Massachusetts,2006,Akron,,,,,Mullins Center,Amherst,MA,,False
 401929422,2027,2026-27,Regular Season,2026-12-30,2026-12-30 19:00,Scheduled,False,False,False,,50,Florida A&M,7639,Thomas,,,,,Al Lawson Center,Tallahassee,FL,,False
 401927339,2027,2026-27,Regular Season,2026-12-30,2026-12-30 19:00,Scheduled,False,False,True,,2230,Fordham,139,Saint Louis,,,,,Rose Hill Gym,Bronx,NY,,False
 401927338,2027,2026-27,Regular Season,2026-12-30,2026-12-30 19:00,Scheduled,False,False,True,,2244,George Mason,257,Richmond,,,,,EagleBank Arena,Fairfax,VA,,False
 401927337,2027,2026-27,Regular Season,2026-12-30,2026-12-30 19:00,Scheduled,False,False,True,,2603,Saint Joseph's,227,Rhode Island,,,,,Michael J. Hagan '85 Arena,Philadelphia,PA,,False
 401927336,2027,2026-27,Regular Season,2026-12-30,2026-12-30 19:00,Scheduled,False,False,True,,2168,Dayton,2325,La Salle,,,,,UD Arena,Dayton,OH,,False
 401927334,2027,2026-27,Regular Season,2026-12-30,2026-12-30 19:00,Scheduled,False,False,True,,2184,Duquesne,2166,Davidson,,,,,UPMC Cooper Fieldhouse,Pittsburgh,PA,,False
-401925644,2027,2026-27,Regular Season,2026-12-30,2026-12-30 19:00,Scheduled,False,False,False,,2010,Alabama A&M,2730,William Carey,,,,,Event Center,Huntsville,AL,,False
 401920780,2027,2026-27,Regular Season,2026-12-30,2026-12-30 19:00,Scheduled,False,False,True,,2083,Bucknell,2142,Colgate,,,,,Sojka Pavilion,Lewisburg,PA,,False
 401919219,2027,2026-27,Regular Season,2026-12-30,2026-12-30 19:00,Scheduled,False,False,True,,2870,Purdue Fort Wayne,2523,Robert Morris,,,,,Memorial Coliseum (IN),Fort Wayne,IN,,False
 401919218,2027,2026-27,Regular Season,2026-12-30,2026-12-30 19:00,Scheduled,False,False,True,,325,Cleveland State,2750,Wright State,,,,,Wolstein Center,Cleveland,OH,,False
@@ -9238,6 +9237,7 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401927751,2027,2026-27,Regular Season,2026-12-30,2026-12-30 20:00,Scheduled,False,False,True,,202,Tulsa,58,South Florida,,,,,Reynolds Center,Tulsa,OK,,False
 401927340,2027,2026-27,Regular Season,2026-12-30,2026-12-30 20:00,Scheduled,False,False,True,,179,St. Bonaventure,2670,VCU,,,,,Reilly Center,Saint Bonaventure,NY,,False
 401927335,2027,2026-27,Regular Season,2026-12-30,2026-12-30 20:00,Scheduled,False,False,True,,2350,Loyola Chicago,45,George Washington,,,,,Gentile Arena,Chicago,IL,,False
+401925644,2027,2026-27,Regular Season,2026-12-30,2026-12-30 20:00,Scheduled,False,False,False,,2010,Alabama A&M,2730,William Carey,,,,,Event Center,Huntsville,AL,,False
 401922245,2027,2026-27,Regular Season,2026-12-30,2026-12-30 20:00,Scheduled,False,False,False,,2031,Little Rock,56,Stetson,,,,,Jack Stephens Center,Little Rock,AR,,False
 401920899,2027,2026-27,Regular Season,2026-12-30,2026-12-30 20:00,Scheduled,False,False,False,,275,Wisconsin,36,Colorado State,,,,,Kohl Center,Madison,WI,,False
 401920579,2027,2026-27,Regular Season,2026-12-30,2026-12-30 20:00,Scheduled,False,False,True,,46,Georgetown,2752,Xavier,,,,,Capital One Arena,Washington,DC,,False
@@ -9381,7 +9381,6 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401927222,2027,2026-27,Regular Season,2027-01-02,2027-01-02 16:00,Scheduled,False,False,True,,139,Saint Louis,179,St. Bonaventure,,,,,Chaifetz Arena,St. Louis,MO,,False
 401927221,2027,2026-27,Regular Season,2027-01-02,2027-01-02 16:00,Scheduled,False,False,True,,45,George Washington,2603,Saint Joseph's,,,,,Charles E. Smith Center,Washington,DC,,False
 401927218,2027,2026-27,Regular Season,2027-01-02,2027-01-02 16:00,Scheduled,False,False,True,,2325,La Salle,2230,Fordham,,,,,John Glaser Arena,Philadelphia,PA,,False
-401925645,2027,2026-27,Regular Season,2027-01-02,2027-01-02 16:00,Scheduled,False,False,True,,2010,Alabama A&M,2029,Arkansas-Pine Bluff,,,,,Event Center,Huntsville,AL,,False
 401922775,2027,2026-27,Regular Season,2027-01-02,2027-01-02 16:00,Scheduled,False,False,True,,2116,UCF,254,Utah,,,,,Addition Financial Arena,Orlando,FL,,False
 401921042,2027,2026-27,Regular Season,2027-01-02,2027-01-02 16:00,Scheduled,False,False,True,,2016,Alcorn State,2296,Jackson State,,,,,Davey L. Whitney Complex,Lorman,MS,,False
 401918107,2027,2026-27,Regular Season,2027-01-02,2027-01-02 16:00,Scheduled,False,False,True,,103,Boston College,153,North Carolina,,,,,Conte Forum,Chestnut Hill,MA,,False
@@ -9404,6 +9403,7 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401911548,2027,2026-27,Regular Season,2027-01-02,2027-01-02 16:30,Scheduled,False,False,True,,2197,Eastern Illinois,2634,Tennessee State,,,,,Groniger Arena,Charleston,IL,,False
 401929408,2027,2026-27,Regular Season,2027-01-02,2027-01-02 17:00,Scheduled,False,False,False,,233,South Dakota,127162,Ozark Christian,,,,,Sanford Coyote Sports Center,Vermillion,SD,,False
 401928364,2027,2026-27,Regular Season,2027-01-02,2027-01-02 17:00,Scheduled,False,False,True,,2640,Texas Southern,2582,Southern,,,,,H&PE Arena,Houston,TX,,False
+401925645,2027,2026-27,Regular Season,2027-01-02,2027-01-02 17:00,Scheduled,False,False,True,,2010,Alabama A&M,2029,Arkansas-Pine Bluff,,,,,Event Center,Huntsville,AL,,False
 401925636,2027,2026-27,Regular Season,2027-01-02,2027-01-02 17:00,Scheduled,False,False,True,,2154,Coppin State,2169,Delaware State,,,,,Physical Education Complex,Baltimore,MD,,False
 401922529,2027,2026-27,Regular Season,2027-01-02,2027-01-02 17:00,Scheduled,False,False,True,,2287,Illinois State,282,Indiana State,,,,,CEFCU Arena,Normal,IL,,False
 401922229,2027,2026-27,Regular Season,2027-01-02,2027-01-02 17:00,Scheduled,False,False,False,,2627,Tarleton State,2454,North Florida,,,,,EECU Center,Stephenville,TX,,False
@@ -9488,7 +9488,7 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401919768,2027,2026-27,Regular Season,2027-01-04,2027-01-04 19:00,Scheduled,False,False,True,,284,Stonehill,161,Fairleigh Dickinson,,,,,Merkert Gymnasium,South Easton,MA,,False
 401919597,2027,2026-27,Regular Season,2027-01-04,2027-01-04 19:00,Scheduled,False,False,True,,2115,Central Connecticut,2681,Wagner,,,,,Detrick Gymnasium,New Britain,CT,,False
 401911319,2027,2026-27,Regular Season,2027-01-04,2027-01-04 19:00,Scheduled,False,False,True,,43,Yale,225,Brown,,,,,John J. Lee Amphitheater,New Haven,CT,,False
-401925646,2027,2026-27,Regular Season,2027-01-04,2027-01-04 19:30,Scheduled,False,False,True,,2010,Alabama A&M,2400,Mississippi Valley State,,,,,Event Center,Huntsville,AL,,False
+401925646,2027,2026-27,Regular Season,2027-01-04,2027-01-04 20:30,Scheduled,False,False,True,,2010,Alabama A&M,2400,Mississippi Valley State,,,,,Event Center,Huntsville,AL,,False
 401925071,2027,2026-27,Regular Season,2027-01-04,2027-01-04 19:30,Scheduled,False,False,True,,2447,Nicholls,2466,Northwestern State,,,,,David R. Stopher Gymnasium,Thibodaux,LA,,False
 401925036,2027,2026-27,Regular Season,2027-01-04,2027-01-04 19:30,Scheduled,False,False,True,,2377,McNeese,2617,Stephen F. Austin,,,,,Townsley Law Arena,Lake Charles,LA,,False
 401922531,2027,2026-27,Regular Season,2027-01-04,2027-01-04 19:30,Scheduled,False,False,True,,71,Bradley,93,Murray State,,,,,Carver Arena,Peoria,IL,,False
@@ -9826,13 +9826,13 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401921912,2027,2026-27,Regular Season,2027-01-10,2027-01-10 18:30,Scheduled,False,False,True,,2483,Oregon,158,Nebraska,,,,,Matthew Knight Arena,Eugene,OR,,False
 401926124,2027,2026-27,Regular Season,2027-01-11,2027-01-11 00:00,Scheduled,False,False,True,,2029,Arkansas-Pine Bluff,2504,Prairie View A&M,,,,,H.O. Clemmons Arena,Pine Bluff,AR,,False
 401925742,2027,2026-27,Regular Season,2027-01-11,2027-01-11 00:00,Scheduled,False,False,True,,2400,Mississippi Valley State,2640,Texas Southern,,,,,R.W. Harrison HPER Complex,Itta Bena,MS,,False
-401925721,2027,2026-27,Regular Season,2027-01-11,2027-01-11 00:00,Scheduled,False,False,True,,2582,Southern,2065,Bethune-Cookman,,,,,F.G. Clark Activity Center,Baton Rouge,LA,,False
 401921043,2027,2026-27,Regular Season,2027-01-11,2027-01-11 16:00,Scheduled,False,False,True,,2296,Jackson State,2010,Alabama A&M,,,,,Lee E. Williams Athletics and Assembly Center,Jackson,MS,,False
 401925847,2027,2026-27,Regular Season,2027-01-11,2027-01-11 18:00,Scheduled,False,False,True,,2379,Maryland Eastern Shore,2450,Norfolk State,,,,,Hytche Center,Princess Anne,MD,,False
 401921275,2027,2026-27,Regular Season,2027-01-11,2027-01-11 18:30,Scheduled,False,False,True,,2352,Loyola Maryland,44,American University,,,,,Reitz Arena,Baltimore,MD,,False
 401930405,2027,2026-27,Regular Season,2027-01-11,2027-01-11 19:00,Scheduled,False,False,True,,2428,North Carolina Central,2415,Morgan State,,,,,McDougald-McLendon Arena,Durham,NC,,False
 401930157,2027,2026-27,Regular Season,2027-01-11,2027-01-11 19:00,Scheduled,False,False,True,,2016,Alcorn State,2011,Alabama State,,,,,Davey L. Whitney Complex,Lorman,MS,,False
 401927345,2027,2026-27,Regular Season,2027-01-11,2027-01-11 19:00,Scheduled,False,False,True,,2169,Delaware State,47,Howard,,,,,Memorial Hall (DE),Dover,DE,,False
+401925721,2027,2026-27,Regular Season,2027-01-11,2027-01-11 19:00,Scheduled,False,False,True,,2582,Southern,2065,Bethune-Cookman,,,,,F.G. Clark Activity Center,Baton Rouge,LA,,False
 401925638,2027,2026-27,Regular Season,2027-01-11,2027-01-11 19:00,Scheduled,False,False,True,,2569,South Carolina State,2154,Coppin State,,,,,Smith-Hammond-Middleton Memorial Center,Orangeburg,SC,,False
 401924999,2027,2026-27,Regular Season,2027-01-11,2027-01-11 19:00,Scheduled,False,False,True,,2916,Incarnate Word,2617,Stephen F. Austin,,,,,McDermott Center,San Antonio,TX,,False
 401911856,2027,2026-27,Regular Season,2027-01-11,2027-01-11 19:00,Scheduled,False,False,True,,2382,Mercer,2535,Samford,,,,,Hawkins Arena,Macon,GA,,False
@@ -9991,6 +9991,7 @@ game_id,season,season_label,season_type,game_date,tipoff_et,status,completed,neu
 401913449,2027,2026-27,Regular Season,2027-01-14,2027-01-14 22:00,Scheduled,False,False,True,,2502,Portland State,2692,Weber State,,,,,Viking Pavilion,Portland,OR,,False
 401920605,2027,2026-27,Regular Season,2027-01-15,2027-01-15 18:00,Scheduled,False,False,True,,2086,Butler,222,Villanova,,,,,Hinkle Fieldhouse,Indianapolis,IN,,False
 401911321,2027,2026-27,Regular Season,2027-01-15,2027-01-15 18:00,Scheduled,False,False,True,,172,Cornell,225,Brown,,,,,Newman Arena,Ithaca,NY,,False
+401955574,2027,2026-27,Regular Season,2027-01-15,2027-01-15 18:30,Scheduled,False,False,False,,2908,South Carolina Upstate,3229,Virginia Lynchburg,,,,,G.B. Hodge Center,Spartanburg,SC,,False
 401924711,2027,2026-27,Regular Season,2027-01-15,2027-01-15 19:00,Scheduled,False,False,True,,171,Columbia,43,Yale,,,,,Levien Gymnasium,New York,NY,,False
 401911992,2027,2026-27,Regular Season,2027-01-15,2027-01-15 19:00,Scheduled,False,False,True,,324,Coastal Carolina,309,Louisiana,,,,,The HTC Center,Conway,SC,,False
 401920604,2027,2026-27,Regular Season,2027-01-15,2027-01-15 20:00,Scheduled,False,False,True,,2550,Seton Hall,46,Georgetown,,,,,Prudential Center,Newark,NJ,,False
