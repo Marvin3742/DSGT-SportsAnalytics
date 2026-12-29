@@ -1435,18 +1435,18 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2281,2027,Huston Tillotson,Rams,Huston Tillotson Rams,HTU,,,False,000000,,https://a.espncdn.com/guid/68fd63da-561c-af1d-34fc-60817163ce26/logos/default.png
 2871,2027,Kean,Cougars,Kean Cougars,KEAN,,,False,092f56,ffffff,https://a.espncdn.com/i/teamlogos/ncaa/500/2871.png
 3168,2027,Crowley's Ridge,Pioneers,Crowley's Ridge Pioneers,CRC,,,False,,,
-3245,2027,Truett McConnell,Bears,Truett McConnell Bears,TMCN,,,False,,,
-53,2027,Florida Tech,Panthers,Florida Tech Panthers,FIT,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/53.png
 429,2027,Cairn,Highlanders,Cairn Highlanders,CAIR,,,False,,,
 2879,2027,Manhattanville,Valiants,Manhattanville Valiants,MNHV,,,False,,,
 606,2027,St. Thomas (FL),Bobcats,St. Thomas (FL) Bobcats,STFL,,,False,,,
+3245,2027,Truett McConnell,Bears,Truett McConnell Bears,TMCN,,,False,,,
+53,2027,Florida Tech,Panthers,Florida Tech Panthers,FIT,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/53.png
 2355,2027,Lynchburg,Hornets,Lynchburg Hornets,LYBG,,,False,,,
 118,2027,Johns Hopkins,Blue Jays,Johns Hopkins Blue Jays,JHU,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/118.png
 2920,2027,Mobile,Rams,Mobile Rams,MOBL,,,False,,,
 2064,2027,Bethel (TN),Wildcats,Bethel (TN) Wildcats,BTTN,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2064.png
 110031,2027,Benedictine Mesa,Redhawks,Benedictine Mesa Redhawks,BENU,,,False,,,
-130241,2027,Spartanburg Methodist,Pioneers,Spartanburg Methodist Pioneers,SPTB,,,False,,,
-111179,2027,Georgian Court,Lions,Georgian Court Lions,GCTU,,,False,,,
+130241,2027,Spartanburg Methodist,Pioneers,Spartanburg Methodist Pioneers,SPTB,,,False,,,https://a.espncdn.com/guid/5d8a0729-a361-3cb9-bf43-61b3c40f19e9/logos/default.png
+111179,2027,Georgian Court,Lions,Georgian Court Lions,GCTU,,,False,,,https://a.espncdn.com/guid/dcbb33d6-fed4-3503-9b01-514a18c5553b/logos/default.png
 66786,2027,Saint Elizabeth,Eagles,Saint Elizabeth Eagles,STE,,,False,,,https://a.espncdn.com/guid/b0dfdb6c-d80c-30dc-b20c-d13e6de9828b/logos/default.png
 130174,2027,Texas A&M-San Antonio,Jaguars,Texas A&M-San Antonio Jaguars,TASA,,,False,,,
 2374,2027,Marywood,Pacers,Marywood Pacers,MWD,,,False,000000,,
@@ -1459,8 +1459,8 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 2957,2027,Dominican (CA),Penguins,Dominican (CA) Penguins,DMCA,,,False,,,
 2424,2027,New Mexico Highlands,Cowboys,New Mexico Highlands Cowboys,NMHU,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2424.png
 510,2027,Culver Stockton,Wildcats,Culver Stockton Wildcats,CUST,,,False,000000,,
-2625,2027,Talladega,Tornadoes,Talladega Tornadoes,TLDG,,,False,,,https://a.espncdn.com/i/teamlogos/ncaa/500/2625.png
 7639,2027,Thomas,Night Hawks,Thomas Night Hawks,THMU,,,False,,,
+2625,2027,Talladega,Tornadoes,Talladega Tornadoes,TLDG,,,False,,,https://a.espncdn.com/i/teamlogos/ncaa/500/2625.png
 2399,2027,Minnesota Morris,Cougars,Minnesota Morris Cougars,MNMO,,,False,8d191b,e19c25,https://a.espncdn.com/i/teamlogos/ncaa/500/2399.png
 2075,2027,Bowie State,Bulldogs,Bowie State Bulldogs,BOWE,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2075.png
 108862,2027,Sarah Lawrence,Gryphons,Sarah Lawrence Gryphons,SLC,,,False,,,
