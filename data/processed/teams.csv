@@ -1226,7 +1226,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 134891,2027,Georgia Gwinnett,Grizzlies,Georgia Gwinnett Grizzlies,GGC,,,False,,,
 132013,2027,Baptist (Fl),Eagles,Baptist (Fl) Eagles,BAP,,,False,,,https://a.espncdn.com/guid/e9693b3a-c44f-3338-953a-bbb4ca253dbe/logos/default.png
 2689,2027,Washington Maryland,Shoremen,Washington Maryland Shoremen,WCMD,,,False,000000,,
-2157,2027,Covenant,Fighting Scots,Covenant Fighting Scots,COV,,,False,000000,,
+2157,2027,Covenant,Fighting Scots,Covenant Fighting Scots,COV,,,False,000000,,https://a.espncdn.com/guid/a47efcb8-ce34-bf70-d352-9e0b05342221/logos/default.png
 347,2027,Elmira,Soaring Eagles,Elmira Soaring Eagles,ELMR,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/347.png
 2855,2027,Brescia,Bearcats,Brescia Bearcats,BRES,,,False,,,
 2573,2027,Southern New Orleans,Knights,Southern New Orleans Knights,SUNO,,,False,000000,,
@@ -1329,7 +1329,7 @@ team_id,season,team,nickname,display_name,abbreviation,conference_id,conference,
 130189,2027,Vermont State Randolph,Knights,Vermont State Randolph Knights,VTSR,,,False,,,
 124686,2027,Penn State Berks,Nittany Lions,Penn State Berks Nittany Lions,PSBK,,,False,,,
 2071,2027,Bloomsburg,Huskies,Bloomsburg Huskies,BBU,,,False,000000,,https://a.espncdn.com/i/teamlogos/ncaa/500/2071.png
-108842,2027,Emerson,Lions,Emerson Lions,EMRS,,,False,,,
+108842,2027,Emerson,Lions,Emerson Lions,EMRS,,,False,,,https://a.espncdn.com/guid/93850230-2e6f-3868-a7f9-55b0c42f9c2a/logos/default.png
 128326,2027,Carolina Christian,Centurions,Carolina Christian Centurions,NCCC,,,False,,,
 2902,2027,SUNY Fredonia,Blue Devils,SUNY Fredonia Blue Devils,SNYF,,,False,,,
 3166,2027,Arlington Baptist,Patriots,Arlington Baptist Patriots,ABU,,,False,,,
