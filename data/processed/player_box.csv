@@ -288689,3 +288689,1464 @@ game_id,season,team_id,team,opponent_id,player_id,player,jersey,position,starter
 401929195,2027,204,Oregon State,2848,5313124,Sean Blakely Drummond,28,G,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 401929195,2027,204,Oregon State,2848,5175069,Chris Johnson,22,G,False,False,False,18,14,5,8,4,7,0,0,0,2,2,2,1,0,0,3
 401929195,2027,204,Oregon State,2848,4872744,Dennis Evans,11,C,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,41,UConn,2086,5292585,Colben Landrew,3,F,True,False,False,27,12,5,7,0,1,2,4,2,4,6,3,0,0,0,3
+401920583,2027,41,UConn,2086,4895753,Jayden Ross,23,F,True,False,False,36,13,4,9,1,6,4,6,2,5,7,2,1,0,0,2
+401920583,2027,41,UConn,2086,5292602,Na'jai Hines,9,C,True,False,False,27,17,7,11,0,0,3,6,1,3,4,2,1,4,4,4
+401920583,2027,41,UConn,2086,5210821,Junior County,0,G,True,False,False,34,12,3,7,2,4,4,6,2,1,3,4,2,1,4,1
+401920583,2027,41,UConn,2086,5196916,Braylon Mullins,24,G,True,False,False,29,11,3,8,1,3,4,4,2,3,5,3,3,1,3,2
+401920583,2027,41,UConn,2086,5455875,Egor Amosov,17,F,False,False,False,13,0,0,0,0,0,0,0,1,3,4,3,0,0,1,0
+401920583,2027,41,UConn,2086,5142624,Jacob Ross,13,F,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401920583,2027,41,UConn,2086,5312293,Oskar Giltay,18,C,False,False,False,13,0,0,0,0,0,0,1,1,1,2,1,0,1,0,1
+401920583,2027,41,UConn,2086,5175080,Nils Machowski,21,G,False,False,False,19,7,2,6,1,4,2,4,0,1,1,0,1,1,1,4
+401920583,2027,41,UConn,2086,5060718,Jaye Nash,7,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401920583,2027,41,UConn,2086,5144124,Nik Khamenia,4,F,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,41,UConn,2086,4896885,Isaiah Shaw,33,F,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,41,UConn,2086,5311500,Elmir Dzafic,29,C,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,41,UConn,2086,5054083,Silas Demary Jr.,5,G,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,41,UConn,2086,4895737,Solo Ball,1,G,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,2086,Butler,41,5459441,Asim Djulovic,33,F,True,False,False,26,2,1,6,0,3,0,0,1,0,1,2,0,0,0,0
+401920583,2027,2086,Butler,41,5252599,Samis Calderon,6,F,True,False,False,16,0,0,2,0,1,0,0,2,0,2,0,1,1,0,2
+401920583,2027,2086,Butler,41,5143607,Drayton Jones,13,C,True,False,False,26,14,3,6,0,2,8,9,2,5,7,1,0,2,0,3
+401920583,2027,2086,Butler,41,5171788,Eduardo Klafke,8,G,True,False,False,36,16,6,14,4,6,0,2,2,2,4,3,3,0,2,4
+401920583,2027,2086,Butler,41,5107876,Jalen Jackson,1,G,True,False,False,30,9,3,12,0,2,3,4,4,2,6,6,1,0,3,3
+401920583,2027,2086,Butler,41,5241642,Treyson Anderson,44,F,False,False,False,14,5,2,5,1,3,0,0,1,2,3,0,0,0,0,2
+401920583,2027,2086,Butler,41,5459440,Samu Adler,12,G,False,False,False,23,8,3,8,0,4,2,2,1,0,1,0,2,0,1,2
+401920583,2027,2086,Butler,41,5327786,Baron Walker,4,G,False,False,False,17,3,1,5,1,4,0,0,1,1,2,1,0,0,0,1
+401920583,2027,2086,Butler,41,5236221,Jordan Ellerbee,2,G,False,False,False,12,3,1,3,1,3,0,0,0,1,1,1,0,0,3,2
+401920583,2027,2086,Butler,41,5459439,Marko Maric,11,F,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,2086,Butler,41,5311947,Bryson Cardinal,35,F,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,2086,Butler,41,5176171,Christian Moore,5,F,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,2086,Butler,41,5144527,Herly Brutus,0,F,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,2086,Butler,41,5311948,Kevin Ndzie,39,C,False,True,False,,,,,,,,,,,,,,,,
+401920583,2027,2086,Butler,41,5175355,Ethan McComb,3,G,False,True,False,,,,,,,,,,,,,,,,
+401932056,2027,2075,Bowie State,47,5321177,Charles Thomas III,21,F,True,False,False,31,19,7,13,2,3,3,5,1,4,5,1,2,0,4,2
+401932056,2027,2075,Bowie State,47,5321178,Nazaire Hinton,25,C,True,False,False,14,6,2,3,0,0,2,2,1,1,2,0,0,0,0,5
+401932056,2027,2075,Bowie State,47,5321171,Jailin Landis,1,G,True,False,False,18,1,0,5,0,2,1,2,0,1,1,4,0,0,4,4
+401932056,2027,2075,Bowie State,47,5263821,Justin Morrisey,23,G,True,False,False,31,14,4,10,2,4,4,4,1,2,3,1,1,0,3,2
+401932056,2027,2075,Bowie State,47,5263817,Jordan Downs,0,G,True,False,False,25,0,0,4,0,2,0,0,1,3,4,5,1,0,2,3
+401932056,2027,2075,Bowie State,47,5486469,Trent Floystad,,F,False,False,False,17,8,4,8,0,1,0,2,2,2,4,1,1,0,1,2
+401932056,2027,2075,Bowie State,47,5321176,Amari Cribb,20,F,False,False,False,10,2,0,0,0,0,2,2,1,3,4,0,0,2,0,3
+401932056,2027,2075,Bowie State,47,5189038,Tyler Buckhanon,35,F,False,False,False,2,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+401932056,2027,2075,Bowie State,47,5486467,Trey Armstrong,,G,False,False,False,7,0,0,1,0,1,0,1,0,0,0,0,0,0,0,1
+401932056,2027,2075,Bowie State,47,5486466,Silas Devonish-Prince,,G,False,False,False,29,14,4,11,2,7,4,4,1,1,2,2,3,1,2,0
+401932056,2027,2075,Bowie State,47,5264292,Julian King,,G,False,False,False,9,3,1,1,1,1,0,0,0,0,0,0,0,0,0,1
+401932056,2027,2075,Bowie State,47,5321172,Christian Garrett,3,G,False,False,False,4,2,0,1,0,1,2,2,0,0,0,0,0,0,0,0
+401932056,2027,2075,Bowie State,47,5242584,Amir Shaheed,2,G,False,False,False,3,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+401932056,2027,2075,Bowie State,47,5321179,Mike Davis,35,F,False,True,False,,,,,,,,,,,,,,,,
+401932056,2027,2075,Bowie State,47,5321175,Jaiden McGhee,11,F,False,True,False,,,,,,,,,,,,,,,,
+401932056,2027,2075,Bowie State,47,5263818,Joseph Allen,15,F,False,True,False,,,,,,,,,,,,,,,,
+401932056,2027,2075,Bowie State,47,4702083,Jamel Melvin,22,F,False,True,False,,,,,,,,,,,,,,,,
+401932056,2027,2075,Bowie State,47,5321174,KJ West,5,G,False,True,False,,,,,,,,,,,,,,,,
+401932056,2027,2075,Bowie State,47,5321173,Amadou Kaloga,4,G,False,True,False,,,,,,,,,,,,,,,,
+401932056,2027,2075,Bowie State,47,5106669,Guy Fauntleroy,10,G,False,True,False,,,,,,,,,,,,,,,,
+401932056,2027,47,Howard,2075,5217144,Drew Harris,1,F,True,False,False,11,4,2,4,0,1,0,0,0,0,0,1,1,0,0,1
+401932056,2027,47,Howard,2075,4869763,James Brown,13,C,True,False,False,19,10,3,4,0,0,4,5,3,3,6,1,0,0,5,5
+401932056,2027,47,Howard,2075,5243100,Isaiah Brown,0,G,True,False,False,17,9,3,4,0,1,3,3,0,1,1,8,1,0,1,0
+401932056,2027,47,Howard,2075,5192142,Cedric Taylor III,12,G,True,False,False,30,23,8,14,3,4,4,4,1,4,5,3,1,2,2,3
+401932056,2027,47,Howard,2075,5107986,Ose Okojie,11,G,True,False,False,24,16,6,8,2,4,2,3,1,1,2,2,4,0,2,2
+401932056,2027,47,Howard,2075,5316216,Julian Johnson,7,F,False,False,False,6,1,0,1,0,0,1,4,0,3,3,1,0,0,1,1
+401932056,2027,47,Howard,2075,5264278,Josiah Lawson,8,F,False,False,False,23,17,5,10,3,5,4,4,0,3,3,1,1,0,1,1
+401932056,2027,47,Howard,2075,5250600,Calvin Robins Jr.,21,F,False,False,False,11,0,0,0,0,0,0,0,1,4,5,2,0,0,2,2
+401932056,2027,47,Howard,2075,5315575,Gasper Kocevar,6,C,False,False,False,7,0,0,1,0,0,0,0,0,1,1,0,0,0,1,0
+401932056,2027,47,Howard,2075,5316218,Jeremiah Johnson,10,G,False,False,False,6,0,0,2,0,1,0,0,0,0,0,1,0,0,0,1
+401932056,2027,47,Howard,2075,5316215,Shane Frazier,5,G,False,False,False,3,3,1,1,1,1,0,0,1,0,1,0,0,0,0,1
+401932056,2027,47,Howard,2075,5316214,BJ Powell,3,G,False,False,False,6,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1
+401932056,2027,47,Howard,2075,5176075,Cam Gillus,2,G,False,False,False,18,6,1,3,0,0,4,4,0,6,6,3,2,0,0,2
+401932056,2027,47,Howard,2075,5175065,Alex Cotton,4,G,False,False,False,19,11,3,4,3,4,2,2,0,3,3,4,1,0,0,1
+401932056,2027,47,Howard,2075,5316217,River Smith,9,G,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,131784,Regent,2261,5320157,Joshua Hanna,24,F,True,False,False,23,2,1,5,0,1,0,0,0,2,2,5,0,0,3,2
+401926829,2027,131784,Regent,2261,5320154,Chase Mullen,12,F,True,False,False,34,2,1,1,0,0,0,2,2,2,4,0,2,2,2,2
+401926829,2027,131784,Regent,2261,5466184,Jalen Gribbins,2,G,True,False,False,22,3,1,4,1,4,0,0,0,1,1,0,1,0,2,2
+401926829,2027,131784,Regent,2261,5261719,Ichi Layne,23,G,True,False,False,24,12,4,10,2,6,2,2,0,1,1,3,0,0,1,5
+401926829,2027,131784,Regent,2261,5257884,Christian Brown,10,G,True,False,False,37,26,9,14,4,6,4,4,2,3,5,6,3,0,4,1
+401926829,2027,131784,Regent,2261,5466189,Chauncey Gilliam,22,F,False,False,False,22,11,4,5,1,1,2,2,2,2,4,0,2,1,4,4
+401926829,2027,131784,Regent,2261,5320153,Jaxson Delane,21,F,False,False,False,5,2,1,1,0,0,0,0,0,2,2,0,0,0,0,1
+401926829,2027,131784,Regent,2261,5466188,Xavier Bland,13,G,False,False,False,11,0,0,3,0,3,0,0,0,1,1,1,0,0,1,4
+401926829,2027,131784,Regent,2261,5466186,Lamar Walters,8,G,False,False,False,12,9,4,6,0,1,1,1,0,2,2,1,0,0,2,1
+401926829,2027,131784,Regent,2261,5257888,Antoine Brown,20,G,False,False,False,10,6,2,4,1,3,1,1,0,2,2,0,0,0,0,0
+401926829,2027,131784,Regent,2261,5320159,Dorian Tema,25,F,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,131784,Regent,2261,5320156,Darcy Minega,7,F,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,131784,Regent,2261,5466187,AJ Kilmartin,11,G,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,131784,Regent,2261,5466185,Joziah Mincey,3,G,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,131784,Regent,2261,5466183,Joaquin Harley,1,G,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,131784,Regent,2261,5320152,Grant Worley,5,G,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,131784,Regent,2261,5320151,Carmelo Martinez,0,G,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,2261,Hampton,131784,5458766,Peter Da Cruz,7,F,True,False,False,13,6,2,2,0,0,2,2,1,4,5,0,1,1,2,1
+401926829,2027,2261,Hampton,131784,5177169,Max Frazier,8,F,True,False,False,32,8,4,8,0,0,0,0,3,5,8,4,3,5,3,0
+401926829,2027,2261,Hampton,131784,5313633,Tyler Jackson,2,G,True,False,False,13,2,1,4,0,2,0,0,1,0,1,0,0,0,1,1
+401926829,2027,2261,Hampton,131784,5176756,Etienne Strothers,5,G,True,False,False,32,12,2,6,1,2,7,10,1,1,2,3,3,2,1,0
+401926829,2027,2261,Hampton,131784,5108000,Seth Hubbard,12,G,True,False,False,33,31,9,22,5,12,8,10,0,1,1,4,2,0,1,2
+401926829,2027,2261,Hampton,131784,5458769,Zion Ibekwe,15,F,False,False,False,19,14,4,8,0,0,6,9,3,3,6,0,1,0,1,0
+401926829,2027,2261,Hampton,131784,5174962,Cornelius Robinson III,23,F,False,False,False,26,9,4,4,0,0,1,1,4,4,8,0,1,0,1,3
+401926829,2027,2261,Hampton,131784,5458765,Rav Randhawa,4,G,False,False,False,6,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1
+401926829,2027,2261,Hampton,131784,5458764,Nehemiah Lawrence,0,G,False,False,False,4,0,0,1,0,0,0,0,1,0,1,0,1,0,0,1
+401926829,2027,2261,Hampton,131784,5312155,Aidan Haskins,13,G,False,False,False,3,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+401926829,2027,2261,Hampton,131784,5174850,Aaron Davis III,1,G,False,False,False,15,4,1,4,1,4,1,2,0,0,0,0,1,0,0,4
+401926829,2027,2261,Hampton,131784,4897873,Jayme Mitchell Jr.,3,G,False,False,False,4,2,1,1,0,0,0,0,0,0,0,0,0,0,0,2
+401926829,2027,2261,Hampton,131784,5458770,Sylvanus Tabe,21,F,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,2261,Hampton,131784,5458767,William Preston,9,F,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,2261,Hampton,131784,5458768,Chris Eldredge,10,G,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,2261,Hampton,131784,5239647,Hamza Asadallah,30,G,False,True,False,,,,,,,,,,,,,,,,
+401926829,2027,2261,Hampton,131784,5239646,Kellan Lewis,20,G,False,True,False,,,,,,,,,,,,,,,,
+401924709,2027,108862,Sarah Lawrence,171,5182155,Noah Elovitz-Fields,22,F,True,False,False,15,4,2,2,0,0,0,0,2,1,3,2,2,0,0,0
+401924709,2027,108862,Sarah Lawrence,171,5182154,Aiden Morel,11,F,True,False,False,17,17,6,11,5,8,0,0,1,0,1,0,1,0,1,0
+401924709,2027,108862,Sarah Lawrence,171,5325817,Gabe Downes,21,G,True,False,False,20,11,4,14,1,5,2,2,1,0,1,0,0,0,0,3
+401924709,2027,108862,Sarah Lawrence,171,5258839,Thomas Matonti,13,G,True,False,False,11,0,0,3,0,2,0,0,0,1,1,0,1,0,0,0
+401924709,2027,108862,Sarah Lawrence,171,5182153,Andrew Kim,2,G,True,False,False,19,2,1,4,0,0,0,0,0,0,0,2,0,0,2,0
+401924709,2027,108862,Sarah Lawrence,171,5471652,Miles Burton,23,F,False,False,False,12,2,0,2,0,1,2,2,1,1,2,0,0,0,1,0
+401924709,2027,108862,Sarah Lawrence,171,5470669,Thomas Davenport,32,C,False,False,False,25,2,1,4,0,0,0,0,1,2,3,0,0,1,0,1
+401924709,2027,108862,Sarah Lawrence,171,5470668,Jayden Vasisht,15,G,False,False,False,13,0,0,2,0,2,0,0,1,0,1,1,0,0,3,1
+401924709,2027,108862,Sarah Lawrence,171,5470666,Coen Sponsel,5,G,False,False,False,18,3,1,7,1,7,0,0,0,1,1,0,0,0,0,0
+401924709,2027,108862,Sarah Lawrence,171,5470665,Hezekiah McCoy,3,G,False,False,False,18,8,3,9,1,3,1,2,1,2,3,1,1,0,2,0
+401924709,2027,108862,Sarah Lawrence,171,5258838,Gavin Wright,44,G,False,False,False,29,3,1,9,1,4,0,0,1,1,2,1,3,0,1,4
+401924709,2027,108862,Sarah Lawrence,171,5182157,Anthony Aruffo,4,G,False,False,False,3,0,0,1,0,0,0,0,0,1,1,1,0,0,0,1
+401924709,2027,108862,Sarah Lawrence,171,5470671,Romeo Wright,34,F,False,True,False,,,,,,,,,,,,,,,,
+401924709,2027,108862,Sarah Lawrence,171,5470670,Zac Agichtein,33,F,False,True,False,,,,,,,,,,,,,,,,
+401924709,2027,108862,Sarah Lawrence,171,5470667,Jack Van Amburg,14,G,False,True,False,,,,,,,,,,,,,,,,
+401924709,2027,171,Columbia,108862,5313686,Connor Igoe,10,F,True,False,False,14,9,4,5,0,0,1,4,0,5,5,4,0,0,1,1
+401924709,2027,171,Columbia,108862,5241715,Mason Ritter,14,F,True,False,False,17,8,4,5,0,0,0,0,3,3,6,6,0,1,0,0
+401924709,2027,171,Columbia,108862,5458785,Josh Pratt,1,G,True,False,False,21,14,6,13,2,6,0,0,0,1,1,5,1,0,1,1
+401924709,2027,171,Columbia,108862,5241712,Gerard O'Keefe,4,G,True,False,False,19,12,4,6,4,5,0,0,0,2,2,2,1,0,0,0
+401924709,2027,171,Columbia,108862,5060729,Josiah Cunningham,8,G,True,False,False,12,8,2,2,1,1,3,3,0,0,0,0,0,0,0,0
+401924709,2027,171,Columbia,108862,5458789,Luke Cruz,34,F,False,False,False,4,0,0,1,0,0,0,0,1,0,1,1,0,2,0,1
+401924709,2027,171,Columbia,108862,5248295,Douglas Langford,7,F,False,False,False,19,10,5,5,0,0,0,0,1,8,9,0,1,0,0,0
+401924709,2027,171,Columbia,108862,5243061,Leland Coleman,6,F,False,False,False,8,5,2,4,1,1,0,0,0,1,1,1,0,0,2,2
+401924709,2027,171,Columbia,108862,5241713,Nigel Clarkson,11,F,False,False,False,11,2,1,2,0,0,0,0,2,0,2,2,0,0,2,0
+401924709,2027,171,Columbia,108862,5175887,Richard Nweke,22,F,False,False,False,4,0,0,0,0,0,0,0,0,3,3,1,1,0,1,1
+401924709,2027,171,Columbia,108862,5458788,Trae Nunn,13,G,False,False,False,20,13,5,9,3,7,0,0,0,6,6,3,0,0,1,0
+401924709,2027,171,Columbia,108862,5458787,Nino Zarkovic,12,G,False,False,False,6,3,1,1,1,1,0,0,1,2,3,0,0,0,2,0
+401924709,2027,171,Columbia,108862,5458786,Michael Madueme,9,G,False,False,False,13,7,1,3,1,2,4,4,3,1,4,1,1,1,0,0
+401924709,2027,171,Columbia,108862,5458784,Gabe Hornberger,0,G,False,False,False,14,12,4,7,4,6,0,0,2,2,4,1,0,0,0,1
+401924709,2027,171,Columbia,108862,5313685,Hampton Sanders,2,G,False,False,False,18,9,3,5,3,5,0,0,0,4,4,5,1,0,2,0
+401924709,2027,171,Columbia,108862,5313687,Miles Franklin,24,G,False,True,False,,,,,,,,,,,,,,,,
+401924709,2027,171,Columbia,108862,5175886,Nicolo Romanelli,5,G,False,True,False,,,,,,,,,,,,,,,,
+401924709,2027,171,Columbia,108862,5174806,Dan Vessey,21,G,False,True,False,,,,,,,,,,,,,,,,
+401911960,2027,2572,Southern Miss,2247,5314309,Cameron Wallace,24,F,True,False,False,31,17,6,15,0,1,5,6,5,7,12,1,0,0,1,4
+401911960,2027,2572,Southern Miss,2247,5106839,Fallou Diagne,7,C,True,False,False,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401911960,2027,2572,Southern Miss,2247,5461620,Dorion Bowen,13,G,True,False,False,14,2,1,6,0,1,0,0,2,1,3,1,1,0,2,2
+401911960,2027,2572,Southern Miss,2247,5461619,Anthony Igiede,8,G,True,False,False,26,10,1,6,0,1,8,10,4,0,4,1,1,2,0,1
+401911960,2027,2572,Southern Miss,2247,4577803,Brandon Weston,20,G,True,False,False,20,2,1,6,0,1,0,0,2,2,4,0,0,1,1,0
+401911960,2027,2572,Southern Miss,2247,5461618,Mike Montano,6,F,False,False,False,3,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1
+401911960,2027,2572,Southern Miss,2247,5243238,Marcus Overstreet,22,F,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401911960,2027,2572,Southern Miss,2247,5461617,DeAndre Harvey,5,G,False,False,False,3,2,1,3,0,1,0,0,0,0,0,0,0,0,0,0
+401911960,2027,2572,Southern Miss,2247,5461616,Elliot Tulip,4,G,False,False,False,10,3,1,3,1,3,0,0,0,0,0,0,0,0,0,0
+401911960,2027,2572,Southern Miss,2247,5322159,Camden Cerese,1,G,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401911960,2027,2572,Southern Miss,2247,5313271,Chandler Watts,0,G,False,False,False,10,0,0,0,0,0,0,2,0,2,2,0,0,1,1,0
+401911960,2027,2572,Southern Miss,2247,5240665,Brewer Carruth,23,G,False,False,False,27,12,5,8,2,5,0,0,3,4,7,1,2,0,0,3
+401911960,2027,2572,Southern Miss,2247,5177538,Jalyke Gaines-Wyatt,2,G,False,False,False,27,9,3,12,0,2,3,3,0,1,1,2,1,1,1,1
+401911960,2027,2572,Southern Miss,2247,5176218,Isaac Taveras,10,G,False,False,False,21,7,3,11,0,2,1,1,2,3,5,1,2,2,1,5
+401911960,2027,2572,Southern Miss,2247,5461621,Max Blank,49,C,False,True,False,,,,,,,,,,,,,,,,
+401911960,2027,2572,Southern Miss,2247,5471855,Brooks Roberts,11,G,False,True,False,,,,,,,,,,,,,,,,
+401911960,2027,2572,Southern Miss,2247,5461615,Cy Merrett,3,G,False,True,False,,,,,,,,,,,,,,,,
+401911960,2027,2247,Georgia State,2572,5238222,Jacolb Fredson-Cole,10,F,True,False,False,32,20,7,9,3,4,3,5,4,4,8,4,2,0,0,4
+401911960,2027,2247,Georgia State,2572,5106670,Mason Nicholson,50,C,True,False,False,23,6,2,5,0,0,2,4,5,5,10,1,0,7,1,1
+401911960,2027,2247,Georgia State,2572,5313072,Chris Jones,0,G,True,False,False,24,14,5,9,1,2,3,5,2,3,5,0,0,2,4,1
+401911960,2027,2247,Georgia State,2572,5176795,Jacob Meyer,4,G,True,False,False,35,14,5,13,2,6,2,2,0,4,4,8,2,0,2,3
+401911960,2027,2247,Georgia State,2572,5176149,David Thomas,12,G,True,False,False,31,7,2,10,1,8,2,4,0,2,2,2,0,1,0,2
+401911960,2027,2247,Georgia State,2572,5175066,Terrance Dixon Jr.,23,F,False,False,False,12,3,1,3,0,0,1,2,2,2,4,0,0,1,1,0
+401911960,2027,2247,Georgia State,2572,5144528,Keeper Jackson,24,F,False,False,False,2,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+401911960,2027,2247,Georgia State,2572,5241454,Jaden Jackson,14,G,False,False,False,25,14,4,10,4,9,2,2,1,3,4,0,0,0,0,1
+401911960,2027,2247,Georgia State,2572,5144382,Zion Wilburn,8,G,False,False,False,7,0,0,0,0,0,0,0,1,0,1,0,0,0,1,1
+401911960,2027,2247,Georgia State,2572,5107357,AJ Smith,1,G,False,False,False,9,4,1,4,1,2,1,2,0,0,0,1,1,0,0,1
+401911960,2027,2247,Georgia State,2572,5460905,Orion Wilson,15,F,False,True,False,,,,,,,,,,,,,,,,
+401911960,2027,2247,Georgia State,2572,5176285,Jonas Sirtautas,11,F,False,True,False,,,,,,,,,,,,,,,,
+401911960,2027,2247,Georgia State,2572,5460906,Shiyloh Fisher,32,G,False,True,False,,,,,,,,,,,,,,,,
+401911960,2027,2247,Georgia State,2572,5460904,Owen Augunas,2,G,False,True,False,,,,,,,,,,,,,,,,
+401911960,2027,2247,Georgia State,2572,5174934,Eric Parnell,7,G,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2653,Troy,2026,5176731,Kerrington Kiel,0,F,True,False,False,27,13,3,4,2,3,5,6,2,2,4,2,1,0,0,2
+401911957,2027,2653,Troy,2026,5461631,Afonso Pacheco,27,C,True,False,False,24,6,3,4,0,0,0,0,2,4,6,0,0,0,3,2
+401911957,2027,2653,Troy,2026,5174612,Robert Davis Jr.,4,G,True,False,False,30,12,3,5,3,4,3,3,0,1,1,0,0,0,0,2
+401911957,2027,2653,Troy,2026,5107298,Donovan Oday,3,G,True,False,False,36,26,10,21,4,10,2,2,1,3,4,2,4,0,2,3
+401911957,2027,2653,Troy,2026,4845378,Jacoi Hutchinson,1,G,True,False,False,29,14,4,11,0,3,6,6,2,1,3,6,3,0,1,2
+401911957,2027,2653,Troy,2026,5240263,Mobi Ikegwuruka,7,F,False,False,False,16,2,1,1,0,0,0,0,1,6,7,0,0,0,0,0
+401911957,2027,2653,Troy,2026,5196866,Caden Diggs,11,F,False,False,False,13,5,1,3,0,1,3,4,1,2,3,1,0,0,2,1
+401911957,2027,2653,Troy,2026,5461629,Romain Valakou,6,G,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401911957,2027,2653,Troy,2026,5461627,Caua Pacheco,2,G,False,False,False,23,7,1,2,0,1,5,6,0,0,0,1,1,0,1,3
+401911957,2027,2653,Troy,2026,5240748,Evan Griffin,25,F,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2653,Troy,2026,4683781,Sam Walters,24,F,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2653,Troy,2026,5461630,Tucker Wadsworth,23,G,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2653,Troy,2026,5461628,Willie Piggott Jr.,5,G,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2653,Troy,2026,5313367,Hikaru Awata,30,G,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2653,Troy,2026,5311994,Jayme Kontuniemi,8,G,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2026,App State,2653,5312353,Ted Neal,7,F,True,False,False,7,4,2,2,0,0,0,0,0,1,1,0,0,0,0,3
+401911957,2027,2026,App State,2653,5177526,Chad Moodie,23,F,True,False,False,20,4,0,2,0,0,4,6,0,1,1,2,0,0,2,1
+401911957,2027,2026,App State,2653,5459549,Jonathan Moss,2,G,True,False,False,35,12,4,13,2,5,2,2,0,3,3,4,0,1,2,1
+401911957,2027,2026,App State,2653,5243155,Jaylen Colon,9,G,True,False,False,28,15,5,7,4,6,1,2,0,0,0,1,0,0,3,3
+401911957,2027,2026,App State,2653,5186673,Ben Kopetzki,5,G,True,False,False,32,16,5,10,4,6,2,2,0,3,3,3,1,0,2,4
+401911957,2027,2026,App State,2653,5459551,Da'Mori Lytch,6,F,False,False,False,31,13,5,6,0,0,3,3,2,3,5,1,0,1,1,1
+401911957,2027,2026,App State,2653,5239586,Andrin Njock,21,F,False,False,False,15,4,2,4,0,2,0,1,0,0,0,1,2,0,0,2
+401911957,2027,2026,App State,2653,5459552,Bryan Chretien,17,C,False,False,False,5,2,1,1,0,0,0,0,0,0,0,0,0,0,0,1
+401911957,2027,2026,App State,2653,5242407,Hermann Koffi,25,G,False,False,False,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401911957,2027,2026,App State,2653,5176798,Eren Banks,4,G,False,False,False,19,5,2,3,1,2,0,0,0,2,2,2,1,0,2,0
+401911957,2027,2026,App State,2653,5312356,Grant Clayton,33,F,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2026,App State,2653,5312036,Rrezon Elezaj,12,C,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2026,App State,2653,5459553,Jackson Love,22,G,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2026,App State,2653,5459550,Mason Costello,3,G,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2026,App State,2653,5312351,KJ Vasser,0,G,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2026,App State,2653,5311917,Corbin Allen,13,G,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2026,App State,2653,5239584,Cameron O'Kelley,14,G,False,True,False,,,,,,,,,,,,,,,,
+401911957,2027,2026,App State,2653,5176759,Luke Ledford,32,G,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2405,Monmouth,2619,5313726,Stefanos Spartalis,10,F,True,False,False,32,4,1,7,0,1,2,3,4,9,13,0,1,1,4,2
+401905212,2027,2405,Monmouth,2619,5101818,O'Marion Harvey,8,F,True,False,False,14,0,0,1,0,1,0,0,0,1,1,1,0,1,1,4
+401905212,2027,2405,Monmouth,2619,5459965,Torrey Brooks Jr.,3,G,True,False,False,33,10,4,13,0,4,2,2,0,2,2,5,1,1,3,1
+401905212,2027,2405,Monmouth,2619,5311862,Ashton Walker,1,G,True,False,False,26,12,5,9,1,4,1,1,1,4,5,0,2,0,0,3
+401905212,2027,2405,Monmouth,2619,5106703,Jack Collins,13,G,True,False,False,35,8,2,6,1,5,3,4,4,1,5,4,1,0,0,0
+401905212,2027,2405,Monmouth,2619,5311922,Stephen Osei,44,F,False,False,False,8,0,0,1,0,0,0,0,2,1,3,0,0,0,2,1
+401905212,2027,2405,Monmouth,2619,5247156,Lo Walker,0,G,False,False,False,4,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1
+401905212,2027,2405,Monmouth,2619,5242916,Jakai Sanders,2,G,False,False,False,15,3,1,2,1,2,0,0,0,1,1,2,2,0,3,2
+401905212,2027,2405,Monmouth,2619,5240966,Jinup Dobuol,24,G,False,False,False,5,6,2,5,2,4,0,0,0,0,0,0,0,1,0,0
+401905212,2027,2405,Monmouth,2619,5107358,Madison Durr,11,G,False,False,False,28,11,4,9,0,1,3,3,1,1,2,1,1,0,1,0
+401905212,2027,2405,Monmouth,2619,5459967,Stefan Marjanovic,31,F,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2405,Monmouth,2619,5327279,Dylan Perry,5,F,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2405,Monmouth,2619,5174963,Quinn Peters,42,F,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2405,Monmouth,2619,5459966,Jebron Harris,4,G,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2405,Monmouth,2619,5312165,Zubayr Griffin,20,G,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2405,Monmouth,2619,5242599,Lucas Orchard,9,G,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2405,Monmouth,2619,5174961,Jack Leahy,,G,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2619,Stony Brook,2405,5312187,Tomas Valentiny,21,F,True,False,False,24,0,0,6,0,4,0,0,5,3,8,4,3,0,1,2
+401905212,2027,2619,Stony Brook,2405,5176349,Jaden Daughtry,2,F,True,False,False,28,15,6,11,1,4,2,2,4,5,9,2,0,2,2,3
+401905212,2027,2619,Stony Brook,2405,5175788,Bryan Ndjonga,9,F,True,False,False,35,12,5,11,2,6,0,0,5,3,8,3,1,1,2,1
+401905212,2027,2619,Stony Brook,2405,5459979,Ozgur Cengiz,1,G,True,False,False,27,8,3,11,2,7,0,1,0,2,2,2,1,1,3,4
+401905212,2027,2619,Stony Brook,2405,5174294,Morris Ugusuk,4,G,True,False,False,40,14,5,15,2,10,2,2,0,5,5,2,1,0,2,0
+401905212,2027,2619,Stony Brook,2405,5242282,Quin Gorman,15,F,False,False,False,10,0,0,2,0,1,0,0,1,0,1,0,0,0,0,1
+401905212,2027,2619,Stony Brook,2405,5312184,Ethan Simmon,7,G,False,False,False,15,3,1,3,1,3,0,0,0,1,1,0,0,0,1,2
+401905212,2027,2619,Stony Brook,2405,5312182,Jonah Butler,3,G,False,False,False,21,4,1,4,0,1,2,2,1,0,1,0,2,0,0,1
+401905212,2027,2619,Stony Brook,2405,5312015,Efe Vatan,34,F,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2619,Stony Brook,2405,5311914,Leonardo Van Elswyk,33,C,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2619,Stony Brook,2405,5459981,Kasen Daeger,10,G,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2619,Stony Brook,2405,5459980,Kenny Fields,5,G,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2619,Stony Brook,2405,5312183,Liam Dagostino,6,G,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2619,Stony Brook,2405,5242281,Collin O'Connor,13,G,False,True,False,,,,,,,,,,,,,,,,
+401905212,2027,2619,Stony Brook,2405,5239545,Kingston Price,0,G,False,True,False,,,,,,,,,,,,,,,,
+401929398,2027,123350,Park University Gilbert,2437,5470660,Jonathan Dillon,22,F,True,False,False,16,2,1,1,0,0,0,2,4,4,8,0,2,0,1,3
+401929398,2027,123350,Park University Gilbert,2437,5325509,Ricky Adams,35,F,True,False,False,16,0,0,2,0,0,0,0,1,1,2,0,1,1,1,3
+401929398,2027,123350,Park University Gilbert,2437,5470656,Luke Olmstead,12,G,True,False,False,19,2,0,4,0,2,2,2,0,3,3,0,1,0,0,1
+401929398,2027,123350,Park University Gilbert,2437,5470653,Kory Blunt,5,G,True,False,False,22,11,2,9,0,3,7,7,0,0,0,1,1,0,1,0
+401929398,2027,123350,Park University Gilbert,2437,5470651,Isaiah Duve,3,G,True,False,False,28,20,6,16,2,6,6,6,0,3,3,3,2,0,4,1
+401929398,2027,123350,Park University Gilbert,2437,5470662,Amari Hill,24,F,False,False,False,13,1,0,0,0,0,1,2,0,5,5,0,0,2,0,4
+401929398,2027,123350,Park University Gilbert,2437,5470659,Lloyd Akudinobi,20,F,False,False,False,14,2,0,0,0,0,2,2,0,2,2,0,0,1,0,2
+401929398,2027,123350,Park University Gilbert,2437,5325511,David Onyeogaziri,21,F,False,False,False,7,2,0,3,0,0,2,2,1,2,3,0,0,0,1,4
+401929398,2027,123350,Park University Gilbert,2437,5190751,Tyson Banks,33,F,False,False,False,14,5,2,5,1,2,0,0,0,6,6,0,0,0,0,2
+401929398,2027,123350,Park University Gilbert,2437,5470661,Eli Fleming,23,G,False,False,False,13,6,2,5,2,5,0,0,0,0,0,1,1,0,0,3
+401929398,2027,123350,Park University Gilbert,2437,5470657,Gavin Bates,13,G,False,False,False,18,13,4,10,2,7,3,3,2,1,3,0,1,0,0,0
+401929398,2027,123350,Park University Gilbert,2437,5470654,Jaylen Fulton,10,G,False,False,False,6,0,0,1,0,1,0,0,0,0,0,0,0,0,1,2
+401929398,2027,123350,Park University Gilbert,2437,5470649,Reese Snellman,1,G,False,False,False,14,9,3,10,1,5,2,4,0,0,0,1,1,0,2,1
+401929398,2027,123350,Park University Gilbert,2437,5470663,MJ Tia,32,F,False,True,False,,,,,,,,,,,,,,,,
+401929398,2027,123350,Park University Gilbert,2437,5470650,Zeid Salem,2,F,False,True,False,,,,,,,,,,,,,,,,
+401929398,2027,123350,Park University Gilbert,2437,5470664,Jose Maldonado Jr.,,G,False,True,False,,,,,,,,,,,,,,,,
+401929398,2027,123350,Park University Gilbert,2437,5470658,Alex Burns,15,G,False,True,False,,,,,,,,,,,,,,,,
+401929398,2027,123350,Park University Gilbert,2437,5470655,Isaiah Vargas,11,G,False,True,False,,,,,,,,,,,,,,,,
+401929398,2027,123350,Park University Gilbert,2437,5470652,Ethan Russell,4,G,False,True,False,,,,,,,,,,,,,,,,
+401929398,2027,2437,Omaha,123350,5239573,Justin Bolis,7,F,True,False,False,10,3,0,2,0,1,3,4,0,2,2,0,0,0,3,0
+401929398,2027,2437,Omaha,123350,5177349,Isaac Ondekane,24,C,True,False,False,12,1,0,1,0,0,1,2,0,4,4,1,0,0,0,1
+401929398,2027,2437,Omaha,123350,5461713,Jonny Jordan Jr.,11,G,True,False,False,36,17,4,11,0,3,9,11,0,7,7,8,2,0,5,3
+401929398,2027,2437,Omaha,123350,5313362,Deke Thompson,21,G,True,False,False,30,17,7,13,3,8,0,0,0,7,7,2,0,0,0,0
+401929398,2027,2437,Omaha,123350,5177015,Grant Stubblefield,3,G,True,False,False,18,4,2,6,0,3,0,2,0,0,0,2,1,0,4,4
+401929398,2027,2437,Omaha,123350,5461711,Dace Pleasant,5,F,False,False,False,9,0,0,0,0,0,0,0,0,2,2,2,0,0,1,2
+401929398,2027,2437,Omaha,123350,5314815,Brock Scholl,44,F,False,False,False,26,16,6,11,2,5,2,4,2,8,10,1,0,1,0,1
+401929398,2027,2437,Omaha,123350,5108143,Chris Dockery,0,F,False,False,False,15,8,3,4,0,0,2,5,3,2,5,3,1,1,0,3
+401929398,2027,2437,Omaha,123350,5313839,Heri Bukinga,32,C,False,False,False,12,4,1,1,0,0,2,4,1,4,5,0,1,1,1,3
+401929398,2027,2437,Omaha,123350,5313375,Cahmai Crosby,2,G,False,False,False,25,23,7,9,5,6,4,5,1,4,5,2,2,0,0,4
+401929398,2027,2437,Omaha,123350,5241627,Aidan Skradis,12,G,False,False,False,7,0,0,2,0,1,0,0,0,0,0,0,1,0,0,1
+401929398,2027,2437,Omaha,123350,5461714,Gavin Baker,42,F,False,True,False,,,,,,,,,,,,,,,,
+401929398,2027,2437,Omaha,123350,5461712,Ethan Sheats,8,F,False,True,False,,,,,,,,,,,,,,,,
+401929398,2027,2437,Omaha,123350,5241911,Cory Curtis Jr.,1,G,False,True,False,,,,,,,,,,,,,,,,
+401929398,2027,2437,Omaha,123350,5181402,Brandon Orgilbold,13,G,False,True,False,,,,,,,,,,,,,,,,
+401929393,2027,507,Concordia (NE),2449,5469699,Derek Tonjes,,F,True,False,False,15,2,1,4,0,0,0,0,0,1,1,0,2,0,0,0
+401929393,2027,507,Concordia (NE),2449,5321008,Hayden Frank,,G,True,False,False,25,12,5,9,2,6,0,0,0,0,0,2,1,1,1,2
+401929393,2027,507,Concordia (NE),2449,5321005,Jaxon Stueve,,G,True,False,False,24,7,3,7,1,4,0,0,2,2,4,2,0,0,1,0
+401929393,2027,507,Concordia (NE),2449,5321002,Brooks Kissinger,,G,True,False,False,20,9,3,4,1,2,2,4,0,0,0,1,1,0,2,2
+401929393,2027,507,Concordia (NE),2449,5320998,Dane Jacobsen,,G,True,False,False,25,14,4,5,4,5,2,2,0,0,0,4,1,0,0,0
+401929393,2027,507,Concordia (NE),2449,5469701,Leo Schoenberger,,F,False,False,False,6,0,0,2,0,0,0,0,1,0,1,2,0,0,0,0
+401929393,2027,507,Concordia (NE),2449,5469697,Colby Rautenberg,,F,False,False,False,16,4,2,4,0,0,0,0,0,2,2,0,0,3,0,0
+401929393,2027,507,Concordia (NE),2449,5469696,Cody Hesser,,F,False,False,False,10,0,0,2,0,1,0,0,0,3,3,1,1,0,0,0
+401929393,2027,507,Concordia (NE),2449,5321012,Peyton Brown,,F,False,False,False,6,5,2,4,1,3,0,0,0,0,0,0,0,0,2,1
+401929393,2027,507,Concordia (NE),2449,5321007,Jerry Ingison,,F,False,False,False,5,0,0,0,0,0,0,0,1,2,3,0,0,1,0,0
+401929393,2027,507,Concordia (NE),2449,5469700,Tate Kreisel,,G,False,False,False,3,2,0,2,0,1,2,2,1,0,1,0,0,0,1,1
+401929393,2027,507,Concordia (NE),2449,5469698,Eli Nordling,,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401929393,2027,507,Concordia (NE),2449,5469695,Cal Kissinger,,G,False,False,False,14,4,1,3,0,1,2,2,0,1,1,1,1,0,0,1
+401929393,2027,507,Concordia (NE),2449,5321006,Garret Johnson,,G,False,False,False,16,6,2,6,2,6,0,0,0,0,0,0,2,0,1,3
+401929393,2027,507,Concordia (NE),2449,5321004,Garrett Grandgenett,,G,False,False,False,6,0,0,1,0,1,0,0,0,1,1,0,0,0,0,1
+401929393,2027,507,Concordia (NE),2449,5320999,Jacob Duitsman,,G,False,False,False,8,0,0,1,0,1,0,0,0,1,1,0,0,0,0,0
+401929393,2027,507,Concordia (NE),2449,5321011,Jace Nelson,,F,False,True,False,,,,,,,,,,,,,,,,
+401929393,2027,507,Concordia (NE),2449,5185529,Tate Odvody,,F,False,True,False,,,,,,,,,,,,,,,,
+401929393,2027,2449,North Dakota State,507,5461685,Kaden Tate,3,F,True,False,False,17,1,0,2,0,1,1,2,3,5,8,1,2,2,1,1
+401929393,2027,2449,North Dakota State,507,5461686,Max Iversen,4,G,True,False,False,30,18,6,8,6,7,0,0,0,4,4,3,1,0,3,0
+401929393,2027,2449,North Dakota State,507,5241641,Carson Smith,7,G,True,False,False,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401929393,2027,2449,North Dakota State,507,5241640,Andy Stefonowicz,5,G,True,False,False,26,13,4,7,4,6,1,1,0,1,1,2,0,0,1,1
+401929393,2027,2449,North Dakota State,507,5101782,Melvin Bell Jr.,1,G,True,False,False,26,7,3,5,1,2,0,0,3,1,4,0,0,0,3,3
+401929393,2027,2449,North Dakota State,507,5461689,Oliver Junker,22,F,False,False,False,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401929393,2027,2449,North Dakota State,507,5241910,Andrew Nagy,44,F,False,False,False,30,10,4,13,2,8,0,0,3,4,7,4,0,0,3,2
+401929393,2027,2449,North Dakota State,507,5314779,Riley Massey,2,G,False,False,False,21,13,3,5,3,4,4,4,0,1,1,1,2,0,1,1
+401929393,2027,2449,North Dakota State,507,5312976,Rob Diaz III,0,G,False,False,False,21,5,2,3,0,1,1,1,1,4,5,5,0,1,0,2
+401929393,2027,2449,North Dakota State,507,5311973,Jaziah Harper,14,G,False,False,False,20,16,7,13,2,3,0,0,1,3,4,1,0,1,0,0
+401929393,2027,2449,North Dakota State,507,5461691,Colin Stack,35,F,False,True,False,,,,,,,,,,,,,,,,
+401929393,2027,2449,North Dakota State,507,5461687,Chance Schoenfeld,12,F,False,True,False,,,,,,,,,,,,,,,,
+401929393,2027,2449,North Dakota State,507,5248277,Karl Poom,23,F,False,True,False,,,,,,,,,,,,,,,,
+401929393,2027,2449,North Dakota State,507,5461690,Santiago Paz Vazquez,30,G,False,True,False,,,,,,,,,,,,,,,,
+401929393,2027,2449,North Dakota State,507,5461688,Amir Danforth,13,G,False,True,False,,,,,,,,,,,,,,,,
+401929393,2027,2449,North Dakota State,507,5110430,Jack Robison,11,G,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,2453,North Alabama,91,5106804,Drey Carter,2,F,True,False,False,28,13,5,7,1,1,2,3,0,1,1,1,2,0,1,4
+401921113,2027,2453,North Alabama,91,5460981,Maf Ndiaye,55,G,True,False,False,14,2,1,5,0,4,0,0,0,1,1,1,0,0,0,1
+401921113,2027,2453,North Alabama,91,5460978,Caden Harris,7,G,True,False,False,32,17,5,11,3,8,4,4,1,4,5,0,2,0,0,3
+401921113,2027,2453,North Alabama,91,5239753,Quan Lax,0,G,True,False,False,30,11,5,8,1,3,0,0,0,2,2,4,1,1,3,4
+401921113,2027,2453,North Alabama,91,5177167,Mike Evbagharu,99,G,True,False,False,30,9,2,6,0,1,5,7,2,6,8,6,0,1,0,3
+401921113,2027,2453,North Alabama,91,5314362,Jacobe Whitted,5,F,False,False,False,27,9,4,6,1,3,0,1,0,1,1,2,0,1,0,0
+401921113,2027,2453,North Alabama,91,5240279,Damarien Yates,1,F,False,False,False,9,0,0,1,0,1,0,0,0,2,2,0,0,0,1,2
+401921113,2027,2453,North Alabama,91,5314351,Cortez Graham-Howard,12,G,False,False,False,10,2,1,3,0,2,0,0,0,2,2,0,0,1,2,2
+401921113,2027,2453,North Alabama,91,5314349,Braylon Patton,3,G,False,False,False,7,3,1,2,1,2,0,0,0,0,0,1,1,0,1,1
+401921113,2027,2453,North Alabama,91,5313455,Julius Clark,23,G,False,False,False,13,7,3,4,1,1,0,0,0,0,0,1,1,0,0,1
+401921113,2027,2453,North Alabama,91,5460979,Ansar Osman,8,F,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,2453,North Alabama,91,5460977,Jackson Gulley,6,F,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,2453,North Alabama,91,5239802,Mitchell Chaffee,24,C,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,2453,North Alabama,91,5460980,EJ King,14,G,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,2453,North Alabama,91,5460976,Jarron Talley,4,G,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,91,Bellarmine,2453,5312903,Jacob Wassler,44,F,True,False,False,35,8,3,6,2,3,0,0,0,13,13,1,1,0,1,4
+401921113,2027,91,Bellarmine,2453,5312902,Sam Donald,23,F,True,False,False,34,2,0,4,0,2,2,2,1,3,4,0,0,0,6,2
+401921113,2027,91,Bellarmine,2453,5327895,Demarcus Surratt,5,G,True,False,False,21,6,1,3,0,1,4,4,0,0,0,0,0,0,0,0
+401921113,2027,91,Bellarmine,2453,5239763,Tyler Doyle,2,G,True,False,False,38,17,8,16,0,1,1,4,0,2,2,2,1,1,0,1
+401921113,2027,91,Bellarmine,2453,5175850,Kenyon Goodin,8,G,True,False,False,29,14,3,5,2,3,6,6,1,1,2,2,1,0,3,2
+401921113,2027,91,Bellarmine,2453,5458807,Julius Gizzi,11,G,False,False,False,14,6,1,4,0,2,4,5,1,0,1,0,0,0,1,1
+401921113,2027,91,Bellarmine,2453,5239766,Grant Neal,4,G,False,False,False,12,6,3,4,0,1,0,1,0,1,1,0,1,0,1,0
+401921113,2027,91,Bellarmine,2453,5175851,Grant Whitaker,10,G,False,False,False,17,4,1,2,0,0,2,2,1,2,3,2,0,0,1,3
+401921113,2027,91,Bellarmine,2453,5327894,Evan Harrell,7,F,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,91,Bellarmine,2453,5327892,Brady Klopfenstein,33,F,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,91,Bellarmine,2453,5313891,Tucker Tornatta,9,F,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,91,Bellarmine,2453,5312899,Ant McAfee,1,F,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,91,Bellarmine,2453,5458808,Max Meagher,24,G,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,91,Bellarmine,2453,5327893,Roland Swan,12,G,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,91,Bellarmine,2453,5327890,Mason Darrell,25,G,False,True,False,,,,,,,,,,,,,,,,
+401921113,2027,91,Bellarmine,2453,5312898,Tommy Clark,0,G,False,True,False,,,,,,,,,,,,,,,,
+401917960,2027,2046,Austin Peay,2511,5461568,Felipe Minzer,11,PG,True,False,False,34,12,6,9,0,2,0,0,2,4,6,1,4,2,1,2
+401917960,2027,2046,Austin Peay,2511,5312885,Zyree Collins,1,PG,True,False,False,26,12,5,10,2,5,0,0,0,1,1,5,1,0,4,5
+401917960,2027,2046,Austin Peay,2511,5461567,Bradley Floyd,8,G,True,False,False,31,10,5,10,0,1,0,0,1,0,1,4,3,0,2,2
+401917960,2027,2046,Austin Peay,2511,5461563,Cam Ryans,0,G,True,False,False,34,17,5,7,1,1,6,8,0,6,6,2,0,0,7,3
+401917960,2027,2046,Austin Peay,2511,5108909,Greedy Williams,12,G,True,False,False,35,15,4,9,4,6,3,4,0,2,2,2,2,0,1,0
+401917960,2027,2046,Austin Peay,2511,5060699,Rashaud Marshall,5,F,False,False,False,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401917960,2027,2046,Austin Peay,2511,5461566,Talon Todd,4,PG,False,False,False,10,2,1,4,0,3,0,0,0,0,0,1,0,0,1,0
+401917960,2027,2046,Austin Peay,2511,5461565,PJ Singleton,3,G,False,False,False,18,2,1,7,0,1,0,0,3,4,7,0,0,0,0,3
+401917960,2027,2046,Austin Peay,2511,5313150,Shamarrie Hugie,9,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+401917960,2027,2046,Austin Peay,2511,5101822,Chuck Love III,10,G,False,False,False,1,0,0,2,0,1,0,0,0,1,1,0,0,0,0,1
+401917960,2027,2046,Austin Peay,2511,5461569,Alex Davis,20,F,False,True,False,,,,,,,,,,,,,,,,
+401917960,2027,2046,Austin Peay,2511,5461564,Donovan Bolden,2,F,False,True,False,,,,,,,,,,,,,,,,
+401917960,2027,2046,Austin Peay,2511,5461570,Birkir Eythorsson,25,G,False,True,False,,,,,,,,,,,,,,,,
+401917960,2027,2511,Queens University,2046,5176801,Avantae Parker,6,F,True,False,False,22,7,3,6,0,0,1,3,3,2,5,4,1,2,3,1
+401917960,2027,2511,Queens University,2046,5112181,Rickey Ballard,8,F,True,False,False,25,9,3,4,2,3,1,2,0,2,2,1,2,0,1,1
+401917960,2027,2511,Queens University,2046,5459812,Caleb Jones,20,G,True,False,False,30,20,8,19,1,3,3,4,6,3,9,2,0,0,2,2
+401917960,2027,2511,Queens University,2046,5176643,Nasir Mann,1,G,True,False,False,28,9,4,5,1,1,0,0,0,3,3,3,1,0,0,2
+401917960,2027,2511,Queens University,2046,5144110,Jordan Watford,0,G,True,False,False,28,21,9,12,0,0,3,6,1,2,3,1,1,0,1,0
+401917960,2027,2511,Queens University,2046,5459814,Josh Osayanrhion,35,F,False,False,False,8,0,0,1,0,0,0,0,0,1,1,0,1,1,1,1
+401917960,2027,2511,Queens University,2046,5459813,Nicholas McLean,33,F,False,False,False,6,2,1,2,0,0,0,2,1,1,2,0,0,0,0,0
+401917960,2027,2511,Queens University,2046,5459811,Atakan Bicer,14,F,False,False,False,5,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+401917960,2027,2511,Queens University,2046,5314490,Reid Celestin,4,F,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401917960,2027,2511,Queens University,2046,5459809,Corbin Pack,3,G,False,False,False,3,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+401917960,2027,2511,Queens University,2046,5314496,Matthew Walter,23,G,False,False,False,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1
+401917960,2027,2511,Queens University,2046,5314495,Seamus Wilson,15,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0
+401917960,2027,2511,Queens University,2046,5243245,Dante Kearse,11,G,False,False,False,16,8,3,6,1,3,1,1,0,2,2,0,0,0,0,3
+401917960,2027,2511,Queens University,2046,5196932,Isaiah Henry,5,G,False,False,False,23,10,3,4,0,0,4,4,2,6,8,0,0,0,5,1
+401917960,2027,2511,Queens University,2046,5459815,Julius Matusek,51,F,False,True,False,,,,,,,,,,,,,,,,
+401917960,2027,2511,Queens University,2046,5459810,Matthew Sullivan,10,G,False,True,False,,,,,,,,,,,,,,,,
+401917960,2027,2511,Queens University,2046,5314494,Saif-Allah Zatari,25,G,False,True,False,,,,,,,,,,,,,,,,
+401917960,2027,2511,Queens University,2046,5314493,Tyler Crider,12,G,False,True,False,,,,,,,,,,,,,,,,
+401917960,2027,2511,Queens University,2046,5243246,Jack Walter,13,G,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,526,Florida Gulf Coast,2110,5458814,Bryson Lucas,5,F,True,False,False,34,10,3,8,2,4,2,5,2,7,9,7,0,1,2,3
+401917947,2027,526,Florida Gulf Coast,2110,5313661,Chase Konieczny,23,F,True,False,False,34,28,9,18,8,15,2,2,3,5,8,1,1,1,2,2
+401917947,2027,526,Florida Gulf Coast,2110,5239793,Tristen Guillouette,21,C,True,False,False,22,4,2,3,0,0,0,0,1,1,2,1,0,1,2,0
+401917947,2027,526,Florida Gulf Coast,2110,5239791,Darren Williams,2,G,True,False,False,23,8,3,10,2,8,0,0,1,3,4,1,2,0,1,4
+401917947,2027,526,Florida Gulf Coast,2110,5107282,Elijah Brooks,13,G,True,False,False,22,9,3,4,0,1,3,4,1,3,4,4,1,1,4,4
+401917947,2027,526,Florida Gulf Coast,2110,5313659,Gabe Tanner,3,F,False,False,False,16,0,0,4,0,3,0,0,0,2,2,2,0,0,0,2
+401917947,2027,526,Florida Gulf Coast,2110,5217197,Justin Houser,44,C,False,False,False,18,6,3,3,0,0,0,0,2,5,7,0,0,0,1,4
+401917947,2027,526,Florida Gulf Coast,2110,5458817,Turk Brown III,1,G,False,False,False,18,0,0,2,0,0,0,0,0,2,2,3,0,0,2,2
+401917947,2027,526,Florida Gulf Coast,2110,5239792,BB Washington,8,G,False,False,False,13,2,1,5,0,4,0,0,0,2,2,0,1,0,0,2
+401917947,2027,526,Florida Gulf Coast,2110,5327898,Kingston Wheatley,22,F,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,526,Florida Gulf Coast,2110,5327896,Trace Westercamp,0,F,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,526,Florida Gulf Coast,2110,5313355,CJ Outlaw,45,F,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,526,Florida Gulf Coast,2110,5246065,Evan Barlow,12,F,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,526,Florida Gulf Coast,2110,5458815,Nikolas Sermpezis,6,G,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,526,Florida Gulf Coast,2110,5313660,Matt McCarthy,4,G,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,526,Florida Gulf Coast,2110,4711274,George Washington III,10,G,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,2110,Central Arkansas,526,5313756,Simm-Marten Saadi,35,F,True,False,False,13,3,1,1,1,1,0,0,1,2,3,3,0,0,1,1
+401917947,2027,2110,Central Arkansas,526,5175860,Tucker Anderson,23,F,True,False,False,22,0,0,3,0,2,0,0,0,0,0,0,0,0,2,3
+401917947,2027,2110,Central Arkansas,526,5312926,Luke Moore,32,G,True,False,False,32,19,8,16,0,5,3,7,1,3,4,1,2,0,3,1
+401917947,2027,2110,Central Arkansas,526,5239782,Cole McCormick,24,G,True,False,False,20,3,1,3,1,2,0,0,0,5,5,0,0,0,0,4
+401917947,2027,2110,Central Arkansas,526,5239780,Ty Robinson,12,G,True,False,False,29,20,5,13,1,6,9,10,2,2,4,6,3,0,1,2
+401917947,2027,2110,Central Arkansas,526,5461543,Andrew Hoerner,54,F,False,False,False,5,0,0,1,0,1,0,0,0,0,0,1,0,0,0,1
+401917947,2027,2110,Central Arkansas,526,5312925,Malchiah Marable,25,F,False,False,False,23,4,0,1,0,0,4,4,1,5,6,0,0,0,1,3
+401917947,2027,2110,Central Arkansas,526,5461540,Camarion Bead,2,G,False,False,False,8,0,0,3,0,2,0,0,0,0,0,0,0,0,0,1
+401917947,2027,2110,Central Arkansas,526,5461539,R.J. Young,0,G,False,False,False,18,4,2,6,0,2,0,0,2,4,6,1,0,0,1,0
+401917947,2027,2110,Central Arkansas,526,5312922,Harry Beauchamp,9,G,False,False,False,20,1,0,4,0,4,1,2,1,3,4,0,1,0,0,0
+401917947,2027,2110,Central Arkansas,526,5111680,Rylie Marshall,3,G,False,False,False,10,10,4,6,2,4,0,0,0,0,0,0,0,0,0,0
+401917947,2027,2110,Central Arkansas,526,5461541,Isaiah Templeton,5,G,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,2110,Central Arkansas,526,5312921,R.J. Newton,7,G,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,2110,Central Arkansas,526,5312920,J.C. Shulman,4,G,False,True,False,,,,,,,,,,,,,,,,
+401917947,2027,2110,Central Arkansas,526,5239778,Owen Dehrmann,10,G,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,2433,UL Monroe,295,5248299,Lance Carr,5,F,True,False,False,20,4,2,3,0,0,0,0,1,1,2,0,0,0,0,3
+401911963,2027,2433,UL Monroe,295,5461633,Mike White,4,G,True,False,False,32,7,2,3,1,1,2,4,1,3,4,3,1,0,0,3
+401911963,2027,2433,UL Monroe,295,5461632,Phillip Tillman,2,G,True,False,False,37,15,6,13,2,3,1,1,1,3,4,3,5,0,2,3
+401911963,2027,2433,UL Monroe,295,5177218,Dayjaun Anderson,1,G,True,False,False,37,9,3,11,1,6,2,2,0,3,3,0,2,0,5,1
+401911963,2027,2433,UL Monroe,295,5105547,Robert Cowherd,6,G,True,False,False,30,11,3,7,1,2,4,4,0,1,1,1,0,0,2,4
+401911963,2027,2433,UL Monroe,295,5461636,Jakeel Registe,9,F,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401911963,2027,2433,UL Monroe,295,5461635,Grant Chamberlain,8,F,False,False,False,8,0,0,3,0,3,0,0,0,0,0,1,0,0,0,0
+401911963,2027,2433,UL Monroe,295,5314355,Jean Lafleur,34,C,False,False,False,5,2,0,0,0,0,2,2,0,0,0,0,0,0,0,1
+401911963,2027,2433,UL Monroe,295,5105760,Khalil London,3,G,False,False,False,30,13,5,13,3,8,0,0,0,5,5,2,0,1,1,2
+401911963,2027,2433,UL Monroe,295,5461639,Guillaume Schoentgen,20,F,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,2433,UL Monroe,295,5461638,Ziyade Ndancky,11,C,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,2433,UL Monroe,295,5461637,Martins Adonry,10,C,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,2433,UL Monroe,295,5461634,Cooper Nelson,7,G,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,2433,UL Monroe,295,5183838,Cam Campbell,13,G,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,2433,UL Monroe,295,4432524,Quaran McPherson,0,G,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,295,Old Dominion,2433,5313671,Kylan Howze,10,F,True,False,False,19,13,4,5,0,1,5,7,3,8,11,0,2,1,1,1
+401911963,2027,295,Old Dominion,2433,5106717,Jared Turner,13,F,True,False,False,26,3,1,5,1,5,0,0,1,4,5,1,1,2,2,3
+401911963,2027,295,Old Dominion,2433,5313179,Zacch Wiggins,2,G,True,False,False,19,6,2,5,1,3,1,2,2,0,2,3,0,0,2,4
+401911963,2027,295,Old Dominion,2433,5176788,Bubu Benjamin,6,G,True,False,False,35,21,7,13,3,7,4,4,2,6,8,3,3,0,3,3
+401911963,2027,295,Old Dominion,2433,4684620,Adante' Holiman,1,G,True,False,False,35,3,1,6,1,6,0,0,0,2,2,3,2,0,3,1
+401911963,2027,295,Old Dominion,2433,5461601,Jotham Nweke,4,F,False,False,False,23,8,3,4,1,2,1,2,2,5,7,0,0,0,2,2
+401911963,2027,295,Old Dominion,2433,5308005,Cj Harper,7,G,False,False,False,2,2,1,2,0,1,0,0,0,0,0,0,0,0,0,0
+401911963,2027,295,Old Dominion,2433,5240615,Scottie Hubbard,3,G,False,False,False,14,3,1,1,1,1,0,0,0,0,0,1,1,0,1,0
+401911963,2027,295,Old Dominion,2433,5177709,Khoi Thurmon,0,G,False,False,False,27,9,2,6,0,1,5,8,1,2,3,2,0,0,2,3
+401911963,2027,295,Old Dominion,2433,5461604,Lucio Martini,20,F,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,295,Old Dominion,2433,5240620,Ben Nacey,34,F,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,295,Old Dominion,2433,5174601,Zamoku Weluche-Ume,8,F,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,295,Old Dominion,2433,5461605,Noah Eddy,98,G,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,295,Old Dominion,2433,5461603,CJ Lyons,12,G,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,295,Old Dominion,2433,5461602,Theo Gerges,9,G,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,295,Old Dominion,2433,5246872,Rieco Hellams,11,G,False,True,False,,,,,,,,,,,,,,,,
+401911963,2027,295,Old Dominion,2433,5240617,CJ Parker,15,G,False,True,False,,,,,,,,,,,,,,,,
+401911961,2027,2032,Arkansas State,256,5177607,Delang Muon,4,F,True,False,False,26,7,2,5,0,2,3,4,4,3,7,4,0,0,0,5
+401911961,2027,2032,Arkansas State,256,5459643,Tameron Ferguson,2,G,True,False,False,13,0,0,5,0,1,0,0,1,1,2,0,0,0,0,0
+401911961,2027,2032,Arkansas State,256,5459642,Aaron McGee,1,G,True,False,False,25,12,3,9,1,4,5,6,0,2,2,1,1,0,5,4
+401911961,2027,2032,Arkansas State,256,5242568,Jordan Pyke,7,G,True,False,False,27,18,7,9,1,2,3,4,2,3,5,2,1,0,2,3
+401911961,2027,2032,Arkansas State,256,5239783,Layne Taylor,33,G,True,False,False,36,23,9,18,5,11,0,0,1,1,2,4,1,0,0,1
+401911961,2027,2032,Arkansas State,256,5312385,Grayson Bennett,6,F,False,False,False,10,0,0,1,0,1,0,0,0,0,0,0,0,0,0,2
+401911961,2027,2032,Arkansas State,256,5239652,Amadou Doumbia,14,F,False,False,False,11,2,1,2,0,1,0,0,2,0,2,0,0,0,2,2
+401911961,2027,2032,Arkansas State,256,5312390,Royal Blue Smith,3,G,False,False,False,12,14,2,4,1,2,9,11,3,2,5,2,1,0,0,3
+401911961,2027,2032,Arkansas State,256,5312386,CJ Geathers,5,G,False,False,False,18,5,2,3,1,2,0,1,0,0,0,0,1,0,0,2
+401911961,2027,2032,Arkansas State,256,5241609,Chaz Watson,0,G,False,False,False,22,12,4,7,4,7,0,0,1,2,3,1,2,0,0,3
+401911961,2027,2032,Arkansas State,256,5459648,Moussa Sy,43,F,False,True,False,,,,,,,,,,,,,,,,
+401911961,2027,2032,Arkansas State,256,5459647,Aliou Maiga,34,F,False,True,False,,,,,,,,,,,,,,,,
+401911961,2027,2032,Arkansas State,256,5331274,Rho Omed,11,F,False,True,False,,,,,,,,,,,,,,,,
+401911961,2027,2032,Arkansas State,256,5459646,Diggy Coleman,13,G,False,True,False,,,,,,,,,,,,,,,,
+401911961,2027,2032,Arkansas State,256,5459645,Anthony Hester,10,G,False,True,False,,,,,,,,,,,,,,,,
+401911961,2027,256,James Madison,2032,5313096,Preston Fowler,13,F,True,False,False,35,17,6,7,2,3,3,3,5,5,10,1,1,0,1,1
+401911961,2027,256,James Madison,2032,5142610,Garrett Sundra,12,F,True,False,False,17,4,0,3,0,2,4,4,1,4,5,0,0,0,0,4
+401911961,2027,256,James Madison,2032,5311833,Brandon Lee,15,G,True,False,False,29,33,6,12,4,7,17,18,0,0,0,0,1,0,2,3
+401911961,2027,256,James Madison,2032,5142584,Adrian Myers,4,G,True,False,False,31,16,5,11,2,6,4,5,2,3,5,8,0,0,1,2
+401911961,2027,256,James Madison,2032,5101650,K.J. Windham,24,G,True,False,False,24,7,2,13,1,8,2,2,1,1,2,3,1,0,2,0
+401911961,2027,256,James Madison,2032,5314755,Marley Curtis,0,F,False,False,False,3,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+401911961,2027,256,James Madison,2032,5241489,Jacob Hogarth,5,F,False,False,False,19,4,1,1,0,0,2,2,3,1,4,1,0,0,2,5
+401911961,2027,256,James Madison,2032,5460913,Ace Meeks,6,G,False,False,False,5,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+401911961,2027,256,James Madison,2032,5314190,Gage Lattimore,11,G,False,False,False,24,12,3,6,2,5,4,5,0,2,2,3,0,0,0,3
+401911961,2027,256,James Madison,2032,5241759,Paul Jones III,1,G,False,False,False,13,3,1,1,1,1,0,0,2,1,3,1,1,0,0,3
+401911961,2027,256,James Madison,2032,5460916,AJ Evans,23,F,False,True,False,,,,,,,,,,,,,,,,
+401911961,2027,256,James Madison,2032,5460914,Joseph Brown,8,F,False,True,False,,,,,,,,,,,,,,,,
+401911961,2027,256,James Madison,2032,5460915,Matthew Owens,10,G,False,True,False,,,,,,,,,,,,,,,,
+401911961,2027,256,James Madison,2032,5460912,Emarquis Jones,2,G,False,True,False,,,,,,,,,,,,,,,,
+401911961,2027,256,James Madison,2032,5105771,Cavan Reilly,3,G,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,2097,Campbell,350,5112189,Nordin Kapic,24,F,True,False,False,26,10,4,7,1,3,1,4,2,4,6,4,0,0,1,4
+401905215,2027,2097,Campbell,350,5458724,Jack Browder,12,G,True,False,False,40,16,5,12,1,5,5,6,3,5,8,2,0,0,1,5
+401905215,2027,2097,Campbell,350,5458720,Rashawn Inglemon,2,G,True,False,False,40,14,4,16,2,10,4,4,2,2,4,4,1,0,1,3
+401905215,2027,2097,Campbell,350,5191663,AJ Wright Jr.,1,G,True,False,False,21,10,4,10,1,5,1,1,0,3,3,1,1,0,0,5
+401905215,2027,2097,Campbell,350,5107275,Lance Waddles,7,G,True,False,False,38,17,8,15,1,6,0,0,3,3,6,0,0,0,0,2
+401905215,2027,2097,Campbell,350,5458729,Sentinel Moore,23,F,False,False,False,23,6,2,3,0,1,2,2,2,5,7,0,1,1,2,4
+401905215,2027,2097,Campbell,350,5458725,Harry Shellhammer,13,G,False,False,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401905215,2027,2097,Campbell,350,5458723,Caleb McAbee,10,G,False,False,False,12,5,2,7,1,5,0,0,1,0,1,1,0,0,0,0
+401905215,2027,2097,Campbell,350,5458727,Karson Rogers,21,F,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,2097,Campbell,350,5458722,Bol Thet,8,F,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,2097,Campbell,350,5458728,Luka Savanovic,22,G,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,2097,Campbell,350,5458726,Ben Ritger,15,G,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,2097,Campbell,350,5458721,Sincere Folk,4,G,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,2097,Campbell,350,5458719,John Angau,0,G,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,2097,Campbell,350,5281348,Karim Rtail,5,G,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,2097,Campbell,350,5107162,Emilis Butkus,11,G,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,350,UNC Wilmington,2097,5174815,Gavin Walsh,22,F,True,False,False,30,10,3,7,1,2,3,7,5,8,13,4,0,0,1,3
+401905215,2027,350,UNC Wilmington,2097,4593139,Tyler Nelson,1,F,True,False,False,31,2,1,4,0,2,0,1,2,3,5,3,0,1,1,0
+401905215,2027,350,UNC Wilmington,2097,4838717,Patrick Wessler,2,C,True,False,False,30,31,11,17,0,1,9,10,6,8,14,0,1,0,1,1
+401905215,2027,350,UNC Wilmington,2097,5315245,Tahlan Pettway,8,G,True,False,False,35,17,6,14,2,4,3,5,0,3,3,4,1,1,0,2
+401905215,2027,350,UNC Wilmington,2097,5242278,CJ Luster II,3,G,True,False,False,22,9,3,7,2,6,1,1,0,2,2,1,0,0,3,4
+401905215,2027,350,UNC Wilmington,2097,5175712,Spencer Elliott,9,F,False,False,False,10,2,1,1,0,0,0,0,0,0,0,1,0,0,1,2
+401905215,2027,350,UNC Wilmington,2097,5107222,Xavier Brown,0,G,False,False,False,4,0,0,2,0,1,0,0,0,1,1,0,0,0,0,0
+401905215,2027,350,UNC Wilmington,2097,5101821,Treyvon Maddox,6,G,False,False,False,11,0,0,2,0,2,0,0,0,0,0,1,0,0,0,0
+401905215,2027,350,UNC Wilmington,2097,4711264,Jahnathan Lamothe,5,G,False,False,False,27,14,6,9,1,3,1,2,0,4,4,2,1,0,1,3
+401905215,2027,350,UNC Wilmington,2097,5459996,William Seward,21,F,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,350,UNC Wilmington,2097,5312324,Matija Prodanovic,24,F,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,350,UNC Wilmington,2097,5459995,Kellum Brown,10,G,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,350,UNC Wilmington,2097,5459994,Tamarion Siddle,4,G,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,350,UNC Wilmington,2097,5242588,Makel Smith,12,G,False,True,False,,,,,,,,,,,,,,,,
+401905215,2027,350,UNC Wilmington,2097,5175016,William Kermoury,7,G,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2448,North Carolina A&T,2210,4693724,Will Felton,34,C,True,False,False,28,14,5,9,0,0,4,4,2,4,6,2,1,0,0,3
+401905214,2027,2448,North Carolina A&T,2210,5459972,Antoine Hurns,23,G,True,False,False,23,10,3,8,2,4,2,4,2,5,7,1,1,1,2,3
+401905214,2027,2448,North Carolina A&T,2210,5459969,Vasileios Pourlidas,6,G,True,False,False,35,3,1,4,1,4,0,0,0,5,5,2,0,0,3,1
+401905214,2027,2448,North Carolina A&T,2210,5322661,Danny Delgardo III,3,G,True,False,False,36,15,3,8,2,4,7,8,0,2,2,1,0,1,0,2
+401905214,2027,2448,North Carolina A&T,2210,5243399,Ponce James,1,G,True,False,False,35,18,5,10,0,1,8,8,2,3,5,6,1,0,1,2
+401905214,2027,2448,North Carolina A&T,2210,5459968,Saxton Simley,5,F,False,False,False,15,5,2,9,0,2,1,1,1,1,2,0,1,0,0,2
+401905214,2027,2448,North Carolina A&T,2210,5242274,Efstratios Kalliontzis,31,C,False,False,False,11,0,0,0,0,0,0,0,0,3,3,0,0,2,0,1
+401905214,2027,2448,North Carolina A&T,2210,5312171,Mujahiid Burton,2,G,False,False,False,17,9,4,5,1,1,0,0,2,2,4,1,2,0,0,0
+401905214,2027,2448,North Carolina A&T,2210,5107412,Matthew Webster,8,F,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2448,North Carolina A&T,2210,5459973,Cortlin Siska,24,G,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2448,North Carolina A&T,2210,5459971,Rodney Westmoreland III,21,G,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2448,North Carolina A&T,2210,5459970,Brandon Ivery,11,G,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2448,North Carolina A&T,2210,5175000,Jalal McKie,15,G,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2448,North Carolina A&T,2210,5174998,Uchenna Kellman-Nicholes,10,G,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2448,North Carolina A&T,2210,5107789,Shane Lancaster,0,G,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2210,Elon,2448,5314796,Josh Dalton,1,F,True,False,False,30,19,7,12,2,3,3,4,1,3,4,0,0,0,2,2
+401905214,2027,2210,Elon,2448,5176181,Hunter Harding,13,C,True,False,False,7,0,0,2,0,0,0,0,1,0,1,0,0,0,1,0
+401905214,2027,2210,Elon,2448,5312042,Raúl Villar,44,G,True,False,False,21,0,0,2,0,1,0,0,3,1,4,2,0,1,0,2
+401905214,2027,2210,Elon,2448,5239594,Bryson Cokley,0,G,True,False,False,30,13,6,16,0,3,1,1,2,4,6,3,3,0,2,5
+401905214,2027,2210,Elon,2448,5177193,Randall Pettus II,2,G,True,False,False,31,7,2,12,1,6,2,2,1,2,3,2,0,0,0,2
+401905214,2027,2210,Elon,2448,5458757,Caleb Zhu,22,F,False,False,False,17,7,2,2,0,0,3,4,2,4,6,1,1,1,0,3
+401905214,2027,2210,Elon,2448,5241422,Iker Garmendia,4,F,False,False,False,6,0,0,1,0,1,0,0,0,0,0,0,0,0,1,1
+401905214,2027,2210,Elon,2448,4897854,Michael Folarin,24,F,False,False,False,14,8,3,5,0,0,2,4,2,0,2,0,2,0,0,1
+401905214,2027,2210,Elon,2448,5458752,Korbin Dixon,3,G,False,False,False,7,3,1,4,0,1,1,1,2,1,3,0,0,0,0,0
+401905214,2027,2210,Elon,2448,5242592,Isaiah Mbeng,8,G,False,False,False,18,4,2,6,0,4,0,0,0,3,3,2,0,1,1,1
+401905214,2027,2210,Elon,2448,5107164,Cam Thrower,5,G,False,False,False,19,4,1,4,1,3,1,2,1,3,4,2,0,0,0,2
+401905214,2027,2210,Elon,2448,5458754,Brady Sehlhorst,7,F,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2210,Elon,2448,5312151,Alex Olander,25,F,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2210,Elon,2448,5175398,Marko Šarenac,10,F,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2210,Elon,2448,5458756,Ben Safran,12,G,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2210,Elon,2448,5458753,Dacen Petty,6,G,False,True,False,,,,,,,,,,,,,,,,
+401905214,2027,2210,Elon,2448,5312150,Alex Brabec,14,G,False,True,False,,,,,,,,,,,,,,,,
+401905213,2027,2182,Drexel,2729,5313581,Panagiotis Pagonis,99,F,True,False,False,27,8,3,12,0,5,2,3,4,2,6,1,0,0,3,3
+401905213,2027,2182,Drexel,2729,5239625,Clem Edomwonyin,6,F,True,False,False,15,0,0,1,0,0,0,0,2,4,6,1,0,0,1,1
+401905213,2027,2182,Drexel,2729,5458736,Adrian Petkovic,15,G,True,False,False,32,15,5,12,4,9,1,2,4,1,5,5,1,0,1,3
+401905213,2027,2182,Drexel,2729,5458731,Latief Lorenzano-White,1,G,True,False,False,26,10,4,11,2,7,0,0,1,1,2,1,0,0,1,3
+401905213,2027,2182,Drexel,2729,5105544,Amaree Abram,30,G,True,False,False,29,14,5,11,4,9,0,0,2,3,5,3,2,1,1,2
+401905213,2027,2182,Drexel,2729,5458734,David Simonovic,4,F,False,False,False,18,7,2,3,1,1,2,2,3,2,5,3,0,0,1,4
+401905213,2027,2182,Drexel,2729,5239626,Ralph Akuta,33,F,False,False,False,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+401905213,2027,2182,Drexel,2729,5458735,Rickey Paulding III,13,G,False,False,False,12,2,1,3,0,1,0,0,0,3,3,0,2,0,0,1
+401905213,2027,2182,Drexel,2729,5458732,BJ Brown Jr.,2,G,False,False,False,17,9,2,6,0,2,5,5,1,1,2,2,0,0,1,3
+401905213,2027,2182,Drexel,2729,5105783,Max Davis,25,G,False,False,False,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+401905213,2027,2182,Drexel,2729,5101666,Dillon Tingler,23,G,False,False,False,22,11,3,9,1,6,4,5,2,2,4,1,0,1,3,2
+401905213,2027,2182,Drexel,2729,5312145,Martin de LaPorterie,11,F,False,True,False,,,,,,,,,,,,,,,,
+401905213,2027,2182,Drexel,2729,5458733,LaDricus Pittman,3,G,False,True,False,,,,,,,,,,,,,,,,
+401905213,2027,2182,Drexel,2729,5239623,Josh Reed,5,G,False,True,False,,,,,,,,,,,,,,,,
+401905213,2027,2182,Drexel,2729,5060723,Moses Hipps,0,G,False,True,False,,,,,,,,,,,,,,,,
+401905213,2027,2729,William & Mary,2182,5239595,Stas Sivka,9,F,True,False,False,23,5,1,4,1,3,2,2,1,5,6,2,1,0,1,1
+401905213,2027,2729,William & Mary,2182,5314753,Jesse McIntosh,10,G,True,False,False,13,6,3,6,0,2,0,1,0,0,0,1,1,0,0,0
+401905213,2027,2729,William & Mary,2182,5312327,Ethan Connery,5,G,True,False,False,28,17,5,8,0,2,7,7,1,2,3,1,1,0,1,3
+401905213,2027,2729,William & Mary,2182,5106590,Tre Blassingame,2,G,True,False,False,23,5,0,2,0,1,5,6,1,1,2,3,1,0,1,2
+401905213,2027,2729,William & Mary,2182,5106245,Josh Baldwin,24,G,True,False,False,29,14,5,7,2,4,2,5,1,5,6,4,0,0,4,3
+401905213,2027,2729,William & Mary,2182,5459999,John Roland Jr.,7,F,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+401905213,2027,2729,William & Mary,2182,5459998,Brian Carter Jr.,1,F,False,False,False,27,19,5,10,0,1,9,9,4,4,8,2,0,1,2,0
+401905213,2027,2729,William & Mary,2182,5460001,Gavin Ward,11,G,False,False,False,24,8,3,8,2,5,0,0,1,1,2,1,1,1,1,1
+401905213,2027,2729,William & Mary,2182,5460000,Will Feagles,8,G,False,False,False,7,0,0,3,0,2,0,0,0,1,1,1,0,0,1,1
+401905213,2027,2729,William & Mary,2182,5242264,ZZ Clark,33,G,False,False,False,21,16,6,8,3,4,1,1,3,4,7,2,0,0,0,4
+401905213,2027,2729,William & Mary,2182,5240530,Nilavan Daniels,12,G,False,False,False,4,0,0,2,0,1,0,0,0,0,0,0,0,0,0,0
+401905213,2027,2729,William & Mary,2182,5237433,Jayden Forsythe,4,G,False,False,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401905213,2027,2729,William & Mary,2182,5460002,Chris Richards,31,G,False,True,False,,,,,,,,,,,,,,,,
+401905213,2027,2729,William & Mary,2182,5459997,Nick Byrd,0,G,False,True,False,,,,,,,,,,,,,,,,
+401905213,2027,2729,William & Mary,2182,5242593,Colin Lamine Ndaw,6,G,False,True,False,,,,,,,,,,,,,,,,
+401920885,2027,294,Jacksonville,250,5179094,James Morrow,22,F,True,False,False,21,10,3,5,2,4,2,2,0,2,2,1,0,1,2,4
+401920885,2027,294,Jacksonville,250,5105532,Jaden Newell,7,F,True,False,False,11,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0
+401920885,2027,294,Jacksonville,250,5465505,Evan Roberts,5,G,True,False,False,9,2,1,4,0,2,0,0,1,2,3,0,0,0,0,1
+401920885,2027,294,Jacksonville,250,5313674,Hayden Wood,8,G,True,False,False,36,28,7,17,4,9,10,11,3,1,4,2,0,0,2,3
+401920885,2027,294,Jacksonville,250,5240016,Jamie Phillips Jr.,0,G,True,False,False,30,13,6,14,1,2,0,2,0,4,4,3,0,0,0,3
+401920885,2027,294,Jacksonville,250,5314618,Rex Stirling,25,F,False,False,False,19,5,2,3,0,0,1,3,2,4,6,0,2,0,3,4
+401920885,2027,294,Jacksonville,250,5239776,Nehemiah Turner,6,F,False,False,False,29,8,3,6,1,1,1,2,4,4,8,2,0,1,1,1
+401920885,2027,294,Jacksonville,250,5327891,Lyndell Buckingham Jr.,2,G,False,False,False,13,2,1,3,0,2,0,0,0,2,2,4,1,0,0,0
+401920885,2027,294,Jacksonville,250,5313678,Evan Sterck,34,G,False,False,False,27,8,2,8,1,4,3,4,1,3,4,0,2,0,1,0
+401920885,2027,294,Jacksonville,250,5243035,Caleb Williams,1,G,False,False,False,5,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+401920885,2027,294,Jacksonville,250,5144545,Sam Mbingazo,35,C,False,True,False,,,,,,,,,,,,,,,,
+401920885,2027,294,Jacksonville,250,5465507,Maddox Palmer,44,G,False,True,False,,,,,,,,,,,,,,,,
+401920885,2027,294,Jacksonville,250,5465506,LJ Katz,9,G,False,True,False,,,,,,,,,,,,,,,,
+401920885,2027,294,Jacksonville,250,5313676,Roman Loux,12,G,False,True,False,,,,,,,,,,,,,,,,
+401920885,2027,250,UT Arlington,294,5460838,Teodor Simic,15,F,True,False,False,19,2,1,6,0,2,0,0,2,2,4,2,0,0,0,1
+401920885,2027,250,UT Arlington,294,5243189,Tycen McDaniels,8,F,True,False,False,18,8,1,8,0,0,6,6,1,5,6,2,0,1,2,5
+401920885,2027,250,UT Arlington,294,5460835,Tristan Hankins,4,G,True,False,False,37,18,5,17,2,11,6,6,1,3,4,4,0,1,0,5
+401920885,2027,250,UT Arlington,294,5460834,Kajus Mikalauskas,1,G,True,False,False,14,0,0,0,0,0,0,0,0,3,3,1,0,0,0,0
+401920885,2027,250,UT Arlington,294,5175711,Mier Panoam,3,G,True,False,False,33,7,2,6,1,1,2,2,1,4,5,2,0,0,2,1
+401920885,2027,250,UT Arlington,294,5239674,Bryson McGlothin,35,F,False,False,False,2,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0
+401920885,2027,250,UT Arlington,294,5196939,Niko Bundalo,11,F,False,False,False,21,7,3,6,0,0,1,4,3,4,7,1,0,1,0,2
+401920885,2027,250,UT Arlington,294,5061587,Miles Goodman,5,F,False,False,False,22,13,5,11,1,2,2,6,1,2,3,1,1,1,1,3
+401920885,2027,250,UT Arlington,294,5460836,Jerimiyah Smith,7,G,False,False,False,8,0,0,3,0,3,0,1,0,1,1,0,0,0,0,1
+401920885,2027,250,UT Arlington,294,4823977,Noah Shelby,2,G,False,False,False,26,10,3,5,2,4,2,2,1,0,1,1,0,0,2,1
+401920885,2027,250,UT Arlington,294,5241453,Stoney Hadnot,21,F,False,True,False,,,,,,,,,,,,,,,,
+401920885,2027,250,UT Arlington,294,5144529,Trevaun Clark,0,F,False,True,False,,,,,,,,,,,,,,,,
+401920885,2027,250,UT Arlington,294,5460839,Josh Montgomery,16,G,False,True,False,,,,,,,,,,,,,,,,
+401920885,2027,250,UT Arlington,294,5460837,Jayden Parker,10,G,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,2698,West Georgia,288,5240033,Kenneth Chime,22,PF,True,False,False,36,13,4,6,0,0,5,7,4,10,14,1,2,3,0,3
+401917911,2027,2698,West Georgia,288,5460814,Aleix Sempere,32,F,True,False,False,31,13,6,11,0,0,1,4,6,4,10,2,1,0,3,5
+401917911,2027,2698,West Georgia,288,5239886,Micah Smith,11,F,True,False,False,19,3,1,3,0,1,1,2,1,1,2,3,0,1,0,1
+401917911,2027,2698,West Georgia,288,5243093,Justin Redmond,13,G,True,False,False,36,14,5,10,3,7,1,2,0,2,2,2,0,0,3,2
+401917911,2027,2698,West Georgia,288,5241000,Chas Lewless,2,G,True,False,False,36,21,6,20,3,11,6,10,0,4,4,0,2,0,6,2
+401917911,2027,2698,West Georgia,288,5240026,Xavier Shegog,3,F,False,False,False,4,2,1,1,0,0,0,0,1,0,1,0,0,0,0,0
+401917911,2027,2698,West Georgia,288,5176447,David Simon,4,F,False,False,False,5,2,1,4,0,1,0,0,0,2,2,0,0,1,2,1
+401917911,2027,2698,West Georgia,288,5114447,Marshal Destremau,21,F,False,False,False,5,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0
+401917911,2027,2698,West Georgia,288,5460813,Juaquin Dixon,1,G,False,False,False,17,3,1,5,1,3,0,0,2,1,3,1,1,0,2,3
+401917911,2027,2698,West Georgia,288,5105972,Lou Hutchinson III,24,G,False,False,False,11,3,1,2,1,2,0,0,1,2,3,0,0,0,1,1
+401917911,2027,2698,West Georgia,288,5460815,Jaylin Sweat,35,F,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,2698,West Georgia,288,5240031,Sam Maynard,14,F,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,2698,West Georgia,288,5460812,TJ Farrington,0,PG,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,2698,West Georgia,288,5240035,Cameron Merritt,30,G,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,2698,West Georgia,288,5240032,Max Young,20,G,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,2698,West Georgia,288,5239633,Amir Williams,12,G,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,288,Lipscomb,2698,5312919,Truman Byrne,33,F,True,False,False,14,3,1,2,1,2,0,0,0,2,2,0,0,1,1,4
+401917911,2027,288,Lipscomb,2698,5175660,Titas Sargiunas,26,F,True,False,False,27,6,1,4,1,2,3,4,0,5,5,1,1,0,0,4
+401917911,2027,288,Lipscomb,2698,5458819,Hugo Tidare,8,G,True,False,False,17,2,0,2,0,2,2,2,1,4,5,1,0,0,0,1
+401917911,2027,288,Lipscomb,2698,5174937,Takai Simpkins,5,G,True,False,False,28,27,7,14,2,3,11,11,0,1,1,0,1,0,3,2
+401917911,2027,288,Lipscomb,2698,5107530,Mateo Esmeraldo,1,G,True,False,False,36,14,6,11,2,5,0,0,0,1,1,6,3,0,2,2
+401917911,2027,288,Lipscomb,2698,5327889,Sawyer Dotson,21,F,False,False,False,7,3,1,2,1,2,0,0,2,0,2,1,0,0,0,1
+401917911,2027,288,Lipscomb,2698,5313707,Josh Scott,15,F,False,False,False,18,2,1,4,0,1,0,0,0,3,3,3,1,0,1,2
+401917911,2027,288,Lipscomb,2698,5313705,Kennedy Okpara,3,F,False,False,False,16,9,4,10,1,2,0,0,0,3,3,0,1,2,1,1
+401917911,2027,288,Lipscomb,2698,5313704,Devyn Martin,2,F,False,False,False,22,11,5,7,0,0,1,3,1,1,2,1,3,1,3,1
+401917911,2027,288,Lipscomb,2698,5313703,Luke Jack,0,F,False,False,False,15,6,3,6,0,2,0,0,3,2,5,0,1,0,0,1
+401917911,2027,288,Lipscomb,2698,5458821,Sam Groth,14,F,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,288,Lipscomb,2698,5327883,Hendrix Loughridge,25,F,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,288,Lipscomb,2698,5313706,Or Ashkenazi,6,F,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,288,Lipscomb,2698,5458820,Kellen Quinn,10,G,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,288,Lipscomb,2698,5458818,Vuk Visnjic,7,G,False,True,False,,,,,,,,,,,,,,,,
+401917911,2027,288,Lipscomb,2698,5327897,Zion Wells,4,G,False,True,False,,,,,,,,,,,,,,,,
+401911959,2027,309,Louisiana,290,5460932,Mikhail Dulkay,56,F,True,False,False,14,4,2,3,0,1,0,0,0,3,3,0,0,0,0,2
+401911959,2027,309,Louisiana,290,5240972,Todd Jones Jr.,2,F,True,False,False,13,2,0,0,0,0,2,2,2,2,4,2,1,0,2,4
+401911959,2027,309,Louisiana,290,5241686,De'Vion Lavergne,6,G,True,False,False,26,8,2,7,2,5,2,2,0,4,4,0,3,0,0,2
+401911959,2027,309,Louisiana,290,5176166,Trent Middleton Jr.,1,G,True,False,False,22,8,3,7,1,3,1,4,2,1,3,3,3,0,1,4
+401911959,2027,309,Louisiana,290,4711257,Jamyron Keller,14,G,True,False,False,33,18,6,10,4,6,2,2,2,1,3,1,0,0,1,5
+401911959,2027,309,Louisiana,290,5460931,Derrick Florence III,12,F,False,False,False,3,0,0,0,0,0,0,0,1,1,2,0,0,1,0,2
+401911959,2027,309,Louisiana,290,5313130,Rahman Olajuwon,8,F,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401911959,2027,309,Louisiana,290,5176571,Dani Pounds,11,F,False,False,False,7,0,0,1,0,0,0,0,0,1,1,0,0,1,1,1
+401911959,2027,309,Louisiana,290,4873220,Jeremiah Evans,0,F,False,False,False,21,13,3,6,0,0,7,11,2,1,3,2,1,2,1,1
+401911959,2027,309,Louisiana,290,5460928,Isaiah Wilks,4,G,False,False,False,27,10,2,8,1,4,5,6,0,0,0,1,2,0,4,1
+401911959,2027,309,Louisiana,290,5240613,Deion Ware,9,G,False,False,False,33,11,4,11,3,9,0,0,2,2,4,1,0,0,5,1
+401911959,2027,309,Louisiana,290,5308464,Tyshawn Duncan,7,F,False,True,False,,,,,,,,,,,,,,,,
+401911959,2027,309,Louisiana,290,5106292,Josiah Harris,5,F,False,True,False,,,,,,,,,,,,,,,,
+401911959,2027,309,Louisiana,290,5460930,Christian Bernard,10,G,False,True,False,,,,,,,,,,,,,,,,
+401911959,2027,309,Louisiana,290,5313129,Logan Myers,22,G,False,True,False,,,,,,,,,,,,,,,,
+401911959,2027,309,Louisiana,290,5176213,Mekhi Cooper,3,G,False,True,False,,,,,,,,,,,,,,,,
+401911959,2027,290,Georgia Southern,309,5314592,Eltramon Smith,21,F,True,False,False,24,17,3,5,2,3,9,15,2,1,3,0,1,0,1,4
+401911959,2027,290,Georgia Southern,309,5314308,Truman Claytor IV,9,F,True,False,False,29,17,4,7,2,4,7,7,2,5,7,1,1,0,3,5
+401911959,2027,290,Georgia Southern,309,5174642,Tsvet Sotirov,7,F,True,False,False,21,6,2,4,2,4,0,0,0,0,0,0,0,0,0,0
+401911959,2027,290,Georgia Southern,309,5460888,Armani Henderson,4,G,True,False,False,34,11,4,12,0,2,3,4,2,3,5,6,3,1,4,1
+401911959,2027,290,Georgia Southern,309,5312450,Dallas Gardner,2,G,True,False,False,27,9,4,7,1,1,0,1,0,3,3,3,1,0,6,5
+401911959,2027,290,Georgia Southern,309,5460894,Elton James,33,F,False,False,False,8,5,2,2,0,0,1,2,0,0,0,0,0,0,1,0
+401911959,2027,290,Georgia Southern,309,5460892,Elidjah Savane,12,F,False,False,False,19,8,3,3,0,0,2,2,0,2,2,1,0,0,2,3
+401911959,2027,290,Georgia Southern,309,5460893,Jeromy Davis,13,G,False,False,False,17,0,0,1,0,1,0,0,0,3,3,1,0,0,0,3
+401911959,2027,290,Georgia Southern,309,5460887,Rashaad Williams,3,G,False,False,False,17,4,1,2,0,0,2,5,1,2,3,1,0,0,0,0
+401911959,2027,290,Georgia Southern,309,5144090,Josh Dixon,11,G,False,False,False,4,0,0,1,0,0,0,1,0,1,1,0,0,0,1,1
+401911959,2027,290,Georgia Southern,309,5460889,Cole Crissman,5,F,False,True,False,,,,,,,,,,,,,,,,
+401911959,2027,290,Georgia Southern,309,5460890,Jayden Crawford,6,G,False,True,False,,,,,,,,,,,,,,,,
+401911959,2027,290,Georgia Southern,309,5312449,Dwayne Williams Jr.,1,G,False,True,False,,,,,,,,,,,,,,,,
+401911959,2027,290,Georgia Southern,309,5312448,Jayden Williams,0,G,False,True,False,,,,,,,,,,,,,,,,
+401911959,2027,290,Georgia Southern,309,5460891,Hayden Clay,10,NA,False,True,False,,,,,,,,,,,,,,,,
+401911958,2027,2348,Louisiana Tech,324,5461588,Iyran Francis Jr.,21,F,True,False,False,25,9,3,4,0,0,3,4,2,8,10,0,0,3,0,2
+401911958,2027,2348,Louisiana Tech,324,5461585,Braylon Wenger,11,F,True,False,False,32,19,7,17,3,8,2,2,3,2,5,0,1,0,0,1
+401911958,2027,2348,Louisiana Tech,324,5461583,Adam Boyd,5,G,True,False,False,37,17,7,15,0,1,3,5,2,3,5,8,2,0,2,2
+401911958,2027,2348,Louisiana Tech,324,5461581,Kyran Tilley,2,G,True,False,False,31,6,2,11,0,3,2,2,0,1,1,1,2,0,0,4
+401911958,2027,2348,Louisiana Tech,324,5254333,Jaylen Fenner,4,G,True,False,False,24,12,3,8,1,2,5,6,7,2,9,2,1,0,2,4
+401911958,2027,2348,Louisiana Tech,324,5313559,Izuchukwu Emelife,51,F,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401911958,2027,2348,Louisiana Tech,324,5247700,Ethan Blackmon,33,F,False,False,False,13,12,5,6,0,0,2,2,2,1,3,0,0,0,0,3
+401911958,2027,2348,Louisiana Tech,324,5461584,Jay Tyler,10,G,False,False,False,19,7,3,6,1,4,0,0,1,2,3,0,0,0,1,4
+401911958,2027,2348,Louisiana Tech,324,5461582,James Sanderson,3,G,False,False,False,2,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1
+401911958,2027,2348,Louisiana Tech,324,5461587,Trashaun Combs-Pierce,15,NA,False,False,False,16,4,0,1,0,0,4,6,1,2,3,0,0,2,0,2
+401911958,2027,2348,Louisiana Tech,324,5250013,Linwood Rowe,9,F,False,True,False,,,,,,,,,,,,,,,,
+401911958,2027,2348,Louisiana Tech,324,5461586,Bryce Dixon,13,G,False,True,False,,,,,,,,,,,,,,,,
+401911958,2027,2348,Louisiana Tech,324,5461580,Deven Bates,1,G,False,True,False,,,,,,,,,,,,,,,,
+401911958,2027,324,Coastal Carolina,2348,5313146,Drew Fuquay,6,F,True,False,False,7,3,1,2,1,2,0,0,1,2,3,0,0,0,0,1
+401911958,2027,324,Coastal Carolina,2348,5312427,Derrick Green,15,F,True,False,False,14,3,0,2,0,0,3,4,3,2,5,0,0,0,2,4
+401911958,2027,324,Coastal Carolina,2348,5313368,Trey Perry,0,G,True,False,False,32,18,7,18,1,6,3,3,0,0,0,2,0,0,1,1
+401911958,2027,324,Coastal Carolina,2348,5312425,Tristan Thompson,1,G,True,False,False,32,4,2,6,0,2,0,2,1,2,3,2,0,0,0,2
+401911958,2027,324,Coastal Carolina,2348,5196911,Jaylen Cross,9,G,True,False,False,35,14,4,8,2,4,4,6,4,4,8,1,0,3,3,2
+401911958,2027,324,Coastal Carolina,2348,5459652,Fletcher Bigham,20,F,False,False,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401911958,2027,324,Coastal Carolina,2348,5459650,Jordan Buzzard,11,F,False,False,False,10,0,0,0,0,0,0,0,0,0,0,0,0,1,0,3
+401911958,2027,324,Coastal Carolina,2348,4711280,Ashton Hardaway,7,F,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401911958,2027,324,Coastal Carolina,2348,4873194,Caleb Middleton,10,C,False,False,False,16,3,1,2,0,0,1,1,2,3,5,0,0,1,1,1
+401911958,2027,324,Coastal Carolina,2348,5459649,Q Williams IV,4,G,False,False,False,14,9,1,6,1,3,6,6,1,0,1,0,2,0,1,2
+401911958,2027,324,Coastal Carolina,2348,5316314,Jaevian Alston,2,G,False,False,False,6,2,0,0,0,0,2,2,0,0,0,0,0,0,0,1
+401911958,2027,324,Coastal Carolina,2348,5312344,Darius Washington III,5,G,False,False,False,29,12,2,9,0,5,8,11,1,4,5,2,2,0,1,2
+401911958,2027,324,Coastal Carolina,2348,5172339,DaJohn Craig,3,G,False,False,False,3,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0
+401911958,2027,324,Coastal Carolina,2348,5459653,JT Kelsheimer,30,G,False,True,False,,,,,,,,,,,,,,,,
+401911958,2027,324,Coastal Carolina,2348,5459651,Bryson Sams,12,G,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2623,Missouri State,2534,5460065,Leano Rolle,21,F,True,False,False,18,2,0,6,0,3,2,2,1,3,4,1,1,0,0,1
+401905606,2027,2623,Missouri State,2534,5189273,Christian Thompson,23,F,True,False,False,26,8,2,3,0,1,4,7,2,6,8,0,3,1,2,4
+401905606,2027,2623,Missouri State,2534,5311837,Andrej Acimovic,15,C,True,False,False,34,24,9,17,3,9,3,5,4,3,7,0,2,0,2,3
+401905606,2027,2623,Missouri State,2534,5460061,Kevin Stubblefield Jr.,3,G,True,False,False,29,11,3,9,1,5,4,6,1,2,3,1,0,0,1,1
+401905606,2027,2623,Missouri State,2534,5313693,Trey Williams Jr.,1,G,True,False,False,32,12,5,12,2,7,0,3,1,0,1,7,2,0,0,1
+401905606,2027,2623,Missouri State,2534,5460064,Ngundeng Ruey,11,F,False,False,False,12,0,0,2,0,0,0,0,1,3,4,0,1,0,0,2
+401905606,2027,2623,Missouri State,2534,5254163,Isaiah Medina,7,F,False,False,False,6,0,0,3,0,1,0,0,0,1,1,0,0,0,1,0
+401905606,2027,2623,Missouri State,2534,5460067,Jordan Blair,35,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+401905606,2027,2623,Missouri State,2534,5460063,Dylan Rowe,6,G,False,False,False,18,9,4,7,0,1,1,2,0,2,2,2,0,0,0,2
+401905606,2027,2623,Missouri State,2534,5313695,Melakih Cunningham,5,G,False,False,False,24,10,4,4,2,2,0,0,1,4,5,0,0,0,4,2
+401905606,2027,2623,Missouri State,2534,5460066,Dimitar Zetov,25,F,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2623,Missouri State,2534,5460062,Amare Oba,4,F,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2623,Missouri State,2534,5460060,Kuol Kuol,2,F,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2623,Missouri State,2534,5313697,Cameron Boone,20,F,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2623,Missouri State,2534,5176083,Matt Gray,8,F,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2534,Sam Houston,2623,5314534,Matt Dann,12,F,True,False,False,19,10,4,5,0,0,2,4,0,4,4,0,0,2,3,2
+401905606,2027,2534,Sam Houston,2623,5313861,Enel St. Bernard,10,F,True,False,False,28,4,1,3,0,1,2,3,4,4,8,1,2,0,1,3
+401905606,2027,2534,Sam Houston,2623,5460695,Aidan McDowell,11,G,True,False,False,29,4,2,9,0,4,0,0,0,2,2,0,0,0,0,3
+401905606,2027,2534,Sam Houston,2623,5241724,Jacobe Coleman,2,G,True,False,False,26,10,4,11,2,9,0,0,1,2,3,2,1,0,2,4
+401905606,2027,2534,Sam Houston,2623,5060702,Justin Begg,5,G,True,False,False,31,14,5,13,0,5,4,6,1,5,6,8,1,0,4,1
+401905606,2027,2534,Sam Houston,2623,5248173,Yoda Oke,1,F,False,False,False,26,14,5,9,3,7,1,3,0,7,7,2,0,0,1,3
+401905606,2027,2534,Sam Houston,2623,5242610,Cheikh Sadibou Ndiaye,32,F,False,False,False,18,9,4,6,0,0,1,2,3,4,7,1,2,0,1,1
+401905606,2027,2534,Sam Houston,2623,4873102,Zion Pipkin,7,G,False,False,False,23,5,2,6,1,4,0,0,0,1,1,4,0,0,0,3
+401905606,2027,2534,Sam Houston,2623,5460697,Alec Loustau,25,F,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2534,Sam Houston,2623,5239655,Riccardo Greppi,18,F,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2534,Sam Houston,2623,5460696,Mahliq Guiseppi-Kitson,22,G,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2534,Sam Houston,2623,5460694,Keller Partain,3,G,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2534,Sam Houston,2623,5314533,Nathan Nguyen,13,G,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2534,Sam Houston,2623,5309820,Xavier Roberson,6,G,False,True,False,,,,,,,,,,,,,,,,
+401905606,2027,2534,Sam Houston,2623,5308433,Rylan Kelly,8,G,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2454,North Florida,2000,5313565,Ayuba Bryant Jr.,21,F,True,False,False,27,17,6,9,0,0,5,6,1,5,6,1,0,0,1,3
+401917975,2027,2454,North Florida,2000,5314453,BJ Plummer,1,G,True,False,False,28,7,3,7,1,1,0,0,2,2,4,3,1,0,2,1
+401917975,2027,2454,North Florida,2000,5243208,Kent Jackson,11,G,True,False,False,35,17,5,16,2,7,5,8,1,5,6,1,4,0,1,1
+401917975,2027,2454,North Florida,2000,5176342,Eddie Placer,3,G,True,False,False,16,6,2,3,0,0,2,3,0,1,1,1,1,0,2,2
+401917975,2027,2454,North Florida,2000,5176208,Mason Lee,2,G,True,False,False,29,6,2,4,2,4,0,0,1,6,7,0,1,2,1,1
+401917975,2027,2454,North Florida,2000,5459808,JR Bartelus,13,G,False,False,False,17,4,2,6,0,1,0,0,0,1,1,1,1,0,1,2
+401917975,2027,2454,North Florida,2000,5314452,Mason Watkins,0,G,False,False,False,26,7,2,7,1,2,2,2,1,2,3,2,1,1,3,2
+401917975,2027,2454,North Florida,2000,5243080,Elijah Elliott,5,G,False,False,False,22,12,3,7,0,0,6,9,0,6,6,2,0,0,1,1
+401917975,2027,2454,North Florida,2000,5327909,Isaiah Brown,8,F,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2454,North Florida,2000,5239997,Arden Begaj,12,F,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2454,North Florida,2000,5459807,Ethan Bergantino,6,G,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2454,North Florida,2000,5327911,Asa Kohn,35,G,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2454,North Florida,2000,5327910,Chris Perry,4,G,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2454,North Florida,2000,5314455,Gabe Jacobs,25,G,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2000,Abilene Christian,2454,5461596,Willan Marie-Anais,5,F,True,False,False,28,22,10,15,0,0,2,3,4,9,13,0,1,2,2,4
+401917975,2027,2000,Abilene Christian,2454,5315586,Timéo Pons,29,G,True,False,False,34,8,2,7,2,6,2,2,1,4,5,2,0,1,3,2
+401917975,2027,2000,Abilene Christian,2454,5314820,Isaac Dye,24,G,True,False,False,26,3,1,6,1,3,0,0,1,1,2,0,1,1,0,4
+401917975,2027,2000,Abilene Christian,2454,5313910,Evan Boisdur,97,G,True,False,False,27,20,7,15,4,6,2,2,0,1,1,3,3,0,3,5
+401917975,2027,2000,Abilene Christian,2454,5177702,Yaniel Rivera,2,G,True,False,False,34,9,3,12,2,8,1,2,2,4,6,4,3,0,1,1
+401917975,2027,2000,Abilene Christian,2454,5461593,Victor Yimga Moukouri,1,F,False,False,False,8,0,0,3,0,1,0,0,1,1,2,0,0,0,0,2
+401917975,2027,2000,Abilene Christian,2454,5107885,Cade Hornecker,21,F,False,False,False,8,0,0,1,0,0,0,0,0,3,3,0,0,0,1,1
+401917975,2027,2000,Abilene Christian,2454,5461597,Xabi Lopez,6,G,False,False,False,11,1,0,4,0,0,1,2,3,2,5,0,0,0,1,0
+401917975,2027,2000,Abilene Christian,2454,5461594,Drew Haffner,3,G,False,False,False,14,2,1,5,0,3,0,0,1,4,5,2,0,0,0,1
+401917975,2027,2000,Abilene Christian,2454,5242941,Gus Salem,0,G,False,False,False,10,4,1,2,1,1,1,4,1,0,1,0,0,0,1,0
+401917975,2027,2000,Abilene Christian,2454,5461595,Stetson Rowley,4,F,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2000,Abilene Christian,2454,5461599,J'Den Shields,10,G,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2000,Abilene Christian,2454,5461598,Armani Theus,7,G,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2000,Abilene Christian,2454,5314819,Isaiah Neyhart,20,G,False,True,False,,,,,,,,,,,,,,,,
+401917975,2027,2000,Abilene Christian,2454,5245765,Noah Bolanga,66,G,False,True,False,,,,,,,,,,,,,,,,
+401917391,2027,2463,Cal State Northridge,16,5240619,Jael Martin,8,F,True,False,False,15,7,3,3,0,0,1,2,1,2,3,1,0,0,1,4
+401917391,2027,2463,Cal State Northridge,16,5313086,Keziah Ekissi,24,G,True,False,False,17,4,2,3,0,0,0,2,1,2,3,1,1,0,1,4
+401917391,2027,2463,Cal State Northridge,16,5240973,Mikah Ballew,2,G,True,False,False,34,22,8,16,4,10,2,2,2,2,4,2,1,0,0,2
+401917391,2027,2463,Cal State Northridge,16,5106291,Josiah Davis,4,G,True,False,False,25,13,4,11,0,0,5,6,0,0,0,4,3,0,2,2
+401917391,2027,2463,Cal State Northridge,16,5101624,Brooklyn Hicks,44,G,True,False,False,33,10,4,11,0,3,2,4,1,7,8,0,1,0,1,0
+401917391,2027,2463,Cal State Northridge,16,5107285,BJ Omot,20,F,False,False,False,13,0,0,2,0,1,0,0,0,3,3,1,0,0,1,1
+401917391,2027,2463,Cal State Northridge,16,5164369,Emmanuel Stephen,34,C,False,False,False,24,10,5,9,0,0,0,1,5,5,10,1,3,1,1,3
+401917391,2027,2463,Cal State Northridge,16,5108101,Lamine Niang,22,C,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401917391,2027,2463,Cal State Northridge,16,5458647,Jordan Hare,11,G,False,False,False,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+401917391,2027,2463,Cal State Northridge,16,5458646,Daniel Culberson,7,G,False,False,False,15,3,1,3,1,1,0,0,0,0,0,3,3,0,3,0
+401917391,2027,2463,Cal State Northridge,16,5458645,Naceiar Kirksey,0,G,False,False,False,10,8,3,5,0,1,2,2,2,1,3,1,0,0,1,2
+401917391,2027,2463,Cal State Northridge,16,5314464,Caleb Smith,1,G,False,False,False,12,4,1,3,0,0,2,2,2,3,5,2,0,1,1,3
+401917391,2027,2463,Cal State Northridge,16,5312432,Omer Dahan,14,G,False,True,False,,,,,,,,,,,,,,,,
+401917391,2027,2463,Cal State Northridge,16,5241881,Greg Gazarian,10,G,False,True,False,,,,,,,,,,,,,,,,
+401917391,2027,2463,Cal State Northridge,16,5241877,Jalen Barbee,3,G,False,True,False,,,,,,,,,,,,,,,,
+401917391,2027,2463,Cal State Northridge,16,5107783,Quinton Webb,5,G,False,True,False,,,,,,,,,,,,,,,,
+401917391,2027,16,Sacramento State,2463,5170078,Sasa Ciani,22,F,True,False,False,28,13,5,8,0,0,3,6,1,10,11,2,0,1,1,3
+401917391,2027,16,Sacramento State,2463,4858609,Osiris Grady,12,F,True,False,False,20,6,2,7,0,0,2,2,0,0,0,4,0,0,2,1
+401917391,2027,16,Sacramento State,2463,5313274,Romari Robinson,7,G,True,False,False,19,2,1,3,0,1,0,1,1,1,2,1,1,0,3,4
+401917391,2027,16,Sacramento State,2463,5241070,Marcus Wilson,10,G,True,False,False,33,13,4,10,1,6,4,6,1,0,1,4,1,1,3,2
+401917391,2027,16,Sacramento State,2463,5175391,Arman Madi,23,G,True,False,False,30,11,4,7,1,4,2,2,2,4,6,1,2,2,4,4
+401917391,2027,16,Sacramento State,2463,5458674,Giannis Asimakopoulos,5,F,False,False,False,6,0,0,2,0,1,0,0,1,0,1,0,0,1,0,0
+401917391,2027,16,Sacramento State,2463,5458673,Mason Hunt,4,F,False,False,False,18,9,2,4,0,1,5,6,0,3,3,0,0,1,1,1
+401917391,2027,16,Sacramento State,2463,5107189,Ridvan Tutic,11,F,False,False,False,5,0,0,0,0,0,0,0,0,2,2,2,0,0,0,1
+401917391,2027,16,Sacramento State,2463,5458675,Melvin Stubbs Jr.,9,G,False,False,False,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401917391,2027,16,Sacramento State,2463,5240356,Taj Glover,2,G,False,False,False,24,8,2,8,1,4,3,4,1,2,3,2,1,0,1,2
+401917391,2027,16,Sacramento State,2463,5144500,Ashton Pierce,24,G,False,False,False,2,0,0,1,0,1,0,0,0,1,1,0,0,0,0,0
+401917391,2027,16,Sacramento State,2463,5142732,Chidi Nwigwe,8,G,False,False,False,12,4,2,3,0,1,0,1,1,1,2,0,1,0,0,2
+401917391,2027,16,Sacramento State,2463,5105470,Joao Das Chagas,34,C,False,True,False,,,,,,,,,,,,,,,,
+401917391,2027,16,Sacramento State,2463,5313275,Zach Anderson,3,G,False,True,False,,,,,,,,,,,,,,,,
+401917391,2027,16,Sacramento State,2463,5105981,Larry Hughes II,0,G,False,True,False,,,,,,,,,,,,,,,,
+401917391,2027,16,Sacramento State,2463,4683786,Mikey Williams,1,G,False,True,False,,,,,,,,,,,,,,,,
+401917390,2027,2934,Cal State Bakersfield,3084,5458643,Tom Koppens,30,F,True,False,False,25,5,1,8,1,4,2,2,2,1,3,0,0,0,2,2
+401917390,2027,2934,Cal State Bakersfield,3084,5175409,Chudi Dioramma,10,F,True,False,False,30,6,3,4,0,0,0,3,1,7,8,2,3,0,2,3
+401917390,2027,2934,Cal State Bakersfield,3084,5313139,Jojo Murphy,1,G,True,False,False,32,6,3,13,0,5,0,0,1,0,1,4,3,0,2,3
+401917390,2027,2934,Cal State Bakersfield,3084,5144135,Bryce Cofield,12,G,True,False,False,36,16,5,11,3,5,3,4,0,4,4,1,1,1,4,4
+401917390,2027,2934,Cal State Bakersfield,3084,5108983,Jaden Alexander,25,G,True,False,False,36,17,6,14,1,4,4,4,1,4,5,2,2,0,1,1
+401917390,2027,2934,Cal State Bakersfield,3084,5458644,Petar Ivancic,44,F,False,False,False,8,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+401917390,2027,2934,Cal State Bakersfield,3084,5174297,Cameron Barnes,23,F,False,False,False,3,2,1,2,0,0,0,0,1,0,1,0,0,0,0,0
+401917390,2027,2934,Cal State Bakersfield,3084,5458642,Pietro Iannuzzi,18,G,False,False,False,12,6,2,4,2,4,0,0,0,1,1,0,0,0,1,1
+401917390,2027,2934,Cal State Bakersfield,3084,5458641,Iliyan Pishtikov,7,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401917390,2027,2934,Cal State Bakersfield,3084,5458639,Blake Dibble,3,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401917390,2027,2934,Cal State Bakersfield,3084,5458638,Kristian Payne,2,G,False,False,False,10,4,1,1,0,0,2,4,4,0,4,1,0,0,1,0
+401917390,2027,2934,Cal State Bakersfield,3084,5328797,Sean Pouedet,27,G,False,False,False,6,2,1,1,0,0,0,0,0,0,0,1,0,0,2,1
+401917390,2027,2934,Cal State Bakersfield,3084,5484738,Seraphin Kadjividi,15,F,False,True,False,,,,,,,,,,,,,,,,
+401917390,2027,2934,Cal State Bakersfield,3084,5458640,EJ Bryson,4,G,False,True,False,,,,,,,,,,,,,,,,
+401917390,2027,2934,Cal State Bakersfield,3084,5240999,Kjay Bradley,5,G,False,True,False,,,,,,,,,,,,,,,,
+401917390,2027,2934,Cal State Bakersfield,3084,5107754,Snookey Wigington,0,G,False,True,False,,,,,,,,,,,,,,,,
+401917390,2027,3084,Utah Valley,2934,5314813,Isaac Hawkins,23,F,True,False,False,27,13,6,10,1,3,0,0,0,4,4,1,2,3,0,3
+401917390,2027,3084,Utah Valley,2934,4873202,Isaac Davis,0,F,True,False,False,25,16,6,7,0,1,4,9,2,5,7,0,0,0,5,4
+401917390,2027,3084,Utah Valley,2934,5314822,Tanner Davis,1,G,True,False,False,23,2,1,2,0,0,0,0,1,4,5,2,0,2,2,1
+401917390,2027,3084,Utah Valley,2934,5241380,Dominick Nelson,3,G,True,False,False,36,26,10,16,1,2,5,6,0,6,6,2,0,1,4,0
+401917390,2027,3084,Utah Valley,2934,5241264,Jordy Barnes,2,G,True,False,False,30,5,2,3,1,2,0,0,0,1,1,6,3,0,1,1
+401917390,2027,3084,Utah Valley,2934,5458708,Deng Deng,6,F,False,False,False,14,3,1,1,0,0,1,2,0,1,1,0,1,3,2,2
+401917390,2027,3084,Utah Valley,2934,5458707,Omar Mowafak,5,F,False,False,False,11,0,0,3,0,2,0,0,1,1,2,1,0,0,0,0
+401917390,2027,3084,Utah Valley,2934,5241377,Tyler Medaris,12,F,False,False,False,3,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1
+401917390,2027,3084,Utah Valley,2934,5176399,Sherman Weatherspoon IV,4,G,False,False,False,20,10,4,7,2,5,0,0,0,3,3,1,2,0,0,1
+401917390,2027,3084,Utah Valley,2934,5105495,Braden Housley,9,G,False,False,False,11,2,1,4,0,1,0,0,0,1,1,1,1,0,0,3
+401917390,2027,3084,Utah Valley,2934,5458711,Jovan Nekic,10,F,False,True,False,,,,,,,,,,,,,,,,
+401917390,2027,3084,Utah Valley,2934,5241382,Tyler Weaver,11,F,False,True,False,,,,,,,,,,,,,,,,
+401917390,2027,3084,Utah Valley,2934,5458710,Modestas Babraitis,8,G,False,True,False,,,,,,,,,,,,,,,,
+401917390,2027,3084,Utah Valley,2934,5458709,Sebastian Muchitsch,7,G,False,True,False,,,,,,,,,,,,,,,,
+401917390,2027,3084,Utah Valley,2934,5314811,Jaxson Roberts,13,G,False,True,False,,,,,,,,,,,,,,,,
+401917390,2027,3084,Utah Valley,2934,5243016,AJ Dixon,24,G,False,True,False,,,,,,,,,,,,,,,,
+401913430,2027,2464,Northern Arizona,2692,5455845,Tamiel Green,6,F,True,False,False,26,6,3,5,0,0,0,1,2,7,9,1,1,0,0,4
+401913430,2027,2464,Northern Arizona,2692,5308449,Lucas Toukam,1,F,True,False,False,21,11,2,8,0,0,7,8,2,3,5,1,0,1,4,4
+401913430,2027,2464,Northern Arizona,2692,5313239,Chris Komin,2,G,True,False,False,37,30,11,20,3,6,5,5,0,2,2,7,1,2,3,0
+401913430,2027,2464,Northern Arizona,2692,5107851,Ryan Abelman,11,G,True,False,False,37,9,3,10,3,7,0,0,0,7,7,1,1,0,1,3
+401913430,2027,2464,Northern Arizona,2692,5105419,Cade Bennett,22,G,True,False,False,33,14,4,8,4,7,2,3,0,2,2,3,0,0,0,2
+401913430,2027,2464,Northern Arizona,2692,5316128,Luke Wieskamp,3,F,False,False,False,7,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+401913430,2027,2464,Northern Arizona,2692,4432739,Dylan Anderson,4,F,False,False,False,21,9,2,4,2,2,3,4,0,4,4,2,0,0,0,2
+401913430,2027,2464,Northern Arizona,2692,5455846,Noah George,23,G,False,False,False,7,0,0,1,0,1,0,0,0,4,4,1,1,0,1,0
+401913430,2027,2464,Northern Arizona,2692,5108047,Max Majerle,7,G,False,False,False,11,2,1,1,0,0,0,0,0,2,2,0,0,0,0,1
+401913430,2027,2464,Northern Arizona,2692,5455848,Zach Tanner,33,F,False,True,False,,,,,,,,,,,,,,,,
+401913430,2027,2464,Northern Arizona,2692,5455847,Nana Keutcha,31,C,False,True,False,,,,,,,,,,,,,,,,
+401913430,2027,2464,Northern Arizona,2692,5455849,Johnny Mautz,35,G,False,True,False,,,,,,,,,,,,,,,,
+401913430,2027,2464,Northern Arizona,2692,5313240,Brennan Peterson,5,G,False,True,False,,,,,,,,,,,,,,,,
+401913430,2027,2464,Northern Arizona,2692,5313238,JT Amundsen,30,G,False,True,False,,,,,,,,,,,,,,,,
+401913430,2027,2464,Northern Arizona,2692,5178202,Mason Dorsey,0,G,False,True,False,,,,,,,,,,,,,,,,
+401913430,2027,2692,Weber State,2464,5459817,Chamberlain Burgess,4,F,True,False,False,25,12,4,12,3,8,1,2,2,7,9,2,1,2,1,4
+401913430,2027,2692,Weber State,2464,5061579,Dylan Warlick,23,F,True,False,False,37,19,6,11,1,3,6,6,2,4,6,1,0,0,2,3
+401913430,2027,2692,Weber State,2464,5240272,Augustine Ekwe,44,C,True,False,False,34,13,5,11,0,0,3,5,4,6,10,1,0,4,2,4
+401913430,2027,2692,Weber State,2464,5459819,Gavin Lowe,13,G,True,False,False,30,9,1,4,0,0,7,7,0,0,0,7,2,0,0,3
+401913430,2027,2692,Weber State,2464,5239111,Mason Abittan,8,G,True,False,False,24,5,2,9,1,3,0,0,0,4,4,0,0,0,0,0
+401913430,2027,2692,Weber State,2464,5238167,Dyllan Thompson,21,F,False,False,False,11,9,3,3,3,3,0,0,0,0,0,0,0,0,0,1
+401913430,2027,2692,Weber State,2464,5241318,Declan Cutler,15,C,False,False,False,6,0,0,0,0,0,0,2,0,0,0,1,0,0,0,0
+401913430,2027,2692,Weber State,2464,5459820,Maximillian Russell,32,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401913430,2027,2692,Weber State,2464,5459818,Hunter Hansen,10,G,False,False,False,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+401913430,2027,2692,Weber State,2464,5313295,ArDarius Grayson,0,G,False,False,False,17,0,0,3,0,1,0,2,0,3,3,1,1,1,0,1
+401913430,2027,2692,Weber State,2464,4873091,Aaron Powell,5,G,False,False,False,14,0,0,6,0,3,0,0,0,0,0,1,0,0,1,0
+401913430,2027,2692,Weber State,2464,5177725,Brock Felder,33,F,False,True,False,,,,,,,,,,,,,,,,
+401913430,2027,2692,Weber State,2464,5315584,Sir Marius Jones,11,G,False,True,False,,,,,,,,,,,,,,,,
+401913430,2027,2692,Weber State,2464,5311936,Alvin Jackson III,3,G,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,2502,Portland State,147,5321954,Jaquay Randolph,23,F,True,False,False,33,26,9,13,0,1,8,8,3,9,12,0,0,0,2,3
+401913429,2027,2502,Portland State,147,5105631,KC Ibekwe,17,C,True,False,False,16,5,2,2,0,0,1,2,1,2,3,0,0,0,1,2
+401913429,2027,2502,Portland State,147,5455853,Dennis Johnson III,1,G,True,False,False,36,8,3,12,1,4,1,2,0,5,5,3,0,0,1,1
+401913429,2027,2502,Portland State,147,5455852,Yaroslav Nikonov,0,G,True,False,False,38,24,6,13,2,5,10,13,0,7,7,0,1,0,1,2
+401913429,2027,2502,Portland State,147,5105649,Koren Johnson,3,G,True,False,False,23,11,3,8,3,6,2,3,0,2,2,3,1,0,7,2
+401913429,2027,2502,Portland State,147,5455857,Alexandros Skliros,12,F,False,False,False,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+401913429,2027,2502,Portland State,147,5182081,Luke Kearney,2,F,False,False,False,24,0,0,3,0,3,0,2,2,2,4,2,2,0,2,4
+401913429,2027,2502,Portland State,147,4838708,Charles Chukwu,7,F,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+401913429,2027,2502,Portland State,147,5455858,Gantas Krizanauskas,22,G,False,False,False,6,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0
+401913429,2027,2502,Portland State,147,5455854,Nehemiah Pollard,4,G,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401913429,2027,2502,Portland State,147,5108046,Emil Skytta,8,G,False,False,False,16,0,0,0,0,0,0,0,0,1,1,0,0,0,0,4
+401913429,2027,2502,Portland State,147,5455859,Antonio Pusateri,24,F,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,2502,Portland State,147,5455856,Francesco Corato,6,F,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,2502,Portland State,147,5313266,Brayden Barron,32,F,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,2502,Portland State,147,5455855,Trevor Frank,5,G,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,2502,Portland State,147,5313264,Colt Ness,10,G,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,147,Montana State,2502,5313225,Christian King,31,F,True,False,False,35,20,4,14,2,7,10,12,0,6,6,0,0,1,3,1
+401913429,2027,147,Montana State,2502,5061605,Jaden Steppe,44,F,True,False,False,24,8,3,4,0,0,2,2,2,5,7,1,1,0,1,5
+401913429,2027,147,Montana State,2502,5313224,Cavin Holden,4,G,True,False,False,28,11,4,9,1,6,2,2,0,2,2,3,3,0,2,3
+401913429,2027,147,Montana State,2502,5241290,Jeremiah Davis,5,G,True,False,False,27,11,3,8,0,2,5,5,0,0,0,0,2,1,2,4
+401913429,2027,147,Montana State,2502,5107844,Jed Miller,24,G,True,False,False,36,16,5,13,4,8,2,2,1,8,9,2,3,0,2,2
+401913429,2027,147,Montana State,2502,5314228,London Praytor,21,F,False,False,False,15,6,3,5,0,1,0,0,1,1,2,1,0,0,0,3
+401913429,2027,147,Montana State,2502,5313226,Seth Amunrud,12,G,False,False,False,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401913429,2027,147,Montana State,2502,5313222,Howie Keene,2,G,False,False,False,15,0,0,1,0,1,0,0,1,2,3,2,0,1,0,4
+401913429,2027,147,Montana State,2502,5241231,Darnez Slater,0,G,False,False,False,16,7,2,3,1,1,2,2,0,3,3,0,0,0,0,1
+401913429,2027,147,Montana State,2502,5456906,Hale Hansen,7,F,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,147,Montana State,2502,5313227,James Steward,14,F,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,147,Montana State,2502,5175379,Calum Rutherfurd,22,F,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,147,Montana State,2502,5174671,Waka Mbatch,35,F,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,147,Montana State,2502,5456907,DJ Johnson,11,G,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,147,Montana State,2502,5313223,CJ Purdie,3,G,False,True,False,,,,,,,,,,,,,,,,
+401913429,2027,147,Montana State,2502,5180916,Isaiah Crane,1,G,False,True,False,,,,,,,,,,,,,,,,
+401911962,2027,6,South Alabama,276,5313205,Peyton Law,9,F,True,False,False,28,11,4,8,1,1,2,2,1,4,5,3,2,0,2,2
+401911962,2027,6,South Alabama,276,5313202,Stephen Williams,4,F,True,False,False,35,24,11,16,0,0,2,5,4,2,6,4,1,0,3,0
+401911962,2027,6,South Alabama,276,5461609,Diego Roman,13,G,True,False,False,32,8,2,5,0,0,4,9,1,2,3,4,3,0,0,3
+401911962,2027,6,South Alabama,276,5461606,Jalen Langsy,1,G,True,False,False,40,15,5,9,2,4,3,3,0,4,4,2,1,0,1,0
+401911962,2027,6,South Alabama,276,5313201,Samuel Shoptaw,0,G,True,False,False,29,10,4,9,2,4,0,0,0,2,2,4,2,0,0,5
+401911962,2027,6,South Alabama,276,5461607,Lenni Kunzewitsch,6,F,False,False,False,16,5,2,3,1,2,0,0,0,1,1,1,1,0,0,0
+401911962,2027,6,South Alabama,276,5325144,Davaughn Hueitt,24,F,False,False,False,4,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+401911962,2027,6,South Alabama,276,5316281,Roderick Williams Jr.,10,F,False,False,False,5,0,0,2,0,0,0,0,1,0,1,0,0,1,0,0
+401911962,2027,6,South Alabama,276,5313204,Desmond Williams,3,G,False,False,False,11,0,0,2,0,1,0,0,0,0,0,0,1,0,0,0
+401911962,2027,6,South Alabama,276,5461612,Alexey Sereda,35,F,False,True,False,,,,,,,,,,,,,,,,
+401911962,2027,6,South Alabama,276,5461610,Keyne Costa,20,F,False,True,False,,,,,,,,,,,,,,,,
+401911962,2027,6,South Alabama,276,5461608,Owen Kenney,7,F,False,True,False,,,,,,,,,,,,,,,,
+401911962,2027,6,South Alabama,276,5461611,Aaron Goldstein,21,G,False,True,False,,,,,,,,,,,,,,,,
+401911962,2027,6,South Alabama,276,5250439,Aedan Lewis,12,G,False,True,False,,,,,,,,,,,,,,,,
+401911962,2027,276,Marshall,6,4873206,Khaman Maker,14,C,True,False,False,25,5,2,2,0,0,1,2,1,2,3,0,0,2,1,3
+401911962,2027,276,Marshall,6,5314768,Emmanuel Manyuon,1,G,True,False,False,36,22,7,15,7,15,1,3,0,4,4,3,0,0,1,4
+401911962,2027,276,Marshall,6,5313149,Bryce Slay,2,G,True,False,False,31,12,4,9,4,8,0,0,1,5,6,7,1,0,3,3
+401911962,2027,276,Marshall,6,5313147,Noah Otshudi,5,G,True,False,False,34,17,5,11,3,6,4,4,1,2,3,6,1,0,1,1
+401911962,2027,276,Marshall,6,5176064,Luke Rasmussen,4,G,True,False,False,13,0,0,0,0,0,0,0,2,3,5,1,1,0,1,3
+401911962,2027,276,Marshall,6,5322517,Boubacar Djigo,25,F,False,False,False,19,7,3,5,1,1,0,0,2,3,5,0,0,1,1,2
+401911962,2027,276,Marshall,6,5240547,Erich Harding,11,F,False,False,False,15,1,0,0,0,0,1,2,2,1,3,0,0,1,1,1
+401911962,2027,276,Marshall,6,5142707,Colt Langdon,45,F,False,False,False,5,3,1,3,1,2,0,0,0,0,0,0,0,0,1,0
+401911962,2027,276,Marshall,6,5314838,Fazl Oshodi,0,G,False,False,False,15,3,1,6,1,6,0,0,0,0,0,0,0,0,1,0
+401911962,2027,276,Marshall,6,5101807,DeMarco Johnson,6,G,False,False,False,7,0,0,1,0,1,0,0,0,2,2,2,0,0,2,0
+401911962,2027,276,Marshall,6,5314345,Vasilije Kuridza,7,F,False,True,False,,,,,,,,,,,,,,,,
+401911962,2027,276,Marshall,6,5461591,Kenan Gilao,9,G,False,True,False,,,,,,,,,,,,,,,,
+401911962,2027,276,Marshall,6,5461590,Mikal Bell Jr.,8,G,False,True,False,,,,,,,,,,,,,,,,
+401911962,2027,276,Marshall,6,5461589,Alex Charlotin,3,G,False,True,False,,,,,,,,,,,,,,,,
+401911962,2027,276,Marshall,6,5240548,Will Moore,12,G,False,True,False,,,,,,,,,,,,,,,,
+401905603,2027,2229,Florida International,166,5460624,Seydina N'Diaye,6,F,True,False,False,14,0,0,0,0,0,0,0,1,3,4,0,0,0,1,3
+401905603,2027,2229,Florida International,166,5243088,Jerald Colonel,21,F,True,False,False,30,8,2,3,0,0,4,4,2,5,7,1,0,1,0,3
+401905603,2027,2229,Florida International,166,5460622,Noah Mendy,2,G,True,False,False,22,8,2,10,2,7,2,2,0,4,4,2,1,1,1,3
+401905603,2027,2229,Florida International,166,5313292,Tijan Saine Jr.,1,G,True,False,False,35,21,4,9,4,7,9,9,1,3,4,1,1,0,2,1
+401905603,2027,2229,Florida International,166,5222132,Trey Beamer,3,G,True,False,False,33,22,9,18,2,6,2,2,1,4,5,1,0,1,1,2
+401905603,2027,2229,Florida International,166,5237344,Andreas Holst,8,F,False,False,False,6,6,2,5,2,5,0,0,0,0,0,0,0,0,0,0
+401905603,2027,2229,Florida International,166,5460626,Mason Blazer,11,G,False,False,False,3,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1
+401905603,2027,2229,Florida International,166,5460625,CJ Hall,7,G,False,False,False,10,3,1,1,1,1,0,0,0,1,1,0,0,0,1,1
+401905603,2027,2229,Florida International,166,5460623,Justin Roman,4,G,False,False,False,25,5,1,3,1,2,2,2,1,6,7,3,0,0,2,0
+401905603,2027,2229,Florida International,166,5312050,Corey Caulker,5,G,False,False,False,22,9,3,5,1,3,2,3,0,1,1,4,1,0,4,1
+401905603,2027,2229,Florida International,166,5313511,Jaylin Payne,24,F,False,True,False,,,,,,,,,,,,,,,,
+401905603,2027,2229,Florida International,166,5312337,Gvidas Gicevicius,10,F,False,True,False,,,,,,,,,,,,,,,,
+401905603,2027,2229,Florida International,166,5101667,Ramone Seals,0,F,False,True,False,,,,,,,,,,,,,,,,
+401905603,2027,2229,Florida International,166,4873210,Chiang Ring,9,F,False,True,False,,,,,,,,,,,,,,,,
+401905603,2027,2229,Florida International,166,5317319,Huascar Cuevas,12,G,False,True,False,,,,,,,,,,,,,,,,
+401905603,2027,166,New Mexico State,2229,5312977,Leopold Levillain,24,F,True,False,False,4,0,0,2,0,0,0,0,1,0,1,0,0,0,0,0
+401905603,2027,166,New Mexico State,2229,5242603,Jae'Coby Osborne,4,F,True,False,False,30,4,1,6,0,1,2,2,4,3,7,1,1,0,1,2
+401905603,2027,166,New Mexico State,2229,5108891,Stephon Payne,20,F,True,False,False,27,15,5,12,0,0,5,8,5,2,7,1,1,0,1,1
+401905603,2027,166,New Mexico State,2229,5313667,DJ Dudley,0,G,True,False,False,34,23,7,15,4,8,5,7,2,6,8,4,1,1,0,2
+401905603,2027,166,New Mexico State,2229,5241251,Jermaine Washington,13,G,True,False,False,36,18,6,14,5,12,1,3,1,5,6,4,2,0,1,2
+401905603,2027,166,New Mexico State,2229,5313277,Mark Lavrenov,32,F,False,False,False,3,0,0,1,0,1,0,0,0,1,1,0,0,0,0,0
+401905603,2027,166,New Mexico State,2229,5105656,Adrame Diongue,15,C,False,False,False,13,4,2,2,0,0,0,2,0,0,0,0,0,2,0,1
+401905603,2027,166,New Mexico State,2229,5460051,Caden Deffebaugh,3,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401905603,2027,166,New Mexico State,2229,5314526,Omarr Smith,2,G,False,False,False,13,6,2,4,2,3,0,0,0,1,1,0,1,0,0,1
+401905603,2027,166,New Mexico State,2229,5242601,Gabe Pickens,1,G,False,False,False,17,0,0,1,0,1,0,0,0,2,2,4,0,0,1,1
+401905603,2027,166,New Mexico State,2229,4565207,KK Robinson,7,G,False,False,False,22,1,0,7,0,6,1,2,0,0,0,2,0,0,2,4
+401905603,2027,166,New Mexico State,2229,5222141,Phoenix Woodson,30,F,False,True,False,,,,,,,,,,,,,,,,
+401905603,2027,166,New Mexico State,2229,5460052,Jachai Cantave,5,G,False,True,False,,,,,,,,,,,,,,,,
+401905603,2027,166,New Mexico State,2229,5310562,DeLan Grant,11,G,False,True,False,,,,,,,,,,,,,,,,
+401905603,2027,166,New Mexico State,2229,5143603,Gabe Warren,21,G,False,True,False,,,,,,,,,,,,,,,,
+401905211,2027,111,Northeastern,232,5239630,Brayden Young,30,F,True,False,False,12,0,0,1,0,0,0,0,0,0,0,0,1,0,1,2
+401905211,2027,111,Northeastern,232,5313504,Dorian Grosber,8,G,True,False,False,24,3,1,2,0,1,1,2,0,5,5,2,0,1,2,1
+401905211,2027,111,Northeastern,232,5313171,Louis Bond,23,G,True,False,False,24,7,3,13,1,3,0,0,2,1,3,1,1,0,1,4
+401905211,2027,111,Northeastern,232,5174569,Mike Loughnane,4,G,True,False,False,27,11,4,5,3,4,0,0,1,1,2,3,2,1,0,4
+401905211,2027,111,Northeastern,232,5106715,Rashad King,9,G,True,False,False,35,35,11,21,8,13,5,6,0,3,3,2,2,0,2,2
+401905211,2027,111,Northeastern,232,5459978,Sage Baptiste,24,F,False,False,False,1,2,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+401905211,2027,111,Northeastern,232,5459976,Damian Jung,1,F,False,False,False,9,4,2,2,0,0,0,0,0,1,1,0,1,0,0,1
+401905211,2027,111,Northeastern,232,5311904,Jovan Icitovic,7,F,False,False,False,6,3,0,1,0,1,3,4,0,1,1,0,1,0,0,1
+401905211,2027,111,Northeastern,232,5312180,Petar Pinter,13,C,False,False,False,5,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+401905211,2027,111,Northeastern,232,5312179,Liam Koelsch,54,C,False,False,False,5,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+401905211,2027,111,Northeastern,232,5459977,Danny Houlihan,11,G,False,False,False,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+401905211,2027,111,Northeastern,232,5459975,Josh Goodwin,0,G,False,False,False,25,12,5,9,0,1,2,4,2,1,3,4,0,0,2,1
+401905211,2027,111,Northeastern,232,5312178,Miles Newton,10,G,False,False,False,17,2,1,3,0,1,0,0,0,2,2,2,1,0,0,2
+401905211,2027,111,Northeastern,232,5242276,Ryan Williams,2,G,False,False,False,9,0,0,2,0,2,0,0,0,1,1,1,0,0,1,2
+401905211,2027,232,Charleston,111,5142360,Braden Pierce,11,C,True,False,False,20,8,3,4,0,0,2,2,2,4,6,1,0,2,0,2
+401905211,2027,232,Charleston,111,5313547,Martin Kalu,5,G,True,False,False,21,8,3,8,2,7,0,0,0,6,6,1,0,0,2,1
+401905211,2027,232,Charleston,111,5312176,Xavier Abreu,0,G,True,False,False,28,20,8,10,1,2,3,3,2,2,4,3,2,0,0,2
+401905211,2027,232,Charleston,111,5239828,Ben Bradford,3,G,True,False,False,31,17,6,9,2,4,3,4,1,7,8,4,1,0,3,1
+401905211,2027,232,Charleston,111,5108059,Tavari Johnson,8,G,True,False,False,27,20,8,16,1,4,3,3,1,3,4,6,2,0,4,2
+401905211,2027,232,Charleston,111,5458740,Nicolo Virginio,18,F,False,False,False,7,6,2,4,0,0,2,2,1,1,2,0,0,1,0,0
+401905211,2027,232,Charleston,111,5313551,Will Mortimore,23,F,False,False,False,13,2,1,3,0,0,0,1,2,1,3,1,0,0,0,1
+401905211,2027,232,Charleston,111,5239902,Trey Scott,9,F,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401905211,2027,232,Charleston,111,5458741,JaShawn Ladd,24,G,False,False,False,9,0,0,0,0,0,0,0,0,1,1,1,0,0,1,1
+401905211,2027,232,Charleston,111,5242943,Max Green,10,G,False,False,False,19,9,3,6,3,5,0,0,0,2,2,3,1,1,1,1
+401905211,2027,232,Charleston,111,5241472,Conner Groce,1,G,False,False,False,1,2,0,1,0,1,2,2,1,1,2,0,0,0,0,0
+401905211,2027,232,Charleston,111,5222131,Kobe Edwards,2,G,False,False,False,12,2,1,3,0,0,0,1,2,1,3,0,0,0,1,2
+401905211,2027,232,Charleston,111,5101774,Eli Ellis,15,G,False,False,False,11,8,1,3,1,2,5,5,4,2,6,0,1,0,1,1
+401905211,2027,232,Charleston,111,5313549,AJ Fowler,7,G,False,True,False,,,,,,,,,,,,,,,,
+401905211,2027,232,Charleston,111,5174638,Djordje Curcic,4,G,False,True,False,,,,,,,,,,,,,,,,
+401911547,2027,2546,Southeast Missouri State,2197,5144381,Darrion Sutton,10,F,True,False,False,20,13,6,10,0,0,1,1,2,5,7,2,1,1,0,3
+401911547,2027,2546,Southeast Missouri State,2197,5462445,Fontaine Williams Jr.,23,G,True,False,False,25,12,4,10,1,6,3,3,0,0,0,3,0,1,2,0
+401911547,2027,2546,Southeast Missouri State,2197,5462442,Alonzo Clawson-Smith,1,G,True,False,False,26,12,5,6,2,3,0,0,1,1,2,6,2,1,5,2
+401911547,2027,2546,Southeast Missouri State,2197,5242134,Landren Blocker,7,G,True,False,False,21,8,3,5,2,3,0,0,1,7,8,1,0,1,2,3
+401911547,2027,2546,Southeast Missouri State,2197,5177370,Marqueas Bell,55,G,True,False,False,24,12,3,5,0,0,6,7,0,4,4,7,0,0,0,1
+401911547,2027,2546,Southeast Missouri State,2197,5462446,Clayton Jewell,33,F,False,False,False,17,5,2,2,0,0,1,2,2,1,3,1,0,2,0,1
+401911547,2027,2546,Southeast Missouri State,2197,5462444,Drew Cooper,11,F,False,False,False,15,6,2,2,2,2,0,0,2,4,6,1,0,0,1,1
+401911547,2027,2546,Southeast Missouri State,2197,5462443,Axton Perry,5,F,False,False,False,9,8,3,4,2,3,0,0,0,1,1,0,0,1,0,2
+401911547,2027,2546,Southeast Missouri State,2197,5236226,Trace Sadler,3,F,False,False,False,3,0,0,0,0,0,0,0,0,2,2,0,0,0,0,3
+401911547,2027,2546,Southeast Missouri State,2197,5462441,Marcus Eaves,0,G,False,False,False,15,5,2,4,1,2,0,0,1,2,3,0,1,0,2,2
+401911547,2027,2546,Southeast Missouri State,2197,5330038,Curt Simpson,4,G,False,False,False,2,1,0,0,0,0,1,2,0,0,0,1,0,1,1,0
+401911547,2027,2546,Southeast Missouri State,2197,5314338,PJ Farmer,2,G,False,False,False,19,3,1,4,1,3,0,0,0,0,0,2,1,0,3,2
+401911547,2027,2546,Southeast Missouri State,2197,5176561,Kycen Pruett,9,G,False,False,False,4,3,1,2,1,1,0,0,0,0,0,0,0,0,0,0
+401911547,2027,2197,Eastern Illinois,2546,5461458,Gavin Welch,11,F,True,False,False,23,3,1,8,1,5,0,0,0,3,3,2,0,0,0,1
+401911547,2027,2197,Eastern Illinois,2546,5461455,Daniel Ntambwe,7,F,True,False,False,28,19,5,11,0,0,9,9,6,2,8,1,3,1,0,0
+401911547,2027,2197,Eastern Illinois,2546,5320250,Demar Burton,24,F,True,False,False,17,2,1,2,0,0,0,1,1,2,3,0,1,0,0,1
+401911547,2027,2197,Eastern Illinois,2546,5461454,Jalen Calloway,4,G,True,False,False,19,6,3,12,0,1,0,0,0,0,0,1,1,0,2,0
+401911547,2027,2197,Eastern Illinois,2546,5461453,Jaden Miller,3,G,True,False,False,26,1,0,4,0,1,1,2,0,0,0,4,1,0,1,0
+401911547,2027,2197,Eastern Illinois,2546,5311583,Andrew Austin,15,F,False,False,False,18,7,2,4,1,2,2,2,1,1,2,0,1,0,0,5
+401911547,2027,2197,Eastern Illinois,2546,5184415,Tanner Vogel,6,C,False,False,False,14,4,1,3,0,1,2,2,3,2,5,1,1,0,0,0
+401911547,2027,2197,Eastern Illinois,2546,5461460,Logan Kurtz,13,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401911547,2027,2197,Eastern Illinois,2546,5461459,Jayden Wright,12,G,False,False,False,13,8,3,5,2,4,0,0,0,0,0,0,0,0,1,4
+401911547,2027,2197,Eastern Illinois,2546,5461452,Devin Davenport,2,G,False,False,False,11,2,1,4,0,2,0,1,0,0,0,0,1,0,2,2
+401911547,2027,2197,Eastern Illinois,2546,5311584,Shane Sims,23,G,False,False,False,3,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1
+401911547,2027,2197,Eastern Illinois,2546,5311579,Markus Blackwell,1,G,False,False,False,27,12,3,11,1,6,5,5,0,3,3,1,1,0,1,0
+401911547,2027,2197,Eastern Illinois,2546,5461457,Ethan Hillsman,9,F,False,True,False,,,,,,,,,,,,,,,,
+401911547,2027,2197,Eastern Illinois,2546,5461456,Shia Francis,8,G,False,True,False,,,,,,,,,,,,,,,,
+401911547,2027,2197,Eastern Illinois,2546,5107814,JT Elder,5,G,False,True,False,,,,,,,,,,,,,,,,
+401929147,2027,109670,Life Pacific,21,5475274,Ryan Wheeler,25,F,True,False,False,12,0,0,0,0,0,0,0,0,1,1,0,0,0,1,5
+401929147,2027,109670,Life Pacific,21,5319521,Xerian Anderson,23,F,True,False,False,32,4,1,3,1,2,1,2,1,1,2,0,1,0,2,4
+401929147,2027,109670,Life Pacific,21,5475267,Tylon Williams,3,G,True,False,False,28,12,3,8,1,5,5,5,0,5,5,2,0,0,2,4
+401929147,2027,109670,Life Pacific,21,5176259,Joaquim ArauzMoore,10,G,True,False,False,31,18,5,12,1,6,7,9,0,4,4,1,0,1,1,3
+401929147,2027,109670,Life Pacific,21,5112172,Zach Murphy,24,G,True,False,False,29,14,5,14,1,4,3,3,0,0,0,1,1,0,2,2
+401929147,2027,109670,Life Pacific,21,5247410,Dylan Cabs,0,F,False,False,False,26,9,4,9,0,1,1,3,2,3,5,1,0,0,0,3
+401929147,2027,109670,Life Pacific,21,5475273,Kesean Bazile,22,G,False,False,False,13,2,1,3,0,1,0,0,0,1,1,0,1,1,2,5
+401929147,2027,109670,Life Pacific,21,5475272,Junior Kouakou,20,G,False,False,False,3,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+401929147,2027,109670,Life Pacific,21,5475271,Devonaire Curtis,15,G,False,False,False,2,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+401929147,2027,109670,Life Pacific,21,5475268,Hayato Hasegawa,4,G,False,False,False,3,2,1,1,0,0,0,0,0,1,1,0,0,0,0,0
+401929147,2027,109670,Life Pacific,21,5475266,Noah Layne,1,G,False,False,False,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401929147,2027,109670,Life Pacific,21,5319524,Brian Wallace,5,G,False,False,False,15,6,0,2,0,0,6,6,0,2,2,0,0,0,0,1
+401929147,2027,109670,Life Pacific,21,5475270,Mikah Gardner,13,G,False,True,False,,,,,,,,,,,,,,,,
+401929147,2027,109670,Life Pacific,21,5475269,Jamyl Hariri,6,G,False,True,False,,,,,,,,,,,,,,,,
+401929147,2027,109670,Life Pacific,21,5316435,Austin Johnson,11,G,False,True,False,,,,,,,,,,,,,,,,
+401929147,2027,21,San Diego State,109670,5460825,Luka Skoric,7,F,True,False,False,22,5,1,2,0,0,3,3,0,5,5,0,0,0,0,0
+401929147,2027,21,San Diego State,109670,5241260,Bear Cherry,45,F,True,False,False,17,23,8,12,0,0,7,9,4,5,9,1,0,0,0,3
+401929147,2027,21,San Diego State,109670,5314460,Chance Gladden,2,G,True,False,False,20,14,1,4,0,2,12,12,1,3,4,4,1,0,1,4
+401929147,2027,21,San Diego State,109670,5240883,Isaiah Sy,13,G,True,False,False,25,14,4,8,1,4,5,5,2,5,7,3,0,0,0,2
+401929147,2027,21,San Diego State,109670,5176251,Latrell Davis,5,G,True,False,False,23,16,5,10,4,8,2,2,0,4,4,2,2,0,2,1
+401929147,2027,21,San Diego State,109670,5460827,Luca Vincini,18,F,False,False,False,14,2,1,2,0,1,0,0,0,2,2,1,0,0,1,4
+401929147,2027,21,San Diego State,109670,5460824,Samson Mashebinu,6,F,False,False,False,7,4,1,2,0,1,2,2,3,1,4,0,0,0,0,0
+401929147,2027,21,San Diego State,109670,5184755,Thokbor Majak,33,F,False,False,False,8,0,0,1,0,0,0,0,1,1,2,0,0,2,0,1
+401929147,2027,21,San Diego State,109670,5460828,Jel Malek,24,G,False,False,False,5,4,2,4,0,1,0,0,0,2,2,0,0,0,0,1
+401929147,2027,21,San Diego State,109670,5460826,Cooper Cornelius,10,G,False,False,False,5,1,0,0,0,0,1,2,0,1,1,1,0,0,0,1
+401929147,2027,21,San Diego State,109670,5460823,David Torresani,0,G,False,False,False,21,2,1,6,0,1,0,1,1,0,1,4,0,0,1,3
+401929147,2027,21,San Diego State,109670,5313926,Raymar Gonzales,9,G,False,False,False,8,5,2,4,1,2,0,0,0,0,0,0,0,0,2,0
+401929147,2027,21,San Diego State,109670,5309818,Zach White,4,G,False,False,False,25,9,3,5,3,4,0,0,1,3,4,1,0,1,0,1
+401929147,2027,21,San Diego State,109670,5313925,Tae Simmons,8,F,False,True,False,,,,,,,,,,,,,,,,
+401929147,2027,21,San Diego State,109670,5313924,Elzie Harrington,3,G,False,True,False,,,,,,,,,,,,,,,,
+401929147,2027,21,San Diego State,109670,5243364,Nick Anderson,23,G,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2198,Eastern Kentucky,2697,5461522,Josh Lowe,4,F,True,False,False,10,2,1,1,0,0,0,0,0,1,1,0,0,0,2,1
+401922259,2027,2198,Eastern Kentucky,2697,5243273,Shadrak Lasu,22,F,True,False,False,42,7,3,7,0,0,1,3,7,5,12,1,2,2,3,4
+401922259,2027,2198,Eastern Kentucky,2697,5461521,Drae Vasser,2,G,True,False,False,20,4,1,4,1,3,1,2,0,2,2,2,1,0,3,1
+401922259,2027,2198,Eastern Kentucky,2697,5239657,Damone King,3,G,True,False,False,39,17,4,18,1,3,8,8,1,10,11,5,0,0,4,2
+401922259,2027,2198,Eastern Kentucky,2697,5106707,Jackson Holt,11,G,True,False,False,39,17,6,14,5,11,0,0,2,3,5,0,2,0,2,0
+401922259,2027,2198,Eastern Kentucky,2697,5239788,Yvens Paul,21,F,False,False,False,3,2,1,1,0,0,0,0,0,0,0,0,0,0,0,1
+401922259,2027,2198,Eastern Kentucky,2697,4895779,Austin Ball,14,F,False,False,False,34,12,5,10,2,3,0,0,3,3,6,2,1,0,3,3
+401922259,2027,2198,Eastern Kentucky,2697,5461523,Amari Owens,5,G,False,False,False,4,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2
+401922259,2027,2198,Eastern Kentucky,2697,5461520,Justin McCarter,1,G,False,False,False,26,6,2,8,0,1,2,3,1,6,7,2,1,0,1,4
+401922259,2027,2198,Eastern Kentucky,2697,5313328,Omer Hamama,10,G,False,False,False,8,3,1,2,1,2,0,0,0,1,1,2,1,0,3,1
+401922259,2027,2198,Eastern Kentucky,2697,5461519,Duje Dujmovic,0,F,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2198,Eastern Kentucky,2697,5311966,Mouhamed Camara,12,F,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2198,Eastern Kentucky,2697,5461525,Cade Murphy,15,G,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2198,Eastern Kentucky,2697,5461524,Bobby Hardison,13,G,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2198,Eastern Kentucky,2697,5313637,Mason Miles,99,G,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2697,West Florida,2198,5458840,Sano Rutatika,23,F,True,False,False,12,2,1,3,0,0,0,0,0,3,3,0,0,1,1,2
+401922259,2027,2697,West Florida,2198,5105686,Isaiah Alexander,10,F,True,False,False,39,7,3,4,0,0,1,2,2,5,7,5,2,0,1,2
+401922259,2027,2697,West Florida,2198,5458842,Christian Valarezo,32,G,True,False,False,26,13,5,11,3,9,0,1,2,0,2,1,1,0,1,4
+401922259,2027,2697,West Florida,2198,5458837,Alex Godley Jr.,3,G,True,False,False,12,2,0,1,0,1,2,2,0,0,0,0,0,0,0,3
+401922259,2027,2697,West Florida,2198,5186457,DJ Shine,2,G,True,False,False,43,16,6,17,4,13,0,0,1,3,4,3,1,1,5,2
+401922259,2027,2697,West Florida,2198,5458838,Jordan Samuel,5,F,False,False,False,13,0,0,2,0,0,0,2,0,4,4,0,0,0,1,2
+401922259,2027,2697,West Florida,2198,5239816,Daylon Dickerson,8,F,False,False,False,29,14,5,10,0,2,4,7,2,3,5,3,1,1,0,1
+401922259,2027,2697,West Florida,2198,5243243,Eze Wali,4,G,False,False,False,20,3,1,3,0,2,1,1,0,0,0,0,1,0,4,0
+401922259,2027,2697,West Florida,2198,5182851,Christian Monroe,21,G,False,False,False,31,12,4,10,3,8,1,2,1,1,2,1,5,0,0,2
+401922259,2027,2697,West Florida,2198,5458835,Tim Hall Jr.,0,F,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2697,West Florida,2198,5314637,Trajan Thompson,6,F,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2697,West Florida,2198,5458841,Oluwatomisin Ayodele-Osho,24,G,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2697,West Florida,2198,5458839,Hutson Rowe,11,G,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2697,West Florida,2198,5458836,Jay King,1,G,False,True,False,,,,,,,,,,,,,,,,
+401922259,2027,2697,West Florida,2198,4895744,Rodrigo Farias,7,G,False,True,False,,,,,,,,,,,,,,,,
+401920582,2027,269,Marquette,156,5311967,Sananda Fru,11,F,True,False,False,21,6,2,4,0,2,2,2,3,3,6,0,0,0,3,4
+401920582,2027,269,Marquette,156,5101676,Royce Parham,13,F,True,False,False,35,22,7,14,4,8,4,5,0,5,5,1,0,1,3,2
+401920582,2027,269,Marquette,156,5061595,Damarius Owens,9,SF,True,False,False,17,2,1,3,0,1,0,1,1,1,2,3,0,0,0,1
+401920582,2027,269,Marquette,156,5241415,Nolan Minessale,4,G,True,False,False,35,15,4,16,0,4,7,9,4,10,14,5,1,0,3,4
+401920582,2027,269,Marquette,156,5196920,Adrien Stevens,10,G,True,False,False,31,9,3,16,1,8,2,3,2,1,3,3,1,0,0,4
+401920582,2027,269,Marquette,156,5240527,Joshua Clark,8,F,False,False,False,11,0,0,0,0,0,0,0,0,2,2,0,0,0,0,2
+401920582,2027,269,Marquette,156,5175364,Caedin Hamilton,18,F,False,False,False,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401920582,2027,269,Marquette,156,5459458,Alex Egbuonu,21,SF,False,False,False,11,5,2,3,1,2,0,0,0,2,2,1,0,0,1,2
+401920582,2027,269,Marquette,156,5248300,Michael Phillips II,35,SF,False,False,False,13,6,2,3,1,2,1,5,2,1,3,0,0,0,0,2
+401920582,2027,269,Marquette,156,5107070,Colin Porter,2,G,False,False,False,23,16,5,8,5,6,1,2,1,1,2,1,0,0,1,2
+401920582,2027,269,Marquette,156,5311977,Braeden Brenn,42,F,False,True,False,,,,,,,,,,,,,,,,
+401920582,2027,269,Marquette,156,5248297,Ian Miletic,7,SF,False,True,False,,,,,,,,,,,,,,,,
+401920582,2027,269,Marquette,156,5351497,Colton Crowdis,5,G,False,True,False,,,,,,,,,,,,,,,,
+401920582,2027,269,Marquette,156,5326288,Nash Walker,1,G,False,True,False,,,,,,,,,,,,,,,,
+401920582,2027,269,Marquette,156,5281998,Ethan Johnston,33,G,False,True,False,,,,,,,,,,,,,,,,
+401920582,2027,269,Marquette,156,5144086,Nigel James Jr.,0,G,False,True,False,,,,,,,,,,,,,,,,
+401920582,2027,156,Creighton,269,5164558,Oswin Erhunmwunse,55,F,True,False,False,14,9,4,5,0,0,1,1,1,2,3,0,0,0,0,3
+401920582,2027,156,Creighton,269,5061591,Jackson McAndrew,23,F,True,False,False,29,12,4,8,2,6,2,4,2,6,8,1,0,0,0,2
+401920582,2027,156,Creighton,269,5313560,Wes Enis,2,G,True,False,False,33,27,8,17,2,5,9,11,1,5,6,4,2,0,1,2
+401920582,2027,156,Creighton,269,5176241,BJ Davis,24,G,True,False,False,31,12,5,10,0,0,2,3,0,4,4,6,0,0,1,2
+401920582,2027,156,Creighton,269,5144380,Austin Swartz,1,G,True,False,False,11,0,0,1,0,1,0,0,0,1,1,1,0,1,0,3
+401920582,2027,156,Creighton,269,5309402,Trevon Carter-Givens,8,F,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401920582,2027,156,Creighton,269,5105577,Jasen Green,0,F,False,False,False,12,2,0,1,0,0,2,4,0,4,4,1,1,2,0,0
+401920582,2027,156,Creighton,269,5105580,Fredrick King,34,C,False,False,False,18,4,2,4,0,0,0,2,2,4,6,0,0,3,0,3
+401920582,2027,156,Creighton,269,5142717,Katrelle Harmon,5,G,False,False,False,28,13,3,8,0,1,7,8,2,1,3,4,1,0,5,2
+401920582,2027,156,Creighton,269,5107377,Brody Robinson,4,G,False,False,False,3,2,0,0,0,0,2,2,0,0,0,1,0,0,0,1
+401920582,2027,156,Creighton,269,5101788,Hudson Greer,10,G,False,False,False,20,10,4,5,2,3,0,0,0,3,3,0,1,0,0,2
+401920582,2027,156,Creighton,269,4712866,Isaac Traudt,41,F,False,True,False,,,,,,,,,,,,,,,,
+401920582,2027,156,Creighton,269,5459442,Wesly Rosa,32,C,False,True,False,,,,,,,,,,,,,,,,
+401920582,2027,156,Creighton,269,5175358,Shane Thomas,12,G,False,True,False,,,,,,,,,,,,,,,,
+401920582,2027,156,Creighton,269,5101787,Kayden Edwards,7,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,28,UC San Diego,2239,5458703,Jake Holmes,14,F,True,False,False,20,5,2,2,1,1,0,0,0,1,1,1,0,0,1,1
+401917387,2027,28,UC San Diego,2239,5313050,Jaden Vance,13,F,True,False,False,34,6,2,7,0,3,2,2,2,7,9,2,1,0,1,3
+401917387,2027,28,UC San Diego,2239,5106867,Leo Beath,8,F,True,False,False,37,8,2,7,0,2,4,6,1,5,6,6,4,0,3,4
+401917387,2027,28,UC San Diego,2239,5458702,Jordan Johnson,2,G,True,False,False,23,4,1,2,0,0,2,3,0,4,4,6,1,0,4,1
+401917387,2027,28,UC San Diego,2239,5241246,Kayde Dotson,0,G,True,False,False,36,19,7,14,4,10,1,3,0,3,3,1,1,0,0,2
+401917387,2027,28,UC San Diego,2239,5313088,Olavi Suutela,37,F,False,False,False,5,4,2,2,0,0,0,0,0,2,2,0,0,0,1,2
+401917387,2027,28,UC San Diego,2239,5107149,Cade Pendleton,4,F,False,False,False,3,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+401917387,2027,28,UC San Diego,2239,5241073,Dimitrije Vukicevic,33,C,False,False,False,6,4,2,3,0,0,0,1,1,0,1,0,0,0,4,4
+401917387,2027,28,UC San Diego,2239,5243038,Alex Chaikin,10,G,False,False,False,25,20,5,5,4,4,6,8,0,4,4,4,3,1,1,2
+401917387,2027,28,UC San Diego,2239,5176372,Tom Beattie,9,G,False,False,False,24,20,8,10,4,4,0,0,0,2,2,2,0,0,2,2
+401917387,2027,28,UC San Diego,2239,5108081,Nate Calmese,7,G,False,False,False,12,11,4,6,2,3,1,2,0,1,1,1,1,0,1,2
+401917387,2027,28,UC San Diego,2239,5176424,Yaqub Mir,22,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,28,UC San Diego,2239,5176423,Aidan Burke,20,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,28,UC San Diego,2239,5176421,Jasen Brooks,11,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,28,UC San Diego,2239,5175821,Camp Wagner,5,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,28,UC San Diego,2239,5107287,Treysen Eaglestaff,52,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,28,UC San Diego,2239,4895738,Rahmir Barno,1,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,2239,Cal State Fullerton,28,5464743,Tiernan Stynes,42,G,True,False,False,38,20,6,15,4,12,4,4,1,3,4,4,1,0,0,2
+401917387,2027,2239,Cal State Fullerton,28,5464742,Matthew Willenborg,21,G,True,False,False,31,23,6,12,5,10,6,9,2,10,12,0,1,2,3,5
+401917387,2027,2239,Cal State Fullerton,28,5464739,Anthony Ponga,0,G,True,False,False,27,0,0,4,0,4,0,0,3,2,5,2,0,0,2,3
+401917387,2027,2239,Cal State Fullerton,28,5312315,Christian Williams,7,G,True,False,False,40,5,1,10,1,8,2,2,3,1,4,3,2,0,2,3
+401917387,2027,2239,Cal State Fullerton,28,5180837,Joshua Ward,5,G,True,False,False,32,17,6,12,2,6,3,3,1,2,3,9,0,0,5,5
+401917387,2027,2239,Cal State Fullerton,28,5175763,Kendrick De Luna,24,F,False,False,False,23,7,3,3,0,0,1,4,1,2,3,2,0,3,0,3
+401917387,2027,2239,Cal State Fullerton,28,5240614,Marley Zeller,3,G,False,False,False,4,0,0,3,0,2,0,0,0,0,0,0,0,0,0,0
+401917387,2027,2239,Cal State Fullerton,28,5175404,Bailey Nunn,8,G,False,False,False,30,20,7,14,5,11,1,2,0,0,0,4,0,0,0,3
+401917387,2027,2239,Cal State Fullerton,28,5175393,Rockwell Reynolds,23,F,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,2239,Cal State Fullerton,28,5464741,Sean Chris Tresvant,12,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,2239,Cal State Fullerton,28,5464740,Malcolm Bell,11,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,2239,Cal State Fullerton,28,5328515,Henry Beckett,13,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,2239,Cal State Fullerton,28,5312319,Matthew Quinlan,22,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,2239,Cal State Fullerton,28,5312311,Davis White,1,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,2239,Cal State Fullerton,28,5309816,Greg Howard Jr.,10,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,2239,Cal State Fullerton,28,5241236,Troy Jenkins,14,G,False,True,False,,,,,,,,,,,,,,,,
+401917387,2027,2239,Cal State Fullerton,28,4897705,Drew McConnell,2,G,False,True,False,,,,,,,,,,,,,,,,
+401917386,2027,13,Cal Poly,27,5312011,Austin Goode,11,F,True,False,False,21,1,0,2,0,0,1,1,2,3,5,0,0,0,2,5
+401917386,2027,13,Cal Poly,27,5312010,Ali Assran,7,F,True,False,False,7,4,1,2,0,0,2,5,1,2,3,0,0,0,2,4
+401917386,2027,13,Cal Poly,27,5312007,Jess Esso Essis,1,G,True,False,False,39,16,4,9,0,3,8,8,3,11,14,1,0,0,2,0
+401917386,2027,13,Cal Poly,27,5242269,Cayden Ward,14,G,True,False,False,27,16,7,13,0,1,2,4,1,1,2,2,0,0,3,4
+401917386,2027,13,Cal Poly,27,5239525,Hamad Mousa,10,G,True,False,False,41,26,6,15,0,4,14,18,2,2,4,1,1,2,3,2
+401917386,2027,13,Cal Poly,27,5107280,Aaron Price Jr.,15,PF,False,False,False,6,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1
+401917386,2027,13,Cal Poly,27,5312012,Troy Plumtree,13,F,False,False,False,22,5,2,8,0,0,1,2,3,6,9,1,1,0,5,3
+401917386,2027,13,Cal Poly,27,5175173,Jackson Mosley,8,PG,False,False,False,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401917386,2027,13,Cal Poly,27,5312009,Jake Davis,3,G,False,False,False,28,2,1,5,0,2,0,0,1,3,4,0,1,1,1,2
+401917386,2027,13,Cal Poly,27,5312006,Jason Scott,00,G,False,False,False,8,0,0,2,0,1,0,0,1,0,1,0,1,0,1,0
+401917386,2027,13,Cal Poly,27,5242267,Guzman Vasilic,5,G,False,False,False,23,3,1,3,1,3,0,0,0,3,3,0,5,0,1,2
+401917386,2027,13,Cal Poly,27,5312008,Braden Freeman,2,F,False,True,False,,,,,,,,,,,,,,,,
+401917386,2027,13,Cal Poly,27,5458632,Canon Wyatt,12,G,False,True,False,,,,,,,,,,,,,,,,
+401917386,2027,13,Cal Poly,27,5313293,Anthony Moore,24,G,False,True,False,,,,,,,,,,,,,,,,
+401917386,2027,13,Cal Poly,27,5242266,Kieran Elliott,4,G,False,True,False,,,,,,,,,,,,,,,,
+401917386,2027,27,UC Riverside,13,5101834,Dallas Washington,3,F,True,False,False,27,5,2,9,0,2,1,2,3,4,7,1,1,0,1,5
+401917386,2027,27,UC Riverside,13,5240513,Abraham Oyeadier,15,C,True,False,False,8,2,0,0,0,0,2,4,0,1,1,0,0,0,0,2
+401917386,2027,27,UC Riverside,13,5313033,De'Undrae Perteete Jr.,0,G,True,False,False,40,4,1,6,0,5,2,2,2,3,5,1,2,0,2,2
+401917386,2027,27,UC Riverside,13,5241001,Tony Duckett,1,G,True,False,False,34,26,9,25,1,5,7,10,2,1,3,2,1,1,5,4
+401917386,2027,27,UC Riverside,13,5191010,Easton Reagan,24,G,True,False,False,36,19,7,16,2,6,3,5,1,2,3,0,0,2,1,4
+401917386,2027,27,UC Riverside,13,5458692,Brayden Harris,10,G,False,False,False,15,0,0,2,0,0,0,0,2,2,4,0,0,0,0,2
+401917386,2027,27,UC Riverside,13,5313035,Ben Waller,13,G,False,False,False,33,10,4,10,0,3,2,7,4,6,10,0,1,0,1,3
+401917386,2027,27,UC Riverside,13,5241257,James Evans Jr.,5,G,False,False,False,16,4,1,2,1,2,1,2,1,2,3,0,1,0,4,2
+401917386,2027,27,UC Riverside,13,5174801,Parker Strauss,7,G,False,False,False,16,0,0,3,0,2,0,0,0,1,1,1,1,1,1,3
+401917386,2027,27,UC Riverside,13,5458693,Jacob Majok,23,F,False,True,False,,,,,,,,,,,,,,,,
+401917386,2027,27,UC Riverside,13,5458691,Tyus Parrish-Tillman,8,F,False,True,False,,,,,,,,,,,,,,,,
+401917386,2027,27,UC Riverside,13,5313036,Amaury McKinney,32,F,False,True,False,,,,,,,,,,,,,,,,
+401917386,2027,27,UC Riverside,13,5458694,Aidan Rice,33,G,False,True,False,,,,,,,,,,,,,,,,
+401917386,2027,27,UC Riverside,13,5313037,Gavin Haase,35,G,False,True,False,,,,,,,,,,,,,,,,
+401917386,2027,27,UC Riverside,13,5241323,Devon Malcolm,12,G,False,True,False,,,,,,,,,,,,,,,,
+401913426,2027,253,Southern Utah,331,5314853,Cale Barclay,24,F,True,False,False,24,11,2,5,1,1,6,8,2,2,4,2,1,0,1,4
+401913426,2027,253,Southern Utah,331,5242946,Jaiden Feroah,35,F,True,False,False,30,9,3,6,0,2,3,3,2,6,8,4,2,0,1,4
+401913426,2027,253,Southern Utah,331,5456910,Dylan Sanders,5,G,True,False,False,29,7,3,7,1,5,0,2,0,0,0,4,3,0,0,4
+401913426,2027,253,Southern Utah,331,5314568,Jordan Brown,10,G,True,False,False,27,7,3,13,1,5,0,0,1,3,4,2,2,0,4,1
+401913426,2027,253,Southern Utah,331,5177226,Anthony Breland,22,G,True,False,False,34,19,5,15,2,6,7,8,2,2,4,3,2,1,3,0
+401913426,2027,253,Southern Utah,331,5456911,DJ Smith,6,F,False,False,False,3,4,1,1,0,0,2,2,1,0,1,1,0,0,0,0
+401913426,2027,253,Southern Utah,331,5456908,Jalik Nicholls,1,F,False,False,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401913426,2027,253,Southern Utah,331,5242994,JaJuan Nicholls,7,F,False,False,False,26,14,4,6,0,0,6,8,3,4,7,0,1,1,4,3
+401913426,2027,253,Southern Utah,331,5456913,Chase Degraffenried,33,G,False,False,False,25,13,4,7,3,5,2,2,1,6,7,0,0,0,2,2
+401913426,2027,253,Southern Utah,331,5456909,Rashaad Davis,3,G,False,False,False,2,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+401913426,2027,253,Southern Utah,331,5314852,Brayden Johnson,0,G,False,False,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401913426,2027,253,Southern Utah,331,5314850,Zeplin Kidd,4,G,False,False,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401913426,2027,253,Southern Utah,331,5257960,Dezhon Hall,2,G,False,False,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401913426,2027,253,Southern Utah,331,5314851,Juok Riak,11,F,False,True,False,,,,,,,,,,,,,,,,
+401913426,2027,253,Southern Utah,331,5456912,Mikhail Protsenko,32,C,False,True,False,,,,,,,,,,,,,,,,
+401913426,2027,331,Eastern Washington,253,5242125,Jamil Miller,6,F,True,False,False,31,23,8,12,2,3,5,6,0,9,9,4,2,0,2,1
+401913426,2027,331,Eastern Washington,253,5175374,Emmett Marquardt,33,F,True,False,False,27,9,4,8,1,4,0,0,0,2,2,4,0,0,3,4
+401913426,2027,331,Eastern Washington,253,5455816,Isak Homelius,12,G,True,False,False,27,13,4,8,3,6,2,3,0,1,1,1,0,1,1,2
+401913426,2027,331,Eastern Washington,253,5455814,Malachi Richmond,1,G,True,False,False,19,2,0,1,0,0,2,2,0,2,2,3,1,0,1,3
+401913426,2027,331,Eastern Washington,253,4906817,Andrew Cook,9,G,True,False,False,29,22,8,17,0,1,6,8,0,4,4,3,1,0,3,0
+401913426,2027,331,Eastern Washington,253,5455813,Lance Horntvedt Jr.,0,F,False,False,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401913426,2027,331,Eastern Washington,253,5319514,Ayden Hamilton,44,F,False,False,False,13,5,2,4,0,1,1,2,1,1,2,0,0,0,0,1
+401913426,2027,331,Eastern Washington,253,5466535,Zach Trezvant,22,C,False,False,False,11,4,2,2,0,0,0,0,1,3,4,0,2,1,0,1
+401913426,2027,331,Eastern Washington,253,5313110,Cole Scherer,11,G,False,False,False,12,0,0,2,0,2,0,0,0,0,0,0,1,0,2,1
+401913426,2027,331,Eastern Washington,253,5179286,Jalen Griffith,7,G,False,False,False,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401913426,2027,331,Eastern Washington,253,5107562,Tavi Jackson,2,G,False,False,False,26,15,6,8,0,1,3,4,1,3,4,1,3,1,2,4
+401913426,2027,331,Eastern Washington,253,5107191,Maddox Monson,10,G,False,False,False,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3
+401913426,2027,331,Eastern Washington,253,5313113,Alan Gballou,55,F,False,True,False,,,,,,,,,,,,,,,,
+401913426,2027,331,Eastern Washington,253,5313112,Alton Hamilton IV,4,F,False,True,False,,,,,,,,,,,,,,,,
+401913426,2027,331,Eastern Washington,253,5107196,Shaumba Ngoyi,35,F,False,True,False,,,,,,,,,,,,,,,,
+401905604,2027,2393,Middle Tennessee,55,5175352,Ofri Naveh,9,F,True,False,False,34,16,6,12,2,3,2,2,2,2,4,2,0,0,1,0
+401905604,2027,2393,Middle Tennessee,55,5313679,Luka Jovanovic,3,C,True,False,False,31,9,4,6,0,0,1,1,2,3,5,0,1,0,1,2
+401905604,2027,2393,Middle Tennessee,55,5460082,Quintero Barnett,1,G,True,False,False,34,13,5,13,3,8,0,0,0,1,1,3,3,0,1,1
+401905604,2027,2393,Middle Tennessee,55,5176188,Marcus Whitlock Jr.,22,G,True,False,False,33,4,1,7,0,4,2,2,2,7,9,2,1,0,1,2
+401905604,2027,2393,Middle Tennessee,55,5149117,Jahvin Carter,2,G,True,False,False,36,17,6,11,2,5,3,4,1,6,7,3,1,0,2,1
+401905604,2027,2393,Middle Tennessee,55,5176379,Kaleb Siler,0,C,False,False,False,9,0,0,2,0,0,0,0,0,2,2,0,0,0,1,3
+401905604,2027,2393,Middle Tennessee,55,5239798,Kevin de Kovachich,13,G,False,False,False,10,0,0,1,0,1,0,0,0,1,1,0,0,0,0,0
+401905604,2027,2393,Middle Tennessee,55,5231350,Landyn Colyer,7,G,False,False,False,6,0,0,2,0,1,0,0,0,1,1,0,0,0,0,2
+401905604,2027,2393,Middle Tennessee,55,5093264,Eli Rice,11,G,False,False,False,7,2,0,2,0,2,2,2,0,0,0,0,0,0,0,0
+401905604,2027,2393,Middle Tennessee,55,5329578,Aiden Bolden,4,F,False,True,False,,,,,,,,,,,,,,,,
+401905604,2027,2393,Middle Tennessee,55,4848642,Jarred Hall,5,F,False,True,False,,,,,,,,,,,,,,,,
+401905604,2027,2393,Middle Tennessee,55,5460084,Braylin Davis,10,G,False,True,False,,,,,,,,,,,,,,,,
+401905604,2027,2393,Middle Tennessee,55,5460083,Garrison White,6,G,False,True,False,,,,,,,,,,,,,,,,
+401905604,2027,2393,Middle Tennessee,55,5313681,Jax Howard,8,G,False,True,False,,,,,,,,,,,,,,,,
+401905604,2027,55,Jacksonville State,2393,5313917,Ethan Croley,10,F,True,False,False,25,15,7,9,0,0,1,2,2,5,7,0,0,0,2,2
+401905604,2027,55,Jacksonville State,2393,5144131,Kash Polk,11,F,True,False,False,30,2,1,1,0,0,0,0,1,8,9,3,1,0,2,0
+401905604,2027,55,Jacksonville State,2393,4869766,Naas Cunningham,3,F,True,False,False,22,11,4,9,3,5,0,0,0,1,1,0,0,2,2,0
+401905604,2027,55,Jacksonville State,2393,5176082,Jordan Stiemke,2,G,True,False,False,37,8,2,7,2,7,2,3,0,3,3,4,0,0,1,1
+401905604,2027,55,Jacksonville State,2393,4683768,Chris Lockett Jr.,1,G,True,False,False,27,4,2,11,0,4,0,0,0,0,0,3,1,0,0,1
+401905604,2027,55,Jacksonville State,2393,5241533,Alijah Curry,4,F,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401905604,2027,55,Jacksonville State,2393,5177705,Ma'Shy Hill,0,F,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+401905604,2027,55,Jacksonville State,2393,5105487,Brandon Walker,34,F,False,False,False,21,16,6,9,3,5,1,3,0,3,3,2,0,0,2,5
+401905604,2027,55,Jacksonville State,2393,5460610,Marvin Christie III,9,G,False,False,False,24,4,2,3,0,0,0,1,1,3,4,1,1,0,2,2
+401905604,2027,55,Jacksonville State,2393,5312341,Jordan Vick,8,G,False,False,False,7,2,1,1,0,0,0,0,0,0,0,1,0,0,1,0
+401905604,2027,55,Jacksonville State,2393,5174936,Grant Gondrezick II,5,G,False,False,False,3,0,0,1,0,0,0,0,0,2,2,0,0,0,0,0
+401905604,2027,55,Jacksonville State,2393,5460612,Williams Itumo,20,F,False,True,False,,,,,,,,,,,,,,,,
+401905604,2027,55,Jacksonville State,2393,5460611,Jace Harden,12,G,False,True,False,,,,,,,,,,,,,,,,
+401905604,2027,55,Jacksonville State,2393,5460609,Nic Hernandez,7,G,False,True,False,,,,,,,,,,,,,,,,
+401905604,2027,55,Jacksonville State,2393,5240271,Leon Horner,6,G,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2429,Charlotte,2226,5093265,Arden Conyers,12,F,True,False,False,21,3,1,3,1,2,0,0,1,2,3,0,0,0,0,3
+401927752,2027,2429,Charlotte,2226,5061576,Dylan Grant,9,F,True,False,False,19,5,1,3,0,2,3,4,0,1,1,0,0,1,0,0
+401927752,2027,2429,Charlotte,2226,5105974,Michael Walz,3,C,True,False,False,22,6,2,5,2,5,0,0,2,4,6,1,0,0,0,1
+401927752,2027,2429,Charlotte,2226,5196876,Keyshuan Tillery,11,G,True,False,False,35,25,6,18,2,6,11,11,2,6,8,4,0,0,2,1
+401927752,2027,2429,Charlotte,2226,5106265,Dorian Finister,1,G,True,False,False,20,6,2,5,0,2,2,2,0,0,0,0,1,0,1,2
+401927752,2027,2429,Charlotte,2226,5240521,Jayden Fort,0,F,False,False,False,6,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+401927752,2027,2429,Charlotte,2226,4873163,Tyler McKinley,24,F,False,False,False,14,3,1,3,0,0,1,2,0,2,2,0,0,0,1,3
+401927752,2027,2429,Charlotte,2226,5061592,Peyton Marshall,6,C,False,False,False,18,7,1,3,0,0,5,8,3,5,8,0,1,1,1,3
+401927752,2027,2429,Charlotte,2226,5312039,Frank Oguche,8,G,False,False,False,20,6,2,6,2,6,0,0,0,0,0,0,0,1,1,3
+401927752,2027,2429,Charlotte,2226,5189001,Chaze Harris,2,G,False,False,False,25,16,6,9,1,1,3,4,1,3,4,1,2,0,1,1
+401927752,2027,2429,Charlotte,2226,5458616,Miguel Allen,21,F,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2429,Charlotte,2226,5458615,Lance Barnes,10,G,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2429,Charlotte,2226,5458613,Ryan Evans,5,G,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2429,Charlotte,2226,5311911,Jordi Rodriguez-Stegemeijer,7,G,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2226,Florida Atlantic,2429,5239996,Josh Harris,1,F,True,False,False,36,16,8,14,0,0,0,1,5,4,9,1,0,0,2,2
+401927752,2027,2226,Florida Atlantic,2429,5254160,Tacko Ifaola,25,C,True,False,False,25,0,0,0,0,0,0,0,2,8,10,0,0,2,2,5
+401927752,2027,2226,Florida Atlantic,2429,5144553,Felipe Quinones,14,G,True,False,False,23,6,3,8,0,1,0,1,2,3,5,4,0,0,0,2
+401927752,2027,2226,Florida Atlantic,2429,4895747,Jelani Hamilton,10,G,True,False,False,33,14,4,9,2,3,4,4,0,3,3,0,1,0,1,3
+401927752,2027,2226,Florida Atlantic,2429,4683761,Kanaan Carlyle,9,G,True,False,False,36,33,11,20,4,9,7,9,0,3,3,2,4,1,0,2
+401927752,2027,2226,Florida Atlantic,2429,5314165,Mason Porter-Brown,6,F,False,False,False,12,1,0,2,0,2,1,2,1,0,1,1,0,0,0,1
+401927752,2027,2226,Florida Atlantic,2429,5312287,Kieran Mullen,12,C,False,False,False,13,4,1,4,0,0,2,4,1,0,1,0,0,1,1,2
+401927752,2027,2226,Florida Atlantic,2429,5242964,Braeden Speed,0,G,False,False,False,22,8,3,6,2,3,0,0,0,3,3,2,0,0,1,1
+401927752,2027,2226,Florida Atlantic,2429,5458629,Matthew Puodziukaitis,33,F,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2226,Florida Atlantic,2429,5458628,David Musis,21,F,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2226,Florida Atlantic,2429,5313440,Milhan Charles,55,G,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2226,Florida Atlantic,2429,5312062,Lachlan Smith,30,G,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2226,Florida Atlantic,2429,5312058,Zion Sampaio,7,G,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2226,Florida Atlantic,2429,5239837,Liam Dayco-Green,4,G,False,True,False,,,,,,,,,,,,,,,,
+401927752,2027,2226,Florida Atlantic,2429,5144496,Franck Belibi Jr.,11,G,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,300,UC Irvine,299,5184753,Olivier Rioux,22,C,True,False,False,18,5,2,5,0,0,1,1,3,6,9,0,0,1,1,0
+401917388,2027,300,UC Irvine,299,5313007,Tama Isaac,6,G,True,False,False,28,0,0,4,0,2,0,1,2,5,7,1,1,0,4,0
+401917388,2027,300,UC Irvine,299,5241931,Jovan Jester Jr.,9,G,True,False,False,20,3,1,6,1,2,0,2,1,2,3,1,0,0,5,3
+401917388,2027,300,UC Irvine,299,5176518,Nils Cooper,16,G,True,False,False,23,4,2,2,0,0,0,0,0,0,0,2,0,0,2,0
+401917388,2027,300,UC Irvine,299,4897677,Langston Redfield,21,G,True,False,False,10,0,0,1,0,1,0,0,0,1,1,1,1,0,2,0
+401917388,2027,300,UC Irvine,299,5105615,Harrison Carrington,2,F,False,False,False,26,16,8,10,0,0,0,1,1,3,4,3,4,0,4,1
+401917388,2027,300,UC Irvine,299,5254329,Nes Emeneke,23,C,False,False,False,21,8,3,5,0,0,2,2,3,1,4,0,1,2,1,4
+401917388,2027,300,UC Irvine,299,5313009,Luke Isaak,8,G,False,False,False,10,0,0,2,0,2,0,0,0,0,0,0,0,0,0,2
+401917388,2027,300,UC Irvine,299,5308007,Josiah Johnson,10,G,False,False,False,26,12,4,8,1,1,3,4,0,5,5,1,0,1,1,1
+401917388,2027,300,UC Irvine,299,5254330,Bryce Goldman,0,G,False,False,False,3,1,0,0,0,0,1,2,0,1,1,0,0,0,0,0
+401917388,2027,300,UC Irvine,299,5241929,Torian Lee,1,G,False,False,False,15,10,4,4,2,2,0,0,0,0,0,1,2,0,0,2
+401917388,2027,300,UC Irvine,299,5458679,Dom Bentho,14,F,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,300,UC Irvine,299,5458678,Parker Spees,11,F,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,300,UC Irvine,299,5313010,Mason Hodges,55,F,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,300,UC Irvine,299,5107163,Elijah Chol,3,F,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,300,UC Irvine,299,5313008,Josh Palmer,7,G,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,300,UC Irvine,299,5241932,Tishan Ahir,27,G,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,300,UC Irvine,299,5176396,Ben Egbo,5,G,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,299,Long Beach State,300,5107153,Kaleb Smith,12,F,True,False,False,26,4,2,11,0,4,0,0,2,3,5,0,1,0,4,1
+401917388,2027,299,Long Beach State,300,4895790,Noah Amenhauser,13,C,True,False,False,22,9,4,8,0,2,1,2,0,2,2,1,0,1,3,3
+401917388,2027,299,Long Beach State,300,5458672,Blake Bahr,88,G,True,False,False,10,0,0,2,0,1,0,0,0,1,1,1,0,0,0,0
+401917388,2027,299,Long Beach State,300,5176635,McCaden Adams,4,G,True,False,False,33,8,2,10,2,7,2,2,1,3,4,2,1,0,3,2
+401917388,2027,299,Long Beach State,300,5107563,Jack Payne,7,G,True,False,False,31,15,5,12,2,4,3,4,2,3,5,1,2,0,0,1
+401917388,2027,299,Long Beach State,300,5458669,Brett Wright,14,F,False,False,False,9,3,1,3,1,3,0,0,2,0,2,0,0,0,0,0
+401917388,2027,299,Long Beach State,300,5176233,Grgur Brcic,23,F,False,False,False,5,0,0,1,0,0,0,2,2,0,2,0,1,0,0,1
+401917388,2027,299,Long Beach State,300,5175808,JJ Chaikovsky,9,F,False,False,False,12,0,0,0,0,0,0,0,1,1,2,2,1,0,0,3
+401917388,2027,299,Long Beach State,300,5458667,Jaden Tengan,0,G,False,False,False,12,4,1,3,0,1,2,2,0,0,0,0,0,0,0,1
+401917388,2027,299,Long Beach State,300,5312979,Christian Jones,24,G,False,False,False,8,0,0,3,0,1,0,0,2,0,2,0,1,0,1,2
+401917388,2027,299,Long Beach State,300,5312057,Yohann Sissoko,3,G,False,False,False,32,8,4,6,0,1,0,1,0,1,1,3,1,0,3,0
+401917388,2027,299,Long Beach State,300,5458671,Max Vanlaningham,33,F,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,299,Long Beach State,300,5312286,Henry Lau,6,F,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,299,Long Beach State,300,5458670,JJ Gray,25,G,False,True,False,,,,,,,,,,,,,,,,
+401917388,2027,299,Long Beach State,300,5458668,Ethan Chung,8,G,False,True,False,,,,,,,,,,,,,,,,
+401913428,2027,2458,Northern Colorado,149,5178038,Andrew Crawford,42,F,True,False,False,33,10,4,9,1,4,1,2,3,7,10,0,2,1,2,2
+401913428,2027,2458,Northern Colorado,149,5328605,Jeremiah Hammond,22,G,True,False,False,25,6,1,9,0,2,4,4,1,2,3,1,1,0,3,1
+401913428,2027,2458,Northern Colorado,149,5313269,Chiante' Tramble,2,G,True,False,False,32,16,4,8,1,1,7,7,0,3,3,6,0,0,2,4
+401913428,2027,2458,Northern Colorado,149,5241299,Ariik Mawien,3,G,True,False,False,31,15,5,10,3,7,2,2,2,4,6,2,0,0,1,3
+401913428,2027,2458,Northern Colorado,149,5107857,Langston Reynolds,6,G,True,False,False,33,19,7,16,1,4,4,5,2,5,7,2,3,0,3,3
+401913428,2027,2458,Northern Colorado,149,5455844,Manning Shareef,23,F,False,False,False,11,2,1,3,0,2,0,0,0,1,1,0,0,0,0,1
+401913428,2027,2458,Northern Colorado,149,5101826,Kaidon Rayfield,1,F,False,False,False,10,3,1,1,0,0,1,2,1,1,2,1,0,0,0,1
+401913428,2027,2458,Northern Colorado,149,5241300,Hunter Caldwell,4,C,False,False,False,16,0,0,5,0,4,0,0,1,0,1,0,0,0,2,1
+401913428,2027,2458,Northern Colorado,149,5313253,Tanner Braketa,10,G,False,False,False,8,0,0,1,0,0,0,0,0,2,2,0,0,0,0,0
+401913428,2027,2458,Northern Colorado,149,5313252,Steven Ramirez Jr.,5,G,False,False,False,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401913428,2027,2458,Northern Colorado,149,5455843,Drew Paine,15,F,False,True,False,,,,,,,,,,,,,,,,
+401913428,2027,2458,Northern Colorado,149,5175417,Egan Shields,33,C,False,True,False,,,,,,,,,,,,,,,,
+401913428,2027,2458,Northern Colorado,149,5455842,Will Gordon,13,G,False,True,False,,,,,,,,,,,,,,,,
+401913428,2027,2458,Northern Colorado,149,5455841,Campbell Blogg,9,G,False,True,False,,,,,,,,,,,,,,,,
+401913428,2027,2458,Northern Colorado,149,5176494,Vincent Delano,11,G,False,True,False,,,,,,,,,,,,,,,,
+401913428,2027,149,Montana,2458,5315598,Kenyon Aguino,24,F,True,False,False,31,25,9,15,2,5,5,7,0,2,2,1,1,0,0,1
+401913428,2027,149,Montana,2458,5314770,Clayton Mpiana,21,F,True,False,False,24,8,4,5,0,0,0,0,2,12,14,0,0,2,1,5
+401913428,2027,149,Montana,2458,5460690,Jordan Clark,3,G,True,False,False,37,17,8,17,1,6,0,0,1,3,4,4,0,0,0,0
+401913428,2027,149,Montana,2458,5460689,Jalen Brown,0,G,True,False,False,21,3,1,7,1,4,0,0,1,1,2,1,0,0,0,1
+401913428,2027,149,Montana,2458,5060727,Tyler Thompson,2,G,True,False,False,34,11,3,7,1,3,4,6,0,3,3,3,6,0,2,0
+401913428,2027,149,Montana,2458,5108041,Josiah Sanders,1,F,False,False,False,2,0,0,0,0,0,0,0,1,1,2,0,0,0,2,1
+401913428,2027,149,Montana,2458,5106752,Amari Jedkins,5,F,False,False,False,11,2,1,1,0,0,0,0,2,0,2,1,0,0,0,3
+401913428,2027,149,Montana,2458,5460693,Semaj Carter,11,G,False,False,False,9,8,3,3,2,2,0,0,0,3,3,0,0,0,2,2
+401913428,2027,149,Montana,2458,5241871,LoLo Rudolph,8,G,False,False,False,5,0,0,0,0,0,0,0,0,1,1,4,0,0,0,1
+401913428,2027,149,Montana,2458,5176819,Garret Dutro,22,G,False,False,False,25,6,2,6,2,3,0,0,0,1,1,2,0,1,2,1
+401913428,2027,149,Montana,2458,5460692,Seven Pridgen,9,G,False,True,False,,,,,,,,,,,,,,,,
+401913428,2027,149,Montana,2458,5460691,Jackson Haggins,4,G,False,True,False,,,,,,,,,,,,,,,,
+401913428,2027,149,Montana,2458,5313904,Noah Bendinger,7,G,False,True,False,,,,,,,,,,,,,,,,
+401913428,2027,149,Montana,2458,5177698,Connor Dick,10,G,False,True,False,,,,,,,,,,,,,,,,
+401913428,2027,149,Montana,2458,4685648,Courtney Anderson Jr.,13,G,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,98,Western Kentucky,338,5312342,Emondrek Erkins-Ford,13,F,True,False,False,21,2,0,2,0,1,2,2,0,1,1,0,2,0,0,0
+401905605,2027,98,Western Kentucky,338,5101846,EJ Walker,6,F,True,False,False,24,6,1,4,1,1,3,4,2,4,6,0,2,1,0,4
+401905605,2027,98,Western Kentucky,338,5313164,Armelo Boone,12,G,True,False,False,28,8,2,7,0,3,4,8,1,3,4,0,2,0,1,2
+401905605,2027,98,Western Kentucky,338,5241470,Sharron Young,3,G,True,False,False,28,10,4,13,2,8,0,1,1,1,2,4,3,0,1,4
+401905605,2027,98,Western Kentucky,338,5176780,Teagan Moore,30,G,True,False,False,37,10,4,18,1,5,1,3,2,2,4,1,3,0,1,1
+401905605,2027,98,Western Kentucky,338,5460050,Joseph Adebayo,35,F,False,False,False,5,4,2,2,0,0,0,0,1,0,1,0,0,0,0,0
+401905605,2027,98,Western Kentucky,338,5460048,Gabe Weis,11,F,False,False,False,29,12,4,10,1,4,3,4,2,4,6,1,2,2,2,1
+401905605,2027,98,Western Kentucky,338,5313163,LJ Hackman,2,G,False,False,False,17,12,3,6,1,3,5,5,0,3,3,1,2,0,1,2
+401905605,2027,98,Western Kentucky,338,5239835,Trevion LaBeaux,23,G,False,False,False,11,1,0,2,0,0,1,2,2,1,3,0,0,0,0,2
+401905605,2027,98,Western Kentucky,338,5460049,Moussa Konare,32,F,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,98,Western Kentucky,338,5460047,Gavin Murphy,1,G,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,98,Western Kentucky,338,5314570,Noah Norgaard,5,G,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,98,Western Kentucky,338,5313165,Lawson Rice,24,G,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,98,Western Kentucky,338,5242615,Kade Unseld,4,G,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,338,Kennesaw State,98,5460605,Kyler Theophile,13,F,True,False,False,27,11,3,5,3,3,2,2,2,4,6,3,0,0,1,5
+401905605,2027,338,Kennesaw State,98,5313669,Avery Thomas II,5,F,True,False,False,37,13,5,13,3,8,0,0,3,5,8,1,0,1,4,3
+401905605,2027,338,Kennesaw State,98,5312350,Trey Simpson,2,F,True,False,False,33,5,2,6,0,3,1,2,3,11,14,1,1,4,4,4
+401905605,2027,338,Kennesaw State,98,5460602,Antwane Daniels,3,G,True,False,False,20,12,3,7,1,4,5,6,0,2,2,0,0,1,6,1
+401905605,2027,338,Kennesaw State,98,5312340,Jacoby Hill,0,G,True,False,False,38,10,4,9,0,3,2,2,1,4,5,6,1,0,3,2
+401905605,2027,338,Kennesaw State,98,5312345,Kaden Rickard,4,G,False,False,False,9,0,0,3,0,2,0,0,0,0,0,1,2,0,2,2
+401905605,2027,338,Kennesaw State,98,5176773,CJ Beaumont,1,G,False,False,False,8,0,0,1,0,0,0,0,1,2,3,0,0,1,0,1
+401905605,2027,338,Kennesaw State,98,4848623,Kris Parker,55,G,False,False,False,20,5,1,6,0,2,3,4,0,1,1,2,0,1,1,2
+401905605,2027,338,Kennesaw State,98,5460603,Levi Ball,7,NA,False,False,False,8,5,2,2,1,1,0,0,2,1,3,1,0,0,1,4
+401905605,2027,338,Kennesaw State,98,5460606,Tobiaz Tolbert,32,F,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,338,Kennesaw State,98,5312348,Amir Taylor,23,F,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,338,Kennesaw State,98,5242128,Dozie Onyirimba,30,F,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,338,Kennesaw State,98,5222134,Keriawn Berry,10,F,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,338,Kennesaw State,98,5180677,Anthony Enoh,12,F,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,338,Kennesaw State,98,5460604,Zyree Brown,11,G,False,True,False,,,,,,,,,,,,,,,,
+401905605,2027,338,Kennesaw State,98,5312349,Brendan Tousignaut,24,G,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,249,North Texas,2724,5458682,Ousmane Ndour,35,F,True,False,False,16,0,0,0,0,0,0,0,1,0,1,1,0,0,1,4
+401927753,2027,249,North Texas,2724,5241610,Reece Robinson,15,F,True,False,False,26,6,3,6,0,2,0,2,0,3,3,0,1,0,0,4
+401927753,2027,249,North Texas,2724,5313376,EJ Horton,2,G,True,False,False,16,4,1,4,1,1,1,2,0,1,1,0,2,1,5,3
+401927753,2027,249,North Texas,2724,5241608,Je'Shawn Stevenson,4,G,True,False,False,37,32,12,15,4,5,4,4,0,2,2,2,1,1,1,1
+401927753,2027,249,North Texas,2724,5239836,Amar Amkou,3,G,True,False,False,17,5,1,2,0,1,3,4,1,4,5,1,0,0,0,0
+401927753,2027,249,North Texas,2724,5238182,Mitchell Holmes,13,F,False,False,False,2,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0
+401927753,2027,249,North Texas,2724,5142716,TJ Crumble,24,F,False,False,False,13,0,0,3,0,1,0,0,1,1,2,2,0,0,1,2
+401927753,2027,249,North Texas,2724,5327865,Aeneas Alexander,11,G,False,False,False,25,12,5,10,2,4,0,0,3,2,5,0,2,0,4,2
+401927753,2027,249,North Texas,2724,5241611,Cole Franklin,10,G,False,False,False,24,4,2,2,0,0,0,0,0,1,1,2,0,1,0,3
+401927753,2027,249,North Texas,2724,5183293,Cash Chavis,1,G,False,False,False,24,15,6,10,1,2,2,2,0,3,3,3,2,0,3,3
+401927753,2027,249,North Texas,2724,5471911,Ethan Bilyeu,20,F,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,249,North Texas,2724,5466859,Filip Kalajzic,7,F,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,249,North Texas,2724,5458681,Braylon Barnes,5,G,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,249,North Texas,2724,5293245,Marcus Zelee,0,G,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,2724,Wichita State,249,5181250,Dillon Battie,8,F,True,False,False,23,5,2,3,1,2,0,0,0,3,3,0,1,0,1,2
+401927753,2027,2724,Wichita State,249,5105857,William Berg,44,C,True,False,False,27,15,3,5,0,0,9,11,2,1,3,0,0,2,1,1
+401927753,2027,2724,Wichita State,249,5107508,Kenyon Giles,3,G,True,False,False,22,14,6,11,2,5,0,0,0,1,1,1,2,0,0,1
+401927753,2027,2724,Wichita State,249,5041945,Bryce Heard,1,G,True,False,False,17,2,1,3,0,1,0,0,1,0,1,0,0,1,1,2
+401927753,2027,2724,Wichita State,249,4433512,Jahari Long,11,G,True,False,False,30,15,5,12,2,4,3,4,0,2,2,4,3,0,3,1
+401927753,2027,2724,Wichita State,249,5125176,Emmanuel Okorafor,20,F,False,False,False,13,7,3,4,0,0,1,4,2,5,7,0,0,0,1,1
+401927753,2027,2724,Wichita State,249,5314472,Jordan Frison,5,G,False,False,False,25,17,5,7,1,1,6,10,1,1,2,4,1,0,2,4
+401927753,2027,2724,Wichita State,249,4873115,TJ Williams,4,G,False,False,False,17,2,1,3,0,0,0,0,1,1,2,0,0,0,0,0
+401927753,2027,2724,Wichita State,249,4710354,Michael Gray Jr.,9,G,False,False,False,26,3,1,3,0,2,1,1,0,1,1,1,0,0,1,3
+401927753,2027,2724,Wichita State,249,5313658,Noah Hill,22,F,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,2724,Wichita State,249,5106701,Jaret Valencia,2,F,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,2724,Wichita State,249,5106651,Henry Thengvall,21,F,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,2724,Wichita State,249,5175054,Cyr Malonga,24,C,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,2724,Wichita State,249,5458775,Desmeon Jones,0,G,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,2724,Wichita State,249,5313657,Pierre Couisnard,7,G,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,2724,Wichita State,249,5254177,Tyrus Rathan-Mayes,10,G,False,True,False,,,,,,,,,,,,,,,,
+401927753,2027,2724,Wichita State,249,5175746,Joy Ighovodja,12,G,False,True,False,,,,,,,,,,,,,,,,
+401924727,2027,172,Cornell,2250,5460045,Quinn Gibson,20,F,True,False,False,18,13,5,9,1,1,2,2,1,3,4,0,0,0,1,2
+401924727,2027,172,Cornell,2250,5460040,Mikehi Williams,0,F,True,False,False,19,4,2,4,0,2,0,0,0,1,1,2,0,0,1,2
+401924727,2027,172,Cornell,2250,5176404,Kaspar Sepp,21,F,True,False,False,20,7,2,8,1,2,2,2,1,1,2,3,0,0,4,2
+401924727,2027,172,Cornell,2250,5241717,Mateen Rafiq,10,G,True,False,False,20,6,2,9,2,8,0,0,0,1,1,1,0,0,0,3
+401924727,2027,172,Cornell,2250,5175898,Jacob Beccles,5,G,True,False,False,16,4,0,2,0,0,4,4,1,1,2,1,1,1,1,2
+401924727,2027,172,Cornell,2250,5313692,Blake Lecklitner,15,F,False,False,False,6,0,0,2,0,1,0,0,0,0,0,0,0,0,0,0
+401924727,2027,172,Cornell,2250,5313690,Jax Abalos,3,F,False,False,False,15,15,6,11,3,6,0,0,1,2,3,0,0,0,1,1
+401924727,2027,172,Cornell,2250,5241719,Ty Iwanonkiw,11,F,False,False,False,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+401924727,2027,172,Cornell,2250,5241716,Gioacchino Panzini,22,F,False,False,False,15,2,1,6,0,3,0,0,0,1,1,2,0,0,1,2
+401924727,2027,172,Cornell,2250,5175897,Ian Imegwu,24,F,False,False,False,7,6,2,4,2,4,0,0,0,0,0,1,0,0,1,2
+401924727,2027,172,Cornell,2250,5460046,Luke Kennevan,23,G,False,False,False,7,4,2,4,0,1,0,0,0,2,2,0,0,0,0,1
+401924727,2027,172,Cornell,2250,5460044,Sage Mateo,13,G,False,False,False,18,5,1,3,1,3,2,2,0,1,1,2,0,0,2,0
+401924727,2027,172,Cornell,2250,5460042,JJ Sanchez,8,G,False,False,False,7,0,0,1,0,1,0,0,0,0,0,3,0,0,0,0
+401924727,2027,172,Cornell,2250,5460041,Trey Williams,4,G,False,False,False,4,0,0,0,0,0,0,1,1,1,2,0,0,0,1,0
+401924727,2027,172,Cornell,2250,5313691,Ryan Burbach,12,G,False,False,False,14,0,0,1,0,1,0,0,1,5,6,0,1,0,0,0
+401924727,2027,172,Cornell,2250,5313689,Elijah Griffin,1,G,False,False,False,6,0,0,2,0,2,0,0,0,0,0,1,0,0,0,1
+401924727,2027,172,Cornell,2250,5313688,DaMaryon Fishburn,2,G,False,False,False,7,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+401924727,2027,172,Cornell,2250,5460043,Carson Davis,9,F,False,True,False,,,,,,,,,,,,,,,,
+401924727,2027,172,Cornell,2250,5241718,Anthony Nimani,30,G,False,True,False,,,,,,,,,,,,,,,,
+401924727,2027,2250,Gonzaga,172,4894445,Braden Huff,34,F,True,False,False,26,21,8,11,0,0,5,7,4,3,7,1,2,3,0,2
+401924727,2027,2250,Gonzaga,172,5311903,Massamba Diop,35,C,True,False,False,20,2,1,2,0,0,0,0,2,4,6,1,0,1,0,0
+401924727,2027,2250,Gonzaga,172,5196913,Davis Fogle,4,G,True,False,False,28,20,8,11,3,4,1,5,2,5,7,4,1,0,0,1
+401924727,2027,2250,Gonzaga,172,5107169,Xaivian Lee,5,G,True,False,False,19,8,2,5,0,1,4,4,0,6,6,2,1,0,2,1
+401924727,2027,2250,Gonzaga,172,5041942,Isiah Harwell,1,G,True,False,False,19,10,2,11,2,8,4,4,2,2,4,4,0,1,1,3
+401924727,2027,2250,Gonzaga,172,5313013,Parker Jefferson,32,F,False,False,False,2,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+401924727,2027,2250,Gonzaga,172,5210404,Luca Foster,0,F,False,False,False,7,0,0,3,0,3,0,0,0,0,0,0,0,0,0,1
+401924727,2027,2250,Gonzaga,172,5167829,Izan Almansa,13,F,False,False,False,25,12,4,6,0,0,4,4,2,4,6,2,1,3,0,2
+401924727,2027,2250,Gonzaga,172,5142721,Sam Funches,33,F,False,False,False,2,2,0,0,0,0,2,2,1,1,2,1,0,0,0,0
+401924727,2027,2250,Gonzaga,172,5105448,Chauncey Wiggins,9,F,False,False,False,20,12,5,9,2,5,0,0,0,2,2,3,0,0,1,0
+401924727,2027,2250,Gonzaga,172,5458832,Nathan De Sousa,7,G,False,False,False,12,8,4,8,0,0,0,0,3,1,4,1,2,0,3,2
+401924727,2027,2250,Gonzaga,172,5458831,Juwan Ekanga,3,G,False,False,False,4,2,1,2,0,0,0,0,0,1,1,1,0,0,0,0
+401924727,2027,2250,Gonzaga,172,5313011,Alonzo Metz,14,G,False,False,False,2,5,2,2,1,1,0,0,0,0,0,0,1,0,0,0
+401924727,2027,2250,Gonzaga,172,5106599,Javon Bennett,2,G,False,False,False,14,10,3,5,1,3,3,3,0,1,1,3,2,0,1,2
+401924727,2027,2250,Gonzaga,172,5458834,Carter Nilson,30,G,False,True,False,,,,,,,,,,,,,,,,
+401911711,2027,2634,Tennessee State,88,5105681,Joshua Rivera,15,F,True,False,False,24,11,4,8,0,2,3,6,0,0,0,1,2,0,1,4
+401911711,2027,2634,Tennessee State,88,4685683,Aaron Bradshaw,2,F,True,False,False,28,6,3,6,0,1,0,1,0,7,7,2,2,2,0,4
+401911711,2027,2634,Tennessee State,88,5241312,Christian Alston,7,G,True,False,False,16,11,5,9,1,2,0,0,0,0,0,0,0,0,1,1
+401911711,2027,2634,Tennessee State,88,5106279,Arterio Morris,1,G,True,False,False,29,13,6,10,1,3,0,0,1,6,7,2,3,0,3,0
+401911711,2027,2634,Tennessee State,88,4845369,Ty-Laur Johnson,10,G,True,False,False,38,24,7,11,2,3,8,11,2,4,6,4,3,0,1,0
+401911711,2027,2634,Tennessee State,88,5311748,Deondrea Lindsey,0,F,False,False,False,18,9,3,6,1,2,2,2,1,3,4,0,0,0,4,1
+401911711,2027,2634,Tennessee State,88,5242991,Kavien Jones,23,F,False,False,False,8,2,1,1,0,0,0,0,1,1,2,0,0,0,1,1
+401911711,2027,2634,Tennessee State,88,5314354,Jayden Jones,20,G,False,False,False,25,4,0,2,0,0,4,6,0,3,3,0,1,1,1,2
+401911711,2027,2634,Tennessee State,88,5314352,Damon Howard Jr.,11,G,False,False,False,14,0,0,2,0,0,0,0,0,1,1,1,0,0,1,2
+401911711,2027,2634,Tennessee State,88,5462453,Ajayi Simmons,24,G,False,True,False,,,,,,,,,,,,,,,,
+401911711,2027,2634,Tennessee State,88,5462452,Garrett Shelton,6,G,False,True,False,,,,,,,,,,,,,,,,
+401911711,2027,2634,Tennessee State,88,5462451,Daniel Vieira-Tuck,3,G,False,True,False,,,,,,,,,,,,,,,,
+401911711,2027,2634,Tennessee State,88,5314206,Isaiah Stewart,16,G,False,True,False,,,,,,,,,,,,,,,,
+401911711,2027,2634,Tennessee State,88,5242987,Maddux Bodenhamer,5,G,False,True,False,,,,,,,,,,,,,,,,
+401911711,2027,2634,Tennessee State,88,5105524,Presley Patterson,4,G,False,True,False,,,,,,,,,,,,,,,,
+401911711,2027,88,Southern Indiana,2634,5462450,Johann Pautsch,31,F,True,False,False,25,3,1,1,0,0,1,2,0,5,5,0,0,0,1,1
+401911711,2027,88,Southern Indiana,2634,5462447,Josh Smith,1,G,True,False,False,16,2,1,4,0,1,0,1,0,3,3,2,2,0,1,2
+401911711,2027,88,Southern Indiana,2634,5312391,Fredy-Salam Sylla,21,G,True,False,False,12,2,0,2,0,1,2,2,1,1,2,1,0,0,2,3
+401911711,2027,88,Southern Indiana,2634,5242982,Josiah Dunham,22,G,True,False,False,10,3,1,2,1,1,0,0,0,0,0,0,0,0,0,1
+401911711,2027,88,Southern Indiana,2634,5177219,Kaden Brown,0,G,True,False,False,36,12,4,13,2,10,2,4,0,4,4,5,3,0,3,0
+401911711,2027,88,Southern Indiana,2634,5314642,Didier Maleng,15,F,False,False,False,15,8,4,4,0,0,0,0,3,1,4,1,0,0,1,2
+401911711,2027,88,Southern Indiana,2634,5176207,Donovan Hunter,5,F,False,False,False,19,5,2,8,1,5,0,0,1,2,3,1,0,0,1,5
+401911711,2027,88,Southern Indiana,2634,5314341,Alem Fejzic,33,G,False,False,False,15,8,2,6,2,6,2,2,1,0,1,0,1,0,1,2
+401911711,2027,88,Southern Indiana,2634,5312314,Yesan Warren,3,G,False,False,False,16,9,4,6,0,0,1,1,0,1,1,1,0,0,2,2
+401911711,2027,88,Southern Indiana,2634,5312078,Ari Gooch,2,G,False,False,False,19,12,5,8,0,2,2,3,1,2,3,0,1,0,4,2
+401911711,2027,88,Southern Indiana,2634,5243002,Afan Trnka,4,G,False,False,False,17,3,1,4,1,2,0,0,1,2,3,2,2,0,2,0
+401911711,2027,88,Southern Indiana,2634,5462448,Maksym Hryshchuk,6,F,False,True,False,,,,,,,,,,,,,,,,
+401911711,2027,88,Southern Indiana,2634,5108086,Yuto Yamanouchi-Williams,10,F,False,True,False,,,,,,,,,,,,,,,,
+401911711,2027,88,Southern Indiana,2634,5462449,Malachi Knight,24,G,False,True,False,,,,,,,,,,,,,,,,
+401911711,2027,88,Southern Indiana,2634,5176206,LA Hayes,7,G,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2540,UC Santa Barbara,2856,5312338,Eric Dibami,9,C,True,False,False,22,3,1,2,0,0,1,5,3,3,6,1,1,1,1,5
+401917389,2027,2540,UC Santa Barbara,2856,5241843,Marvin McGhee IV,4,G,True,False,False,28,5,1,7,1,6,2,2,0,4,4,1,2,1,1,1
+401917389,2027,2540,UC Santa Barbara,2856,5215271,CJ Shaw,3,G,True,False,False,34,22,8,13,1,2,5,5,2,3,5,2,0,0,1,1
+401917389,2027,2540,UC Santa Barbara,2856,5033017,Miro Little,1,G,True,False,False,25,5,1,5,1,2,2,2,0,1,1,4,0,0,5,0
+401917389,2027,2540,UC Santa Barbara,2856,4684628,Aidan Mahaney,20,G,True,False,False,32,17,6,15,3,8,2,2,1,1,2,1,4,0,0,1
+401917389,2027,2540,UC Santa Barbara,2856,5254322,Michael Simcoe,23,F,False,False,False,4,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+401917389,2027,2540,UC Santa Barbara,2856,5105860,Antonio Chol,12,F,False,False,False,11,3,1,4,1,3,0,1,2,3,5,1,0,1,0,0
+401917389,2027,2540,UC Santa Barbara,2856,4685013,Koat Keat Tong,00,F,False,False,False,15,5,2,3,0,0,1,1,1,4,5,1,0,0,0,4
+401917389,2027,2540,UC Santa Barbara,2856,5175397,Viljami Vartiainen,8,G,False,False,False,7,0,0,5,0,4,0,0,0,0,0,1,0,0,0,0
+401917389,2027,2540,UC Santa Barbara,2856,5105612,RJ Smith,5,G,False,False,False,22,4,1,4,1,3,1,2,2,3,5,2,1,1,2,0
+401917389,2027,2540,UC Santa Barbara,2856,5324104,Kyle Haughy,40,F,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2540,UC Santa Barbara,2856,5313074,John Simcoe,21,F,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2540,UC Santa Barbara,2856,5311528,Declan Duru Jr.,10,F,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2540,UC Santa Barbara,2856,5242263,Bryce Bedgood,35,F,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2540,UC Santa Barbara,2856,5458715,Marco John Wuol,7,C,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2540,UC Santa Barbara,2856,5458714,Jordan Charles,6,G,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2540,UC Santa Barbara,2856,5313073,Luke Zuffelato,2,G,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2540,UC Santa Barbara,2856,5108984,Isaac Shingange,18,G,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2856,California Baptist,2540,5458656,Aleksa Milenkovic,10,F,True,False,False,27,7,3,8,0,2,1,4,4,6,10,1,0,0,1,5
+401917389,2027,2856,California Baptist,2540,5314831,Rene D'Amelio,6,F,True,False,False,23,8,4,6,0,1,0,0,5,2,7,1,0,1,1,4
+401917389,2027,2856,California Baptist,2540,5458654,Steven Reynolds III,3,G,True,False,False,20,9,4,10,1,6,0,0,1,1,2,0,0,2,3,1
+401917389,2027,2856,California Baptist,2540,5458652,Terry Coner Jr.,1,G,True,False,False,36,9,3,14,2,5,1,2,1,3,4,4,3,0,2,2
+401917389,2027,2856,California Baptist,2540,5239612,Justas Stonkus,8,G,True,False,False,29,7,3,10,1,6,0,0,0,2,2,5,0,0,1,3
+401917389,2027,2856,California Baptist,2540,5458657,Jonas Zilinskas,12,F,False,False,False,16,0,0,3,0,3,0,0,0,2,2,1,0,0,0,1
+401917389,2027,2856,California Baptist,2540,5175050,Nick Richart,31,F,False,False,False,9,0,0,0,0,0,0,0,0,3,3,1,0,0,1,2
+401917389,2027,2856,California Baptist,2540,5314833,Odartey Blankson,24,G,False,False,False,4,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+401917389,2027,2856,California Baptist,2540,5314832,Jordan Muller,11,G,False,False,False,12,3,1,2,1,2,0,0,1,0,1,1,0,0,2,0
+401917389,2027,2856,California Baptist,2540,4897775,Ethan Duncan,7,G,False,False,False,24,14,5,8,4,5,0,0,1,1,2,0,0,0,1,0
+401917389,2027,2856,California Baptist,2540,5458658,Anton Safin,22,F,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2856,California Baptist,2540,5458660,Marko Kovac,33,C,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2856,California Baptist,2540,5458655,Daniel Hansen,4,G,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2856,California Baptist,2540,5458653,Brody Postorino,2,G,False,True,False,,,,,,,,,,,,,,,,
+401917389,2027,2856,California Baptist,2540,5241322,Jalen Dollar,0,G,False,True,False,,,,,,,,,,,,,,,,
+401913427,2027,3101,Utah Tech,70,5105471,Ethan Potter,35,F,True,False,False,32,33,10,19,4,7,9,11,3,7,10,1,0,1,1,2
+401913427,2027,3101,Utah Tech,70,5455868,Owen Mackay,24,G,True,False,False,27,5,1,4,0,1,3,4,1,2,3,0,1,0,1,0
+401913427,2027,3101,Utah Tech,70,5313887,Mark Brown Jr.,1,G,True,False,False,28,7,3,10,0,2,1,2,1,1,2,4,1,0,1,0
+401913427,2027,3101,Utah Tech,70,5241305,Alex Dupre,10,G,True,False,False,20,2,1,3,0,1,0,0,1,0,1,0,1,0,0,3
+401913427,2027,3101,Utah Tech,70,5210803,Christian Gibson,2,G,True,False,False,30,13,5,9,0,1,3,4,1,3,4,1,2,0,3,1
+401913427,2027,3101,Utah Tech,70,5455865,Jax Clark,7,F,False,False,False,4,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+401913427,2027,3101,Utah Tech,70,5176272,Dallin Grant,5,F,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+401913427,2027,3101,Utah Tech,70,5455866,Kyle Lemke,12,C,False,False,False,4,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+401913427,2027,3101,Utah Tech,70,5455864,Aris Rodriguez,4,G,False,False,False,18,10,3,6,0,2,4,4,0,1,1,0,0,0,1,2
+401913427,2027,3101,Utah Tech,70,5314821,Boston Harker,33,G,False,False,False,9,6,2,3,2,3,0,0,0,1,1,0,0,0,1,0
+401913427,2027,3101,Utah Tech,70,5241401,Preston Vandermyde,14,G,False,False,False,10,0,0,1,0,1,0,0,1,0,1,0,1,0,0,2
+401913427,2027,3101,Utah Tech,70,5107184,Rex Sunderland,3,G,False,False,False,12,0,0,6,0,5,0,0,0,2,2,0,1,0,1,1
+401913427,2027,3101,Utah Tech,70,5455867,Aaron Bliss,17,NA,False,False,False,4,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+401913427,2027,3101,Utah Tech,70,4898377,Samuel Ariyibi,23,F,False,True,False,,,,,,,,,,,,,,,,
+401913427,2027,3101,Utah Tech,70,5455863,Petros Ragkos,0,G,False,True,False,,,,,,,,,,,,,,,,
+401913427,2027,70,Idaho,3101,5239603,Hudson Ward,8,F,True,False,False,31,22,9,14,3,4,1,2,0,1,1,1,1,0,0,4
+401913427,2027,70,Idaho,3101,5174853,Seth Joba,21,F,True,False,False,23,5,2,8,1,5,0,0,1,5,6,0,0,2,3,2
+401913427,2027,70,Idaho,3101,5241074,Kase Wynott,51,G,True,False,False,31,33,13,18,4,6,3,4,4,6,10,5,1,0,2,3
+401913427,2027,70,Idaho,3101,5176305,Miles Klapper,24,G,True,False,False,25,15,5,9,2,4,3,4,2,7,9,5,0,0,0,2
+401913427,2027,70,Idaho,3101,5176303,Kristian Gonzalez,10,G,True,False,False,27,8,3,8,2,6,0,0,0,1,1,1,1,0,1,4
+401913427,2027,70,Idaho,3101,5455823,Nolan Newman-Gomez,5,F,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+401913427,2027,70,Idaho,3101,5455819,Diego Trejo-Delgado,1,F,False,False,False,23,6,3,7,0,2,0,0,2,4,6,3,1,1,0,0
+401913427,2027,70,Idaho,3101,5313162,Will Jenson,32,F,False,False,False,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+401913427,2027,70,Idaho,3101,5455826,Ryan Carney,33,G,False,False,False,2,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+401913427,2027,70,Idaho,3101,5455824,Zuby Toms,7,G,False,False,False,2,3,1,2,1,1,0,0,0,0,0,0,1,0,0,0
+401913427,2027,70,Idaho,3101,5455820,Brady Kennison,2,G,False,False,False,15,0,0,3,0,3,0,0,1,1,2,2,0,0,0,0
+401913427,2027,70,Idaho,3101,5241414,Ryan Lafferty,0,G,False,False,False,16,2,1,1,0,0,0,0,3,3,6,3,1,0,2,2
+401913427,2027,70,Idaho,3101,5455827,Mo Diao,34,F,False,True,False,,,,,,,,,,,,,,,,
+401913427,2027,70,Idaho,3101,5455825,Dylynn Groves,12,G,False,True,False,,,,,,,,,,,,,,,,
+401913427,2027,70,Idaho,3101,5455822,Jalen Williams,4,G,False,True,False,,,,,,,,,,,,,,,,
+401913427,2027,70,Idaho,3101,5455821,TJ Wal,3,G,False,True,False,,,,,,,,,,,,,,,,
